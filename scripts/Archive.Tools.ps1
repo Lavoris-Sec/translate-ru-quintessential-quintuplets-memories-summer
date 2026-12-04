@@ -61,7 +61,21 @@ public static class PatchJson {
 }
 '@
 }
-function Test-ArchiveRoundtrip([string]$Source,[string]$Verify) {
+function Save-ImageBaselineAndReleaseFiles([string]$Source,[string]$ManifestPath) {
+    # FreeMote expands unchanged image entries as binary PSBs. Keep their hashes
+    # for the round-trip rather than retaining both expanded archives at once.
+    $imageDirectory = Get-Item -LiteralPath (Join-Path $Source 'image/image')
+    if ($imageDirectory.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Папка распаковки изображений перенаправлена.' }
+    $files = @(Get-ChildItem -LiteralPath $imageDirectory.FullName -File -Filter '*.psb.m')
+    if (-not $files.Count) { throw 'Не найдены исходные двоичные ресурсы изображений.' }
+    foreach ($file in $files) {
+        if ($file.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Ресурс изображений перенаправлен: $($file.Name)" }
+    }
+    $records = Get-FileState $imageDirectory.FullName @($files.Name)
+    Save-JsonFile @{files=$records} $ManifestPath
+    foreach ($file in $files) { Remove-Item -LiteralPath $file.FullName -ErrorAction Stop }
+}
+function Test-ArchiveRoundtrip([string]$Source,[string]$Verify,$ImageBaseline) {
     Initialize-JsonComparison
     $checked=0
     foreach ($archive in 'scenario','config','font','motion','image') {
@@ -75,6 +89,13 @@ function Test-ArchiveRoundtrip([string]$Source,[string]$Verify) {
             } else { Assert-Hash $other (Get-Sha $file.FullName) }
             $checked++
         }
+    }
+    if ($ImageBaseline) {
+        $imageDirectory = Join-Path $Verify 'image/image'
+        $actualCount = @(Get-ChildItem -LiteralPath $imageDirectory -File -Filter '*.psb.m').Count
+        if ($actualCount -ne @($ImageBaseline.files).Count) { throw 'Изменился состав двоичных ресурсов в архиве изображений.' }
+        Assert-FileState $imageDirectory $ImageBaseline.files
+        $checked += $actualCount
     }
     Write-Host "После распаковки проверено ресурсов: $checked"
 }

@@ -70,13 +70,12 @@ function Assert-FreeSpace([string]$Path,[long]$Required) {
     if ($drive.AvailableFreeSpace -lt $Required) { throw ('Недостаточно места на {0}: нужно {1:N1} ГБ, свободно {2:N1} ГБ.' -f $root,($Required/1GB),($drive.AvailableFreeSpace/1GB)) }
 }
 function Assert-InstallSpace([string]$Workspace,[string]$GameDirectory,[long]$LargestFile) {
-    # FreeMote expands the image archive to roughly 16 GiB on each pass.
-    # Include the rebuilt archive, original backup, rollback and extraction buffers.
+    # One expanded image archive at a time, plus packed files, backup and tools.
+    # The expanded trees are removed before the transactional file replacement.
     $workspaceDrive = [IO.Path]::GetPathRoot([IO.Path]::GetFullPath($Workspace))
     $gameDrive = [IO.Path]::GetPathRoot([IO.Path]::GetFullPath($GameDirectory))
     $stageSize = $LargestFile + 16MB
-    $required = 42GB
-    if ($workspaceDrive -eq $gameDrive) { $required += $stageSize }
+    $required = 27GB
     Assert-FreeSpace $Workspace $required
     if ($workspaceDrive -ne $gameDrive) { Assert-FreeSpace $GameDirectory $stageSize }
 }

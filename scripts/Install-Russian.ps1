@@ -4,6 +4,22 @@ $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'Archive.Tools.ps1')
 $repo=Split-Path -Parent $PSScriptRoot
 $lock=$null
+$run=$null
+function Remove-RunFolder([string]$Path) {
+    $absoluteRun=[IO.Path]::GetFullPath($run)
+    $allowed=[IO.Path]::GetFullPath((Join-Path $Workspace 'runs')).TrimEnd('\')+'\'
+    $absolutePath=[IO.Path]::GetFullPath($Path)
+    if (-not $absoluteRun.StartsWith($allowed,[StringComparison]::OrdinalIgnoreCase) -or
+        $absoluteRun.Substring($allowed.Length) -notmatch '^[a-f0-9]{32}$' -or
+        $absolutePath -notin @($absoluteRun,(Join-Path $absoluteRun 'source'),(Join-Path $absoluteRun 'verify'))) {
+        throw 'Небезопасный путь очистки рабочей папки.'
+    }
+    if (Test-Path -LiteralPath $absolutePath) {
+        $item = Get-Item -LiteralPath $absolutePath
+        if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Рабочая папка перенаправлена.' }
+        Remove-Item -LiteralPath $absolutePath -Recurse -Force
+    }
+}
 try {
     if (-not $Confirmed) { throw 'Запустите Install-Russian.cmd и подтвердите установку.' }
     if ($PSVersionTable.PSVersion.Major -lt 7) { throw 'Рабочая часть установщика требует портативный PowerShell 7 из Bootstrap.ps1.' }
@@ -53,25 +69,30 @@ try {
     }
     $built=Get-FileState $output @($version.files.name)
     foreach ($file in $built) { if ($file.size -le 0) { throw "Пустой результат сборки: $($file.name)" } }
+    Write-Host 'Сверка контрольных сумм исходных изображений перед освобождением места...'
+    $imageBaselinePath = Join-Path $run 'image-baseline.json'
+    Save-ImageBaselineAndReleaseFiles $source $imageBaselinePath
     foreach ($archive in 'scenario','config','font','motion','image') {
         Write-Host "Проверка собранного архива: $archive"
         Expand-GameArchive $archive $output $verify $decompiler (Join-Path $logRoot 'verify') $repo
     }
-    Test-ArchiveRoundtrip $source $verify
+    Test-ArchiveRoundtrip $source $verify (Read-JsonFile $imageBaselinePath)
     & (Join-Path $PSScriptRoot 'Apply-Graphics.ps1') -SourceRoot $verify -VerifyOnly
     & (Join-Path $PSScriptRoot 'Add-EndingCredit.ps1') -SourceRoot $verify -VerifyOnly
     Assert-Hash (Join-Path $verify 'font/font/textru.ttf.m') (Get-Sha $font)
+    Remove-RunFolder $source
+    Remove-RunFolder $verify
     Assert-KnownGame $GameDirectory $version $state
     Assert-ReplacementSpace $Workspace $GameDirectory $bytes ([long](($built | Measure-Object size -Maximum).Maximum))
     Install-FileSet $output $GameDirectory $state $built $patchVersion
     Save-JsonFile @{version=$patchVersion;files=$built;verifiedResources=$true;completed=(Get-Date).ToString('o')} (Join-Path $logRoot 'result.json')
-    $absoluteRun=[IO.Path]::GetFullPath($run)
-    $allowed=[IO.Path]::GetFullPath((Join-Path $Workspace 'runs')).TrimEnd('\')+'\'
-    if (-not $absoluteRun.StartsWith($allowed,[StringComparison]::OrdinalIgnoreCase)) { throw 'Небезопасный путь очистки рабочей папки.' }
-    Remove-Item -LiteralPath $absoluteRun -Recurse -Force
     Write-Host "Готово. Выберите русский текст в английском языковом слоте. Оригиналы: $original" -ForegroundColor Green
 } catch {
     Write-Host "Ошибка: $($_.Exception.Message)" -ForegroundColor Red
     if ($logRoot) { Write-Host "Журналы: $logRoot" }
     exit 1
-} finally { if ($lock) { $lock.Dispose() } }
+} finally {
+    try { if ($run) { Remove-RunFolder $run } }
+    catch { Write-Warning "Не удалось удалить временную папку $run. $($_.Exception.Message)" }
+    finally { if ($lock) { $lock.Dispose() } }
+}
