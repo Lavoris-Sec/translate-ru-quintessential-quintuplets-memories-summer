@@ -39,7 +39,8 @@ def render(text,size,original,font_path,style=None):
     y=(h*scale-sum(heights)-gap*(len(lines)-1))//2
     for line,box,ww,hh in zip(lines,boxes,widths,heights):
         align=style.get('align','center')
-        x={'left':scale,'center':(w*scale-ww)//2,'right':w*scale-ww-scale}[align]-box[0]
+        inset=style.get('inset',1)*scale
+        x={'left':inset,'center':(w*scale-ww)//2,'right':w*scale-ww-inset}[align]-box[0]
         draw.text((x,y-box[1]),line,font=font,fill=color+(255,),stroke_width=stroke*scale,stroke_fill=(255,255,255,255))
         y+=hh+gap
     return canvas.resize((w,h),Image.Resampling.LANCZOS),sz

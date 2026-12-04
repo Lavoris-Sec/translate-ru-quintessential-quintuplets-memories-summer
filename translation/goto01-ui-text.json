@@ -1555,49 +1555,65 @@
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_00new",
-    "text": "Новая игра"
+    "text": "Новая игра",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_01load",
-    "text": "Продолжить"
+    "text": "Продолжить",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_02option",
-    "text": "Настройки"
+    "text": "Настройки",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_03cg",
-    "text": "Иллюстрации"
+    "text": "Иллюстрации",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_04scene",
-    "text": "Сцены"
+    "text": "Сцены",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_05movie",
-    "text": "Видео"
+    "text": "Видео",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_06sound",
-    "text": "Музыка"
+    "text": "Музыка",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
     "source": "text_en",
     "icon": "bt_07man",
-    "text": "Руководство"
+    "text": "Руководство",
+    "align": "left",
+    "fontSize": 28
   },
   {
     "file": "gamemode.psb.m.json",
@@ -2155,7 +2171,9 @@
     "file": "main.psb.m.json",
     "source": "text_en#000",
     "icon": "next2",
-    "text": "Прочитано\nДалее"
+    "text": "Прочитано\nДалее",
+    "align": "right",
+    "inset": 4
   },
   {
     "file": "main.psb.m.json",
@@ -2169,7 +2187,8 @@
     "icon": "win_help",
     "text": "Меню",
     "align": "right",
-    "fontSize": 42
+    "fontSize": 42,
+    "inset": 34
   },
   {
     "file": "main.psb.m.json",
@@ -2181,7 +2200,9 @@
     "file": "main.psb.m.json",
     "source": "text_en#001",
     "icon": "next",
-    "text": "Далее"
+    "text": "Далее",
+    "align": "right",
+    "inset": 4
   },
   {
     "file": "main_telop.psb.m.json",
@@ -5274,13 +5295,14 @@
       121,
       42
     ],
-    "fontSize": 27,
+    "fontSize": 23,
     "color": "#ed7741",
     "stroke": 2,
     "bandTop": 22,
     "bandColor": "#fff9f9",
     "bandEdge": "#ffbba4",
-    "bandStripe": "#ffeaea"
+    "bandStripe": "#ffeaea",
+    "align": "left"
   },
   {
     "file": "main.psb.m.json",
@@ -5293,11 +5315,12 @@
       121,
       42
     ],
-    "fontSize": 27,
+    "fontSize": 23,
     "color": "#ffffff",
     "stroke": 2,
     "bandTop": 22,
-    "bandColor": "#ffffff"
+    "bandColor": "#ffffff",
+    "align": "left"
   },
   {
     "file": "main.psb.m.json",
@@ -5310,13 +5333,14 @@
       121,
       43
     ],
-    "fontSize": 27,
+    "fontSize": 19,
     "color": "#ae40c8",
     "stroke": 2,
     "bandTop": 23,
     "bandColor": "#fff9f9",
     "bandEdge": "#ffbba4",
-    "bandStripe": "#ffeaea"
+    "bandStripe": "#ffeaea",
+    "align": "left"
   },
   {
     "file": "main.psb.m.json",
@@ -5329,10 +5353,11 @@
       121,
       42
     ],
-    "fontSize": 27,
+    "fontSize": 19,
     "color": "#ffffff",
     "stroke": 2,
     "bandTop": 22,
-    "bandColor": "#ffffff"
+    "bandColor": "#ffffff",
+    "align": "left"
   }
 ]

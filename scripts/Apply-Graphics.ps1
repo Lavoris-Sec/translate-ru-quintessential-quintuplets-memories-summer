@@ -1,6 +1,7 @@
 ﻿param(
     [Parameter(Mandatory)][string]$SourceRoot,
     [switch]$VerifyOnly,
+    [ValidateSet('All','Motion')][string]$Scope = 'All',
     [string]$RepositoryRoot = (Split-Path -Parent $PSScriptRoot)
 )
 $ErrorActionPreference = 'Stop'
@@ -46,7 +47,8 @@ public static class PatchPixels {
 '@
 }
 $manifest = Get-Content -LiteralPath (Join-Path $RepositoryRoot 'translation/graphics-manifest.json') -Raw -Encoding utf8 | ConvertFrom-Json
-foreach ($texture in $manifest.textures) {
+$textures = @($manifest.textures | Where-Object { $Scope -eq 'All' -or $_.archive -eq 'motion' })
+foreach ($texture in $textures) {
     $path = Join-Path $SourceRoot "$($texture.archive)/$($texture.archive)/$($texture.resource)"
     $bitmap = [System.Drawing.Bitmap]::new($path)
     try {
@@ -77,4 +79,4 @@ if ($VerifyOnly) {
     $samples[0].text[0][1] = $manifest.dynamicText.value
     $doc | ConvertTo-Json -Depth 100 | Set-Content -LiteralPath $option -Encoding utf8BOM
 }
-Write-Host "Графика проверена: $($manifest.textures.Count) текстур."
+Write-Host "Графика проверена: $($textures.Count) текстур."
