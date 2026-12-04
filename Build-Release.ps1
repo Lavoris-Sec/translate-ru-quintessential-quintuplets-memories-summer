@@ -40,6 +40,22 @@ foreach ($name in $files | Sort-Object) {
     Copy-Item -LiteralPath $source -Destination $destination
     $records+=@{path=$name;sha256=(Get-Sha $source)}
 }
+# Keep the wizard pages and the online instructions in sync.
+$readme = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'README.md') -Raw -Encoding utf8
+$pages = [ordered]@{'Before'='setup-before';'Checklist'='setup-after'}
+New-Item -ItemType Directory -Path (Join-Path $stage 'installer') | Out-Null
+foreach ($page in $pages.GetEnumerator()) {
+    $pattern = '(?s)<!-- '+$page.Value+' -->\s*(.*?)\s*<!-- /'+$page.Value+' -->'
+    $blocks = [regex]::Matches($readme,$pattern)
+    if ($blocks.Count -ne 1 -or -not $blocks[0].Groups[1].Value.Trim()) {
+        throw "В README нужен один непустой блок $($page.Value)."
+    }
+    $name = "installer/$($page.Key).txt"
+    $destination = Join-Path $stage $name
+    $plainText = $blocks[0].Groups[1].Value.Replace([string][char]96,'') -replace '\r?\n', [Environment]::NewLine
+    [IO.File]::WriteAllText($destination,$plainText+[Environment]::NewLine,[Text.UTF8Encoding]::new($true))
+    $records += @{path=$name;sha256=(Get-Sha $destination)}
+}
 Save-JsonFile @{version=$version;files=$records} (Join-Path $stage 'package-files.json')
 $buildOutput=Join-Path $OutputDirectory ([IO.Path]::GetFileName($stage)+'-compiled')
 New-Item -ItemType Directory -Path $buildOutput | Out-Null

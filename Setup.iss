@@ -18,6 +18,8 @@ WizardStyle=modern
 Uninstallable=no
 CloseApplications=no
 SetupLogging=yes
+InfoBeforeFile={#PayloadDir}\installer\Before.txt
+InfoAfterFile={#PayloadDir}\installer\Checklist.txt
 
 [Languages]
 Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
@@ -27,6 +29,7 @@ Source: "{#PayloadDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
 
 [Icons]
 Name: "{userprograms}\QQ Memories - Русификатор\Восстановить оригинал"; Filename: "{sys}\WindowsPowerShell\v1.0\powershell.exe"; Parameters: "-NoLogo -NoProfile -ExecutionPolicy Bypass -File ""{app}\Bootstrap.ps1"" -Packaged -Graphical -Mode Restore"; WorkingDir: "{app}"
+Name: "{userprograms}\QQ Memories - Русификатор\Что проверить в игре"; Filename: "{app}\installer\Checklist.txt"; WorkingDir: "{app}"
 
 [Code]
 procedure CurStepChanged(CurStep: TSetupStep);
