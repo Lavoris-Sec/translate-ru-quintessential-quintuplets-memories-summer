@@ -1,0 +1,5232 @@
+[
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_cg",
+    "text": "Иллюстрации"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_movie",
+    "text": "Видео"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_scene",
+    "text": "Сцены"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name6",
+    "text": "Райха Уэсуги"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name7",
+    "text": "Прочее"
+  },
+  {
+    "file": "cgselect.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_tassei",
+    "text": "Открыто"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_00save",
+    "text": "Сохранить"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_01load",
+    "text": "Загрузить"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_02qsave",
+    "text": "Быстрое сохранение"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_03qload",
+    "text": "Быстрая загрузка"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_04para",
+    "text": "Параметры"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_05op",
+    "text": "Настройки"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_06man",
+    "text": "Руководство"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_07title",
+    "text": "Главное меню"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_11modoru",
+    "text": "Сцены"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "title_tx",
+    "text": "Меню игры"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_day_getu",
+    "text": "м."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_day_niti",
+    "text": "д."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_day_nokori",
+    "text": "Осталось дней"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_1",
+    "text": "День"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_friend",
+    "text": "Близость"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_fupara",
+    "text": "Параметры Футаро"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_nm",
+    "text": "Имя"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route1",
+    "text": "Ветка Итики"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route2",
+    "text": "Ветка Нино"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route3",
+    "text": "Ветка Мику"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route4",
+    "text": "Ветка Ёцубы"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route5",
+    "text": "Ветка Ицуки"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route6",
+    "text": "Общая ветка"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route7",
+    "text": "Ветка Райхи"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_ei",
+    "text": "АНГ"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_kokui",
+    "text": "ЯПН"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_sei",
+    "text": "Оценки"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_suu",
+    "text": "МАТ"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_sya",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd0",
+    "text": "[СОХРАНИТЬ]\nСохранить прогресс."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd1",
+    "text": "[ЗАГРУЗИТЬ]\nПродолжить игру\nс сохранённого места."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd11",
+    "text": "[СЦЕНЫ]\nВернуться к списку сцен."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd2",
+    "text": "[БЫСТРОЕ СОХРАНЕНИЕ]\nБыстро сохранить прогресс."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd3",
+    "text": "[БЫСТРАЯ ЗАГРУЗКА]\nПродолжить игру\nс быстрого сохранения."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd4",
+    "text": "[ПАРАМЕТРЫ]\nПосмотреть параметры\nпятерняшек."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd5",
+    "text": "[НАСТРОЙКИ]\nИзменить настройки игры."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd6",
+    "text": "Открыть руководство."
+  },
+  {
+    "file": "command.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd7",
+    "text": "[ГЛАВНОЕ МЕНЮ]\nВернуться в главное меню.\nПрогресс не сохранится."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_day_getu",
+    "text": "м."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_day_niti",
+    "text": "д."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_daytime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_daytime_1",
+    "text": "День"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_daytime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_daytime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_nokori",
+    "text": "Осталось дней"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_cmd_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_kigeni",
+    "text": "Настр."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_koku",
+    "text": "ЯПН"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_suu",
+    "text": "МАТ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_sya",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_tairyokui",
+    "text": "Близость"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_para_tansaku",
+    "text": "Запас"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_pro_name1",
+    "text": "Итика"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_pro_name2",
+    "text": "Нино"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_pro_name3",
+    "text": "Мику"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_pro_name4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_pro_name5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_asa",
+    "text": "Утро"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_hiru",
+    "text": "День"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_kokumotu",
+    "text": "Крупа"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_kudamono",
+    "text": "Фрукты"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_mizu",
+    "text": "Вода"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_niku",
+    "text": "Мясо"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_niti",
+    "text": "Дней"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_sakana",
+    "text": "Рыба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_yasai",
+    "text": "Овощи"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_yoru",
+    "text": "Ночь"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txcm_yuu",
+    "text": "Вечер"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_hp",
+    "text": "Силы"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_name",
+    "text": "Имя"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_nissuu",
+    "text": "Дата"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_palamate",
+    "text": "Параметр"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_seiseki",
+    "text": "Оценки"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_sinmitudo",
+    "text": "Близость"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txhd_syokuryou",
+    "text": "Еда"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "title_dish",
+    "text": "Выбор блюда"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "title_touban",
+    "text": "Кто готовит?"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_benkyo",
+    "text": "Учёба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_day_getu",
+    "text": "м."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_day_niti",
+    "text": "д."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_daytime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_daytime_1",
+    "text": "День"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_daytime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_daytime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_eigo",
+    "text": "Предмет: английский"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_hama",
+    "text": "Место: пляж"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_hayasi",
+    "text": "Место: лес"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_jiyuu",
+    "text": "Свободное время"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_kawa",
+    "text": "Место: река"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_koku",
+    "text": "Предмет: японский"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_kyuukei",
+    "text": "Отдых"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_kyuuyou",
+    "text": "Восстановление"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_mesi",
+    "text": "Сбор продуктов"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_name1",
+    "text": "Итика"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_name2",
+    "text": "Нино"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_name3",
+    "text": "Мику"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_name4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_name5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_name6",
+    "text": "Футаро"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_nokori",
+    "text": "Осталось дней"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_rika",
+    "text": "Предмет: естествознание"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sapo0",
+    "text": "Помощь: нет"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sapo1",
+    "text": "Помощь: Итика Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sapo2",
+    "text": "Помощь: Нино Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sapo3",
+    "text": "Помощь: Мику Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sapo4",
+    "text": "Помощь: Ёцуба Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sapo5",
+    "text": "Помощь: Ицуки Накано"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_start",
+    "text": "Начать день"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_suu",
+    "text": "Предмет: математика"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_sya",
+    "text": "Предмет: обществознание"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_umi",
+    "text": "Место: море"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_yama",
+    "text": "Место: горы"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cook",
+    "text": "Дежурная выбрана"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist01",
+    "text": "Карпаччо"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist02",
+    "text": "Жареное мясо"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist03",
+    "text": "Салат"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist04",
+    "text": "Тосты"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist05",
+    "text": "Смузи"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist06",
+    "text": "Рыба на гриле"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist07",
+    "text": "Хот-дог"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist08",
+    "text": "Паста с овощами"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist09",
+    "text": "Соба с темпурой"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist10",
+    "text": "Обед с супом тонзиру"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist11",
+    "text": "Рис с рубленой рыбой"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist12",
+    "text": "Жареная курица"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist13",
+    "text": "Жареные овощи"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist14",
+    "text": "Паста"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist15",
+    "text": "Фруктовая нарезка"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist16",
+    "text": "Рис с маринованной рыбой"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist17",
+    "text": "Обед с тонкацу"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist18",
+    "text": "Якисоба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist19",
+    "text": "Аква-пацца"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist20",
+    "text": "Обед с никудзягой"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist21",
+    "text": "Рыба в фольге"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist22",
+    "text": "Стейк"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist23",
+    "text": "Овощной суп"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist24",
+    "text": "Онигири"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist25",
+    "text": "Фруктовый суп"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist26",
+    "text": "Рыба в соевом соусе"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist27",
+    "text": "Обед с котлетой"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist28",
+    "text": "Гратен"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist29",
+    "text": "Набэ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist30",
+    "text": "Рис с карри"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_dishlist31",
+    "text": "Не готовить"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_hitokoto",
+    "text": "Комментарий"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_name6",
+    "text": "Райха Уэсуги"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_ry_hp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_ry_kige",
+    "text": "Настр."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_sinmitudo",
+    "text": "Близость"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_hitp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_hp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_jyoukyou",
+    "text": "Сост."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_kigen",
+    "text": "Настр."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_kokugo",
+    "text": "ЯПН"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_kokumotu",
+    "text": "Крупа"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_kudamono",
+    "text": "Фрукты"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_mizu",
+    "text": "Вода"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_niku",
+    "text": "Мясо"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_sakana",
+    "text": "Рыба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_sinmitu",
+    "text": "Близость"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_suugaku",
+    "text": "МАТ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_syakai",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_tairyoku",
+    "text": "Силы"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_tansaku",
+    "text": "Поиск"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_tokui",
+    "text": "Лучший предмет"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_yasai",
+    "text": "Овощи"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_fusoku",
+    "text": "Истощение"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_ijyou",
+    "text": "Недомогание"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_kenkou",
+    "text": "Здорова"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_kigewaru",
+    "text": "Настр."
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_renai",
+    "text": "Влюблена"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname1",
+    "text": "Итика"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname2",
+    "text": "Нино"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname3",
+    "text": "Мику"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "txct_kouka",
+    "text": "Эффект"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "txct_nanido",
+    "text": "Сложность"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "txct_ryourimei",
+    "text": "Название блюда"
+  },
+  {
+    "file": "cooking.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "txct_zairyou",
+    "text": "Нужные продукты"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_raiha",
+    "text": "Готовка",
+    "region": [
+      0,
+      82,
+      128,
+      28
+    ]
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "title_syokujikekka",
+    "text": "Результат готовки"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_fuman",
+    "text": "Недовольна"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_fumandai",
+    "text": "Очень недовольна"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_manzoku",
+    "text": "Довольна"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_manzokudai",
+    "text": "Очень довольна"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_next",
+    "text": "Далее"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_hitp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_hp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kigen",
+    "text": "Настр."
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tairyoku",
+    "text": "Силы"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname1",
+    "text": "Итика"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname2",
+    "text": "Нино"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname3",
+    "text": "Мику"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "cooking2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_no",
+    "text": "Нет"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_ok",
+    "text": "ОК"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_yes",
+    "text": "Да"
+  },
+  {
+    "file": "emotion.psb.m.json",
+    "source": "text_en",
+    "icon": "emo_sinmitudo",
+    "text": "Близость"
+  },
+  {
+    "file": "emotion.psb.m.json",
+    "source": "text_en",
+    "icon": "emo_sinmitudodai",
+    "text": "Близость"
+  },
+  {
+    "file": "emotion.psb.m.json",
+    "source": "text_en",
+    "icon": "emo_up",
+    "text": "Рост!"
+  },
+  {
+    "file": "emotion.psb.m.json",
+    "source": "text_en",
+    "icon": "emo_updai",
+    "text": "Сильно выросла!"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_00new",
+    "text": "Новая игра"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_01load",
+    "text": "Продолжить"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_02option",
+    "text": "Настройки"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_03cg",
+    "text": "Иллюстрации"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_04scene",
+    "text": "Сцены"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_05movie",
+    "text": "Видео"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_06sound",
+    "text": "Музыка"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "bt_07man",
+    "text": "Руководство"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "guide_clr",
+    "text": "Обычная концовка\nХорошая концовка",
+    "region": [
+      38,
+      0,
+      216,
+      98
+    ]
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name01",
+    "text": "Итика"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name02",
+    "text": "Нино"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name03",
+    "text": "Мику"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name04",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name05",
+    "text": "Ицуки"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name06",
+    "text": "Райха"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_name07",
+    "text": "Все"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx",
+    "text": "Выбор режима"
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd0",
+    "text": "[НОВАЯ ИГРА]\nНачать игру с самого начала."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd1",
+    "text": "[ПРОДОЛЖИТЬ]\nПродолжить игру\nс сохранённого места."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd2",
+    "text": "[НАСТРОЙКИ]\nИзменить настройки игры."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd3",
+    "text": "[ИЛЛЮСТРАЦИИ]\nПосмотреть открытые\nиллюстрации."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd4",
+    "text": "[СЦЕНЫ]\nПересмотреть пройденные\nсцены."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd5",
+    "text": "[ВИДЕО]\nПосмотреть открытые\nвидеоролики."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd6",
+    "text": "[МУЗЫКА]\nПослушать музыку,\nзвучавшую в игре."
+  },
+  {
+    "file": "gamemode.psb.m.json",
+    "source": "text_en",
+    "icon": "txmd7",
+    "text": "Открыть руководство."
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_01",
+    "text": "Выбрать персонажа"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_02",
+    "text": "Меню"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_03",
+    "text": "Перейти"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_04",
+    "text": "Пропуск"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_05",
+    "text": "Проверка голоса"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_06",
+    "text": "Страница"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_07",
+    "text": "Прослушать"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_08",
+    "text": "Перейти"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_09",
+    "text": "Прослушать"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_10",
+    "text": "Сменить изображение"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_11",
+    "text": "Сменить страницу"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_12",
+    "text": "Подтвердить"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_13",
+    "text": "Воспроизвести"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_14",
+    "text": "Далее"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_15",
+    "text": "По умолчанию"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_16",
+    "text": "Показать/скрыть подсказку"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_17",
+    "text": "Выбрать"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_18",
+    "text": "Остановить"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_19",
+    "text": "Назад"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_20",
+    "text": "Убрать"
+  },
+  {
+    "file": "guide.psb.m.json",
+    "source": "text_en",
+    "icon": "help_21",
+    "text": "Подробные параметры"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "icon_fuutarou",
+    "text": "Помощь"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_suke",
+    "text": "Итоги дня"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_sukejiko",
+    "text": "Начать день"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_syokuji",
+    "text": "Приём пищи"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_syokujigo",
+    "text": "Результат готовки"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_benkyo",
+    "text": "Учёба"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_jiyuu",
+    "text": "Свободное время"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kyuukei",
+    "text": "Отдых"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kyuuyou",
+    "text": "Восстановление"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_mesi",
+    "text": "Сбор продуктов"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_next",
+    "text": "Далее"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_hitp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_jyoukyou",
+    "text": "Сост."
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kigen",
+    "text": "Настр."
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kokugo",
+    "text": "ЯПН"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kokumotu",
+    "text": "Крупа"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kudamono",
+    "text": "Фрукты"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_mizu",
+    "text": "Вода"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_niku",
+    "text": "Мясо"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_sakana",
+    "text": "Рыба"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_sinmitu",
+    "text": "Близость"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_suugaku",
+    "text": "МАТ"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_syakai",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tairyoku",
+    "text": "Силы"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tansaku",
+    "text": "Поиск"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tokui",
+    "text": "Лучший предмет"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_yasai",
+    "text": "Овощи"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_fusoku",
+    "text": "Истощение"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_ijyou",
+    "text": "Недомогание"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_kenkou",
+    "text": "Здорова"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_kigewaru",
+    "text": "Настр."
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_renai",
+    "text": "Влюблена"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_syokuryo",
+    "text": "Еда"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname1",
+    "text": "Итика"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname2",
+    "text": "Нино"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname3",
+    "text": "Мику"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "ikusei1.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "ikusei_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_failure1",
+    "text": "Неудача"
+  },
+  {
+    "file": "ikusei_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_failure2",
+    "text": "Полный провал"
+  },
+  {
+    "file": "ikusei_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_success1",
+    "text": "Успех"
+  },
+  {
+    "file": "ikusei_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_success2",
+    "text": "Большой"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cooking",
+    "text": "Кто готовит?"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_foodmenu",
+    "text": "Выбор блюда"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_schedule1",
+    "text": "План на день"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_schedule2",
+    "text": "Начинаем день!"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_substime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_substime_1",
+    "text": "День"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_substime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "ikusei_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_substime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_en#000",
+    "icon": "next2",
+    "text": "Прочитано\nДалее"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_en#000",
+    "icon": "skip",
+    "text": "Пропуск"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_en#000",
+    "icon": "win_help",
+    "text": "Меню"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_en#001",
+    "icon": "auto",
+    "text": "Авто"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_en#001",
+    "icon": "next",
+    "text": "Далее"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "mark_false",
+    "text": "Не сдано"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "mark_false_s",
+    "text": "Не сдано"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "mark_true",
+    "text": "Сдано"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "mark_true_s",
+    "text": "Сдано"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_futrsup",
+    "text": "Помощь Футаро"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_kd_01",
+    "text": "Итика потеряла силы..."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_kd_02",
+    "text": "Нино потеряла силы..."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_kd_03",
+    "text": "Мику потеряла силы..."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_kd_04",
+    "text": "Ёцуба потеряла силы..."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_kd_05",
+    "text": "Ицуки потеряла силы..."
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish01",
+    "text": "Карпаччо"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish02",
+    "text": "Жареное мясо"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish03",
+    "text": "Салат"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish04",
+    "text": "Тосты"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish05",
+    "text": "Смузи"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish06",
+    "text": "Рыба на гриле"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish07",
+    "text": "Хот-дог"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish08",
+    "text": "Паста с овощами"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish09",
+    "text": "Соба с темпурой"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish10",
+    "text": "Обед с супом тонзиру"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish11",
+    "text": "Рис с рубленой рыбой"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish12",
+    "text": "Жареная курица"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish13",
+    "text": "Жареные овощи"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish14",
+    "text": "Паста"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish15",
+    "text": "Фруктовая нарезка"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish16",
+    "text": "Рис с маринованной рыбой"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish17",
+    "text": "Обед с тонкацу"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish18",
+    "text": "Якисоба"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish19",
+    "text": "Аква-пацца"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish20",
+    "text": "Обед с никудзягой"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish21",
+    "text": "Рыба в фольге"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish22",
+    "text": "Стейк"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish23",
+    "text": "Овощной суп"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish24",
+    "text": "Онигири"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish25",
+    "text": "Фруктовый суп"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish26",
+    "text": "Рыба в соевом соусе"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish27",
+    "text": "Обед с котлетой"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish28",
+    "text": "Гратен"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish29",
+    "text": "Набэ"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dish30",
+    "text": "Рис с карри"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dishcking",
+    "text": "готовится..."
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dishcomp",
+    "text": "готово!"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_rysik01",
+    "text": "Успех!"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_rysik02",
+    "text": "Неплохо!"
+  },
+  {
+    "file": "main_telop2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_rysik03",
+    "text": "Неудача..."
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm01",
+    "text": "Воспоминания о лете с пятерняшками"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm02",
+    "text": "Ну что, чем займёмся?"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm03",
+    "text": "Готовка на необитаемом острове"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm04",
+    "text": "Битва на южном острове"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm05",
+    "text": "Пора действовать!"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm06",
+    "text": "Тема Итики"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm07",
+    "text": "Тема Нино"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm08",
+    "text": "Тема Мику"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm09",
+    "text": "Тема Ёцубы"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm10",
+    "text": "Тема Ицуки"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm11",
+    "text": "Тема Райхи"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm12",
+    "text": "День на необитаемом острове"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm13",
+    "text": "Ночь на необитаемом острове"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm14",
+    "text": "Летние воспоминания"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm15",
+    "text": "Что это значит?"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm16",
+    "text": "Словно на дне моря"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm17",
+    "text": "Под палящим солнцем"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm18",
+    "text": "Расцветающие чувства"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm19",
+    "text": "Время близится"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm20",
+    "text": "Тревожная атмосфера"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm21",
+    "text": "Неразрешимая задача"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "bgm_en",
+    "icon": "tx_bgm22",
+    "text": "Весёлое лето"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_sound",
+    "text": "Музыка"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name6",
+    "text": "Райха Уэсуги"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_name7",
+    "text": "Прочее"
+  },
+  {
+    "file": "musicmode.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_tassei",
+    "text": "Открыто"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "title_option",
+    "text": "Настройки"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a01speed",
+    "text": "Скорость текста"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a02auto",
+    "text": "Скорость автопрокрутки"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a03alpha",
+    "text": "Прозрачность окна текста"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a04skip",
+    "text": "Пропуск текста"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a05fullauto",
+    "text": "Автоматический режим"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a06vskip",
+    "text": "Пропуск озвучки"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a07vive",
+    "text": "Вибрация"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a08rstick_ps4",
+    "text": "Правый стик"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_a08rstick_sw",
+    "text": "Правый стик"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b01master",
+    "text": "Общая громкость"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b02bgm",
+    "text": "Музыка"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b03se",
+    "text": "Звуки"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b04voice",
+    "text": "Голоса"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b05voicebg",
+    "text": "Музыка при озвучке"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b06sysvoice",
+    "text": "Системный голос"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b10mainlang",
+    "text": "Язык текста"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_b11sublang",
+    "text": "Дополнительный язык"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c01fuutarou",
+    "text": "Футаро Уэсуги"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c02itika",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c03nino",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c04miku",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c05yotuha",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c06ituki",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c07raiha",
+    "text": "Райха Уэсуги"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c08nkpapa",
+    "text": "Маруо Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_c09etc",
+    "text": "Исанари Уэсуги"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cat_game",
+    "text": "Настройки игры"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cat_sound",
+    "text": "Настройки звука"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cat_voice",
+    "text": "Настройки голосов"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_hitokoto",
+    "text": "Проверка голоса"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_kidoku",
+    "text": "Прочитанное"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_midoku",
+    "text": "Все"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sageru",
+    "text": "Тише"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sample",
+    "text": "Пример текста"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_samplevoice",
+    "text": "Пример голоса"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sinai",
+    "text": "Нет"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sonomama",
+    "text": "Не менять"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_suru",
+    "text": "Да"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys00",
+    "text": "Футаро Уэсуги"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys01",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys02",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys03",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys04",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys05",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys06",
+    "text": "Райха Уэсуги"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys07",
+    "text": "Исанари Уэсуги"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys08",
+    "text": "Маруо Накано"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys10",
+    "text": "Японский"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys11",
+    "text": "Русский"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys12",
+    "text": "Китайский (упрощ.)"
+  },
+  {
+    "file": "option.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sys13",
+    "text": "Китайский (традиц.)"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "title_palamater",
+    "text": "Параметры"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_day_getu",
+    "text": "м."
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_day_niti",
+    "text": "д."
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_1",
+    "text": "День"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_nokori",
+    "text": "Осталось дней"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_fupara",
+    "text": "Параметры Футаро"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_nm_1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_nm_2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_nm_3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_nm_4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_nm_5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_kigeni",
+    "text": "Настр."
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_koku",
+    "text": "ЯПН"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_suu",
+    "text": "МАТ"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_sya",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_tairyokui",
+    "text": "Близость"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_para_tansaku",
+    "text": "Запас"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route1",
+    "text": "Ветка Итики"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route2",
+    "text": "Ветка Нино"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route3",
+    "text": "Ветка Мику"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route4",
+    "text": "Ветка Ёцубы"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route5",
+    "text": "Ветка Ицуки"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route6",
+    "text": "Общая ветка"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_route7",
+    "text": "Ветка Райхи"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_asa",
+    "text": "Утро"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_hiru",
+    "text": "День"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_kokumotu",
+    "text": "Крупа"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_kudamono",
+    "text": "Фрукты"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_mizu",
+    "text": "Вода"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_niku",
+    "text": "Мясо"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_niti",
+    "text": "Дней"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_sakana",
+    "text": "Рыба"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_yasai",
+    "text": "Овощи"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_yoru",
+    "text": "Ночь"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txcm_yuu",
+    "text": "Вечер"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_hp",
+    "text": "Силы"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_name",
+    "text": "Имя"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_nissuu",
+    "text": "Дата"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_palamate",
+    "text": "Параметр"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_seiseki",
+    "text": "Оценки"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_sinmitudo",
+    "text": "Близость"
+  },
+  {
+    "file": "parameter.psb.m.json",
+    "source": "text_en",
+    "icon": "txhd_syokuryou",
+    "text": "Еда"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_load",
+    "text": "Загрузить"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx_save",
+    "text": "Сохранить"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_alled",
+    "text": "Все концовки открыты"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_date",
+    "text": "Время сохранения"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_day",
+    "text": "Дата"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_gooded",
+    "text": "Хорошая концовка открыта"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_no",
+    "text": "Сохранение №"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_normaled",
+    "text": "Обычная концовка открыта"
+  },
+  {
+    "file": "saveload.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_page",
+    "text": "Страница"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_00",
+    "text": "Что за привычка?"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_01",
+    "text": "Неудачная мысль"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_02",
+    "text": "Но это не так"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_03",
+    "text": "Ответ ещё не найден"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_04",
+    "text": "Предпочтения Нино"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_05",
+    "text": "Если не удаётся объяснить"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_06",
+    "text": "Вот такие они люди"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_07",
+    "text": "В тот миг рядом со мной"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_08",
+    "text": "Самое интересное"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_09",
+    "text": "Никаких хлопот"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_10",
+    "text": "Повседневная жизнь Мику"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_11",
+    "text": "Западный и японский стиль"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_12",
+    "text": "Хочу посмотреть!"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_13",
+    "text": "Почему ты здесь?!"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_14",
+    "text": "Что обронила Ёцуба"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_15",
+    "text": "Может, подумаешь об этом?"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_16",
+    "text": "Дружеская ссора"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_17",
+    "text": "Тайные тревоги"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_18",
+    "text": "Так вот ты какой..."
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_19",
+    "text": "Непростая задача"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_20",
+    "text": "Глядя на звёздное небо"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_21",
+    "text": "Море против бунта?"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_22",
+    "text": "Ночь упрямства"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_23",
+    "text": "Повод для праздника"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_24",
+    "text": "Последняя битва"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_25",
+    "text": "Воспоминания, пятерняшки и ты"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_26",
+    "text": "Остров любви и разочарований"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_27",
+    "text": "Где скрывается ответ"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_28",
+    "text": "Моё решение"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_29",
+    "text": "Одна из пяти"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_30",
+    "text": "Тайный разговор о будущем"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_31",
+    "text": "Легенда южного острова"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_00",
+    "text": "25.07 (День 1)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_01",
+    "text": "26.07 (День 2)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_02",
+    "text": "27.07 (День 3)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_03",
+    "text": "28.07 (День 4)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_04",
+    "text": "29.07 (День 5)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_05",
+    "text": "30.07 (День 6)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_06",
+    "text": "31.07 (День 7)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_07",
+    "text": "01.08 (День 8)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_08",
+    "text": "02.08 (День 9)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_09",
+    "text": "03.08 (День 10)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_10",
+    "text": "04.08 (День 11)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_11",
+    "text": "05.08 (День 12)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_12",
+    "text": "06.08 (День 13)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_13",
+    "text": "07.08 (День 14)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_14",
+    "text": "08.08 (День 15)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_15",
+    "text": "09.08 (День 16)"
+  },
+  {
+    "file": "scenetitle.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stday_16",
+    "text": "10.08 (Последний день)"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "title_tx",
+    "text": "План на день"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_benkyo",
+    "text": "Учёба"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_day_getu",
+    "text": "м."
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_day_niti",
+    "text": "д."
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_1",
+    "text": "День"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_daytime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_eigo",
+    "text": "Предмет: английский"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_hama",
+    "text": "Место: пляж"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_hayasi",
+    "text": "Место: лес"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_jiyuu",
+    "text": "Свободное время"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kawa",
+    "text": "Место: река"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_koku",
+    "text": "Предмет: японский"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kyuukei",
+    "text": "Отдых"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kyuuyou",
+    "text": "Восстановление"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_mesi",
+    "text": "Сбор продуктов"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_name1",
+    "text": "Итика"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_name2",
+    "text": "Нино"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_name3",
+    "text": "Мику"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_name4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_name5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_name6",
+    "text": "Футаро"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_nokori",
+    "text": "Осталось дней"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_rika",
+    "text": "Предмет: естествознание"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sapo0",
+    "text": "Помощь: нет"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sapo1",
+    "text": "Помощь: Итика Накано"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sapo2",
+    "text": "Помощь: Нино Накано"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sapo3",
+    "text": "Помощь: Мику Накано"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sapo4",
+    "text": "Помощь: Ёцуба Накано"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sapo5",
+    "text": "Помощь: Ицуки Накано"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_start",
+    "text": "Начать день"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_suu",
+    "text": "Предмет: математика"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sya",
+    "text": "Предмет: обществознание"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_umi",
+    "text": "Место: море"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_yama",
+    "text": "Место: горы"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_hitokoto",
+    "text": "Комментарий"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_sinmitudo",
+    "text": "Близость"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_hitp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_hp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_jyoukyou",
+    "text": "Сост."
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kigen",
+    "text": "Настр."
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kokugo",
+    "text": "ЯПН"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kokumotu",
+    "text": "Крупа"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kudamono",
+    "text": "Фрукты"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_mizu",
+    "text": "Вода"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_niku",
+    "text": "Мясо"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_sakana",
+    "text": "Рыба"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_sinmitu",
+    "text": "Близость"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_suugaku",
+    "text": "МАТ"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_syakai",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tairyoku",
+    "text": "Силы"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tansaku",
+    "text": "Поиск"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tokui",
+    "text": "Лучший предмет"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_yasai",
+    "text": "Овощи"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_fusoku",
+    "text": "Истощение"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_ijyou",
+    "text": "Недомогание"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_kenkou",
+    "text": "Здорова"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_kigewaru",
+    "text": "Настр."
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_stst_renai",
+    "text": "Влюблена"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname1",
+    "text": "Итика"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname2",
+    "text": "Нино"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname3",
+    "text": "Мику"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "schedule.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_benkyo",
+    "text": "Учёба"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_ch01",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_ch02",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_ch03",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_ch04",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_ch05",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_eigo2",
+    "text": "АНГ"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_hama2",
+    "text": "Пляж (мясо)"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_hayasi2",
+    "text": "Лес (овощи)"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_jiyuu",
+    "text": "Свободное время"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kawa2",
+    "text": "Река (вода)"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_koku2",
+    "text": "ЯПН"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kyuukei",
+    "text": "Отдых"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_mesi",
+    "text": "Сбор продуктов"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_rika2",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_suu2",
+    "text": "МАТ"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_sya2",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_umi2",
+    "text": "Море (рыба)"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_yama2",
+    "text": "Горы (фрукты)"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_darewosapo",
+    "text": "Кому помочь?"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_dokowo",
+    "text": "Где искать?"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_donokyouka",
+    "text": "Какой предмет?"
+  },
+  {
+    "file": "schedule2.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_naniwo",
+    "text": "Чем заняться?"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_00save",
+    "text": "Сохранить"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_01load",
+    "text": "Загрузить"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_02qsave",
+    "text": "Быстрое сохранение"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_03qload",
+    "text": "Быстрая загрузка"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_04para",
+    "text": "Параметры"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_05op",
+    "text": "Настройки"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_06man",
+    "text": "Руководство"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_07title",
+    "text": "Главное меню"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "bt_11modoru",
+    "text": "Сцены"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "title_tx",
+    "text": "Меню игры"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_day_getu",
+    "text": "м."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_day_niti",
+    "text": "д."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_day_nokori",
+    "text": "Осталось дней"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_1",
+    "text": "День"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_daytime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_friend",
+    "text": "Близость"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_fupara",
+    "text": "Параметры Футаро"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_nm_nm",
+    "text": "Имя"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route1",
+    "text": "Ветка Итики"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route2",
+    "text": "Ветка Нино"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route3",
+    "text": "Ветка Мику"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route4",
+    "text": "Ветка Ёцубы"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route5",
+    "text": "Ветка Ицуки"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route6",
+    "text": "Общая ветка"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_route7",
+    "text": "Ветка Райхи"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_ei",
+    "text": "АНГ"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_kokui",
+    "text": "ЯПН"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_sei",
+    "text": "Оценки"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_suu",
+    "text": "МАТ"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_sc_sya",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "tx_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd0",
+    "text": "[СОХРАНИТЬ]\nСохранить прогресс."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd1",
+    "text": "[ЗАГРУЗИТЬ]\nПродолжить игру\nс сохранённого места."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd11",
+    "text": "[СЦЕНЫ]\nВернуться к списку сцен."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd2",
+    "text": "[БЫСТРОЕ СОХРАНЕНИЕ]\nБыстро сохранить прогресс."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd3",
+    "text": "[БЫСТРАЯ ЗАГРУЗКА]\nПродолжить игру\nс быстрого сохранения."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd4",
+    "text": "[ПАРАМЕТРЫ]\nПосмотреть параметры\nпятерняшек."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd5",
+    "text": "[НАСТРОЙКИ]\nИзменить настройки игры."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd6",
+    "text": "Открыть руководство."
+  },
+  {
+    "file": "test.psb.m.json",
+    "source": "text_en#000",
+    "icon": "txmd7",
+    "text": "[ГЛАВНОЕ МЕНЮ]\nВернуться в главное меню.\nПрогресс не сохранится."
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "title_test",
+    "text": "Проверка знаний"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_benkyo",
+    "text": "Учёба"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_jiyuu",
+    "text": "Свободное время"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_kyuukei",
+    "text": "Отдых"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_cmd_mesi",
+    "text": "Сбор продуктов"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_fuman",
+    "text": "Недовольна"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_fumandai",
+    "text": "Очень недовольна"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_manzoku",
+    "text": "Довольна"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_manzokudai",
+    "text": "Очень довольна"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_next",
+    "text": "Далее"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_hihei",
+    "text": "Истощение"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_ijyou",
+    "text": "Недомогание"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kenkou",
+    "text": "Здорова"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kigen",
+    "text": "Настр."
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kigewaru",
+    "text": "Настр."
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_kokugo",
+    "text": "ЯПН"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_renai",
+    "text": "Любовь"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_suugaku",
+    "text": "МАТ"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_syakai",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tairyoku",
+    "text": "Силы"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_st_tansaku",
+    "text": "Поиск"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_test_hentou",
+    "text": "Ответ"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname1",
+    "text": "Итика"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname2",
+    "text": "Нино"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname3",
+    "text": "Мику"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_testname5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "kokusuu",
+    "text": "ЯПН   МАТ   ЕСТ   ОБЩ   АНГ   Итог"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "title_test",
+    "text": "Проверка знаний"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "tx_name1",
+    "text": "Итика Накано"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "tx_name2",
+    "text": "Нино Накано"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "tx_name3",
+    "text": "Мику Накано"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "tx_name4",
+    "text": "Ёцуба Накано"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "tx_name5",
+    "text": "Ицуки Накано"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_results_en",
+    "icon": "tx_next",
+    "text": "Далее"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_cmd_start",
+    "text": "Начать день"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_sinmitudo",
+    "text": "Близость"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_hitp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_hp",
+    "text": "СИЛ"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_jyoukyou",
+    "text": "Сост."
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_kigen",
+    "text": "Настр."
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_kokugo",
+    "text": "ЯПН"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_ryouri",
+    "text": "Готовка"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_suugaku",
+    "text": "МАТ"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_syakai",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_tairyoku",
+    "text": "Силы"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_tansaku",
+    "text": "Поиск"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_st_tokui",
+    "text": "Лучший предмет"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_fusoku",
+    "text": "Истощение"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_ijyou",
+    "text": "Недомогание"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_kenkou",
+    "text": "Здорова"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_kigewaru",
+    "text": "Настр."
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_stst_renai",
+    "text": "Влюблена"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname1",
+    "text": "Итика"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname2",
+    "text": "Нино"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname3",
+    "text": "Мику"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname4",
+    "text": "Ёцуба"
+  },
+  {
+    "file": "testresults2.psb.m.json",
+    "source": "text_sc_en",
+    "icon": "tx_testname5",
+    "text": "Ицуки"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "text_en",
+    "icon": "tx_telop_test",
+    "text": "Проверка знаний"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "dialogue_text",
+    "icon": "tx_del",
+    "text": "Удалить\nсохранение?"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "dialogue_text",
+    "icon": "tx_end",
+    "text": "Выйти из игры?"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "dialogue_text",
+    "icon": "tx_overwrite",
+    "text": "Перезаписать\nсохранение?"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "dialogue_text",
+    "icon": "tx_reset",
+    "text": "Сбросить настройки?"
+  },
+  {
+    "file": "dialog.psb.m.json",
+    "source": "dialogue_text",
+    "icon": "tx_title",
+    "text": "Вернуться в главное меню?"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_eng",
+    "text": "Английский"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_koku",
+    "text": "Японский"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_rika",
+    "text": "Естествознание"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_suu",
+    "text": "Математика"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_sya",
+    "text": "Обществознание"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_koku",
+    "text": "ЯПН"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_suu",
+    "text": "МАТ"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_sya",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_main_niti",
+    "text": "д."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_main_tuki",
+    "text": "м."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_maindays",
+    "text": "день"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_mujintou",
+    "text": "Жизнь на острове"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_subdays",
+    "text": "дн."
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_subdaystime_0",
+    "text": "Утро"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_subdaystime_1",
+    "text": "День"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_subdaystime_2",
+    "text": "Вечер"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_subdaystime_3",
+    "text": "Ночь"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_subnokori",
+    "text": "Осталось"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_0",
+    "text": "Вс"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_1",
+    "text": "Пн"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_2",
+    "text": "Вт"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_3",
+    "text": "Ср"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_4",
+    "text": "Чт"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_5",
+    "text": "Пт"
+  },
+  {
+    "file": "main_telop.psb.m.json",
+    "source": "telop_nokori",
+    "icon": "tx_week_6",
+    "text": "Сб"
+  },
+  {
+    "file": "manual.psb.m.json",
+    "source": "text",
+    "icon": "txsys_3back",
+    "text": "Назад"
+  },
+  {
+    "file": "testresults.psb.m.json",
+    "source": "ikusei2",
+    "icon": "title_tx",
+    "text": "Итоги расписания"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_eng",
+    "text": "Английский"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_koku",
+    "text": "Японский"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_rika",
+    "text": "Естествознание"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_suu",
+    "text": "Математика"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_eng_sya",
+    "text": "Обществознание"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_eigo",
+    "text": "АНГ"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_koku",
+    "text": "ЯПН"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_rika",
+    "text": "ЕСТ"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_suu",
+    "text": "МАТ"
+  },
+  {
+    "file": "test_telop.psb.m.json",
+    "source": "telop_mujintou",
+    "icon": "tx_telop_sya",
+    "text": "ОБЩ"
+  },
+  {
+    "file": "loading.psb.m.json",
+    "source": "tex",
+    "icon": "0013",
+    "text": "Загрузка"
+  },
+  {
+    "file": "title.psb.m.json",
+    "source": "title",
+    "icon": "psb_a",
+    "text": "Нажмите A"
+  },
+  {
+    "file": "title.psb.m.json",
+    "source": "title",
+    "icon": "psb_any",
+    "text": "Нажмите любую кнопку"
+  },
+  {
+    "file": "title.psb.m.json",
+    "source": "title",
+    "icon": "psb_ps4",
+    "text": "Нажмите ○"
+  },
+  {
+    "file": "title.psb.m.json",
+    "source": "title",
+    "icon": "psb_ps4b",
+    "text": "Нажмите ×"
+  },
+  {
+    "file": "manual.psb.m.json",
+    "source": "manual#000",
+    "icon": "001",
+    "text": "Предыдущая страница",
+    "background": "#ffffff",
+    "color": "#333333",
+    "fontSize": 28
+  },
+  {
+    "file": "manual.psb.m.json",
+    "source": "manual#001",
+    "icon": "002",
+    "text": "Следующая страница",
+    "background": "#ffffff",
+    "color": "#333333",
+    "fontSize": 28
+  },
+  {
+    "file": "logo.psb.m.json",
+    "source": "logo_trim#002",
+    "icon": "warning_en",
+    "text": "ВНИМАНИЕ\n\nРаспространение игры в интернете без разрешения\nправообладателя и её скачивание из заведомо\nнезаконных источников запрещены законом.\n\nБлагодарим за понимание и сотрудничество.",
+    "background": "#000000",
+    "color": "#ffffff",
+    "fontSize": 30,
+    "stroke": 0
+  }
+]

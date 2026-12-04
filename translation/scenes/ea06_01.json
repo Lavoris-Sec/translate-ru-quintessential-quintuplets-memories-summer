@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А...\\nЭта жареная рыба полусырая!"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "А... Эта жареная рыба полусырая!"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "А... Эта жареная рыба полусырая!"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Ого, точно.\\nЧуть не попались."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Ого, точно. Чуть не попались."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Ого, точно. Чуть не попались."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Хорошо, что я заметила до того, как начала есть."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "А-а, прожарилась только снаружи, да?\\nЧастая ошибка."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "А-а, прожарилась только снаружи, да? Частая ошибка."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "А-а, прожарилась только снаружи, да? Частая ошибка."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Чтобы не расстроить желудки,\\nдавайте пожарим её ещё раз."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Чтобы не расстроить желудки, давайте пожарим её ещё раз."
+  },
+  {
+    "file": "ea06_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Чтобы не расстроить желудки, давайте пожарим её ещё раз."
+  }
+]

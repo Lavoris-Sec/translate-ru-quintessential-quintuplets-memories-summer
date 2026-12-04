@@ -1,0 +1,472 @@
+[
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Вот незадача.\\nПохоже, мы сорвали все плоды с этого дерева."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Вот незадача. Похоже, мы сорвали все плоды с этого дерева."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Вот незадача. Похоже, мы сорвали все плоды с этого дерева."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Правда?\\nПридётся оставить его до следующего года,\\nпока не вырастут новые вкусные плоды."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Правда? Придётся оставить его до следующего года, пока не вырастут новые вкусные плоды."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Правда? Придётся оставить его до следующего года, пока не вырастут новые вкусные плоды."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "А если посадить семена плодов, которые мы любим,\\nв следующем году их будет больше?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "А если посадить семена плодов, которые мы любим, в следующем году их будет больше?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "А если посадить семена плодов, которые мы любим, в следующем году их будет больше?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Я не собираюсь оставаться здесь до следующего года.\\nИ к тому же..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Я не собираюсь оставаться здесь до следующего года. И к тому же..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Я не собираюсь оставаться здесь до следующего года. И к тому же..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Кстати, Ёцуба.\\nВопрос на сообразительность."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Кстати, Ёцуба. Вопрос на сообразительность."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Кстати, Ёцуба. Вопрос на сообразительность."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "А? Почему вдруг?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Допустим, ты посадила саженец персика.\\nКак думаешь, сколько ждать урожая?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Допустим, ты посадила саженец персика. Как думаешь, сколько ждать урожая?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Допустим, ты посадила саженец персика. Как думаешь, сколько ждать урожая?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Хм..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Подсказка: есть известная пословица."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "М-м?\\nРазве есть такая пословица?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "М-м? Разве есть такая пословица?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "М-м? Разве есть такая пословица?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Есть.\\nВ ней кроется большая подсказка."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Есть. В ней кроется большая подсказка."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Есть. В ней кроется большая подсказка."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Пословица про персик... Про персик... Хм..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "А?! Может, вот эта?\\n«Вот так диво: персик и перечное дерево!»"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "А?! Может, вот эта? «Вот так диво: персик и перечное дерево!»"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "А?! Может, вот эта? «Вот так диво: персик и перечное дерево!»"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "А? Ты про эту?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Ой, не та?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Тогда скажи, сколько лет придётся ждать,\\nсудя по этой пословице?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Тогда скажи, сколько лет придётся ждать, судя по этой пословице?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Тогда скажи, сколько лет придётся ждать, судя по этой пословице?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Так..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Думала, посадила персик,\\nа выросло перечное дерево!\\nВот так диво, удивительно!"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Думала, посадила персик, а выросло перечное дерево! Вот так диво, удивительно!"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Думала, посадила персик, а выросло перечное дерево! Вот так диво, удивительно!"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Как-то так?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Это не ответ!"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Точно, ха-ха..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Правильный ответ: «Персику и каштану - три года,\\nхурме - восемь»."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Правильный ответ: «Персику и каштану - три года, хурме - восемь»."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Правильный ответ: «Персику и каштану - три года, хурме - восемь»."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Плоды появляются уже в первый год,\\nно дереву дают подрасти и собирают полноценный урожай\\nтолько с третьего."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Плоды появляются уже в первый год, но дереву дают подрасти и собирают полноценный урожай только с третьего."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Плоды появляются уже в первый год, но дереву дают подрасти и собирают полноценный урожай только с третьего."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Ух ты, хурме нужно восемь лет.\\nА если пройдёт восемь лет..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Ух ты, хурме нужно восемь лет. А если пройдёт восемь лет..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Ух ты, хурме нужно восемь лет. А если пройдёт восемь лет..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Что такое?"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Я попыталась представить нас через восемь лет,\\nно даже не смогла.\\nИнтересно, как мы будем жить."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "Я попыталась представить нас через восемь лет, но даже не смогла. Интересно, как мы будем жить."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "Я попыталась представить нас через восемь лет, но даже не смогла. Интересно, как мы будем жить."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Уверен, вы будете вместе."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "А... Вместе..."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "Вы ведь пятерняшки, что бы ни случилось.\\nДаже если не будете жить рядом."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][3]",
+    "translation": "Вы ведь пятерняшки, что бы ни случилось. Даже если не будете жить рядом."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][4]",
+    "translation": "Вы ведь пятерняшки, что бы ни случилось. Даже если не будете жить рядом."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "...Верно.\\nДаже если мы будем далеко друг от друга."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][3]",
+    "translation": "...Верно. Даже если мы будем далеко друг от друга."
+  },
+  {
+    "file": "up04_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][4]",
+    "translation": "...Верно. Даже если мы будем далеко друг от друга."
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Вы же... так уверенно говорили о своих успехах.\\nИ вот какие оценки вы принесли!!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Вы же... так уверенно говорили о своих успехах. И вот какие оценки вы принесли!!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Вы же... так уверенно говорили о своих успехах. И вот какие оценки вы принесли!!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "А что, мы плохо справились?\\nМожет, проходной балл слишком высокий, Футаро-кун?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "А что, мы плохо справились? Может, проходной балл слишком высокий, Футаро-кун?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "А что, мы плохо справились? Может, проходной балл слишком высокий, Футаро-кун?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Дело не в проходном балле!\\nВсе пятеро ошиблись почти в каждом задании!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Дело не в проходном балле! Все пятеро ошиблись почти в каждом задании!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Дело не в проходном балле! Все пятеро ошиблись почти в каждом задании!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да быть такого не может."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Как же я хотел бы соврать.\\nНеужели наши занятия здесь совсем ничего не дали?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Как же я хотел бы соврать. Неужели наши занятия здесь совсем ничего не дали?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Как же я хотел бы соврать. Неужели наши занятия здесь совсем ничего не дали?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Мне так стыдно..."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "А-ха-ха, а я думала, что сдала."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "...А значит..."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Разумеется, теперь будем заниматься.\\nС утра до ночи, пока за нами не придёт лодка.\\nЯ прослежу, чтобы вы всё усвоили."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Разумеется, теперь будем заниматься. С утра до ночи, пока за нами не придёт лодка. Я прослежу, чтобы вы всё усвоили."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Разумеется, теперь будем заниматься. С утра до ночи, пока за нами не придёт лодка. Я прослежу, чтобы вы всё усвоили."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "А-а-а, ничего не поделаешь, да?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Верно.\\nВ конце концов, это была наша идея."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Верно. В конце концов, это была наша идея."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Верно. В конце концов, это была наша идея."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Готовку предоставьте мне!\\nЯ приготовлю много вкусного,\\nчтобы поднять вам настроение."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Готовку предоставьте мне! Я приготовлю много вкусного, чтобы поднять вам настроение."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Готовку предоставьте мне! Я приготовлю много вкусного, чтобы поднять вам настроение."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "О-о-о... Райха-тян, ты прямо ангел..."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Райха и есть настоящий ангел!"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[0][1][1][1]",
+    "translation": "У-у-у...\\nСолнце такое яркое... голова кружится..."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[0][1][1][3]",
+    "translation": "У-у-у... Солнце такое яркое... голова кружится..."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[0][1][1][4]",
+    "translation": "У-у-у... Солнце такое яркое... голова кружится..."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[1][1][1][1]",
+    "translation": "Ты в порядке, Мику?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[2][1][1][1]",
+    "translation": "Неудивительно.\\nМы два дня без передышки просидели за учёбой."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[2][1][1][3]",
+    "translation": "Неудивительно. Мы два дня без передышки просидели за учёбой."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[2][1][1][4]",
+    "translation": "Неудивительно. Мы два дня без передышки просидели за учёбой."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[3][1][1][1]",
+    "translation": "Эх...\\nА ведь это был наш особенный отпуск на вилле."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[3][1][1][3]",
+    "translation": "Эх... А ведь это был наш особенный отпуск на вилле."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[3][1][1][4]",
+    "translation": "Эх... А ведь это был наш особенный отпуск на вилле."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[4][1][1][1]",
+    "translation": "Хотела бы я, чтобы хороших воспоминаний было побольше."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[5][1][1][1]",
+    "translation": "Когда-нибудь и это непременно станет\\nхорошим воспоминанием."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[5][1][1][3]",
+    "translation": "Когда-нибудь и это непременно станет хорошим воспоминанием."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[5][1][1][4]",
+    "translation": "Когда-нибудь и это непременно станет хорошим воспоминанием."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[6][1][1][1]",
+    "translation": "Было очень весело проводить время\\nс Уэсуги-куном и Райхой-тян."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[6][1][1][3]",
+    "translation": "Было очень весело проводить время с Уэсуги-куном и Райхой-тян."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[6][1][1][4]",
+    "translation": "Было очень весело проводить время с Уэсуги-куном и Райхой-тян."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[7][1][1][1]",
+    "translation": "Эй, вы чего там?\\nСкорее садитесь в лодку."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[7][1][1][3]",
+    "translation": "Эй, вы чего там? Скорее садитесь в лодку."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[7][1][1][4]",
+    "translation": "Эй, вы чего там? Скорее садитесь в лодку."
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[8][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[8][1][1][1]",
+    "translation": "Идём, идём.\\nНу что, пора возвращаться к обычной жизни?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[8][1][1][3]",
+    "translation": "Идём, идём. Ну что, пора возвращаться к обычной жизни?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[8][1][1][4]",
+    "translation": "Идём, идём. Ну что, пора возвращаться к обычной жизни?"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[9][1][1][1]",
+    "translation": "(Вот уж... Я составил сложные задания,\\n учитывая выпускные экзамены, но никак не ожидал\\n ТАКИХ результатов.)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[9][1][1][3]",
+    "translation": "(Вот уж... Я составил сложные задания,  учитывая выпускные экзамены, но никак не ожидал  ТАКИХ результатов.)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[9][1][1][4]",
+    "translation": "(Вот уж... Я составил сложные задания,  учитывая выпускные экзамены, но никак не ожидал  ТАКИХ результатов.)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[10][1][1][1]",
+    "translation": "(Похоже, мне ещё придётся немало потрудиться,\\n чтобы помочь им найти путь к своим мечтам и будущему?)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[10][1][1][3]",
+    "translation": "(Похоже, мне ещё придётся немало потрудиться,  чтобы помочь им найти путь к своим мечтам и будущему?)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[10][1][1][4]",
+    "translation": "(Похоже, мне ещё придётся немало потрудиться,  чтобы помочь им найти путь к своим мечтам и будущему?)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[11][1][1][1]",
+    "translation": "(Ну и ну...\\n Сколько же хлопот с этими пятерняшками.)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[11][1][1][3]",
+    "translation": "(Ну и ну...  Сколько же хлопот с этими пятерняшками.)"
+  },
+  {
+    "file": "go_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].texts[11][1][1][4]",
+    "translation": "(Ну и ну...  Сколько же хлопот с этими пятерняшками.)"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "steamAppId": 2507610,
+  "buildId": "13840879",
+  "files": [
+    {
+      "name": "scenario_info.psb.m",
+      "sha256": "654ebbe7a774edbfef13f0c4a26bdf84fe7b4a4b20afde980e4c7784c266d2fa",
+      "size": 17917
+    },
+    {
+      "name": "scenario_body.bin",
+      "sha256": "3eb278afb4b713f8404f098be12a6d327a302091aa02d1f599a470d2a70e2665",
+      "size": 9995644
+    },
+    {
+      "name": "config_info.psb.m",
+      "sha256": "7ee6a6c556e823e24742baa634f61a5e0fac1364f01f682737aa1c05c4181802",
+      "size": 501
+    },
+    {
+      "name": "config_body.bin",
+      "sha256": "e33349ddedb908068aa386079e46df105ba0c62c1c0c8a811b7e1aa395d98575",
+      "size": 31481
+    },
+    {
+      "name": "font_info.psb.m",
+      "sha256": "9ba914f81bd4f92fa98e002dd940517176e8142887d54e16924fbccbb662afde",
+      "size": 389
+    },
+    {
+      "name": "font_body.bin",
+      "sha256": "a13302b7ede4047172953104d049102c752ad73cc92d6be5092f67790a80dabb",
+      "size": 9824998
+    },
+    {
+      "name": "motion_info.psb.m",
+      "sha256": "8729444710fd09a811b289fc07f0903dc2621abd7d675e1ca7b51545389e3794",
+      "size": 1343
+    },
+    {
+      "name": "motion_body.bin",
+      "sha256": "9e7003f3addc835d49dfab44434a0244747dcad634c2d859a3f058eefcccab90",
+      "size": 102709175
+    },
+    {
+      "name": "image_info.psb.m",
+      "sha256": "f2203f80117c52876268f1fc3f62d7f9bfe05d1fb7a850b6026a3dbf0d58ec85",
+      "size": 220791
+    },
+    {
+      "name": "image_body.bin",
+      "sha256": "5d09cd392667ea19e3e3c4f948bed429a23f788e58b0c70c1cb0f027b4da971b",
+      "size": 3258970810
+    }
+  ]
+}

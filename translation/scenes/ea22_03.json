@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Всё-таки средняя прожарка лучше всего подходит стейку."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Он нежный и очень сочный.\\nОтлично приготовлен."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Он нежный и очень сочный. Отлично приготовлен."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Он нежный и очень сочный. Отлично приготовлен."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Для всего есть лучший способ,\\nбудь то прожарка стейка или выбор приправ."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Для всего есть лучший способ, будь то прожарка стейка или выбор приправ."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Для всего есть лучший способ, будь то прожарка стейка или выбор приправ."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Ты только перед едой начинаешь говорить как отличница."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Ты только перед едой начинаешь говорить как отличница."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Ты только перед едой начинаешь говорить как отличница."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Ну, меня устроит и слабая, и средняя прожарка."
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea22_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "...Это так на тебя похоже, Фу-кун."
+  }
+]

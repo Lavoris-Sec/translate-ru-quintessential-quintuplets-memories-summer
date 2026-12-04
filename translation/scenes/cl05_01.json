@@ -1,0 +1,282 @@
+[
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Э-эй, Райха?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "(И здесь её нет.)"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Вы ищете Райху-тян?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "А, Ицуки.\\nДа, ты её нигде не видела?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "А, Ицуки. Да, ты её нигде не видела?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "А, Ицуки. Да, ты её нигде не видела?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Нет, не видела, но...\\nможет быть, она в кладовой?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Нет, не видела, но... может быть, она в кладовой?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Нет, не видела, но... может быть, она в кладовой?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "В кладовой?\\nВроде Райхе незачем туда идти,\\nно ладно, проверю."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "В кладовой? Вроде Райхе незачем туда идти, но ладно, проверю."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "В кладовой? Вроде Райхе незачем туда идти, но ладно, проверю."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "А, Райха!\\nЯ тебя искал, где ты была?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "А, Райха! Я тебя искал, где ты была?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "А, Райха! Я тебя искал, где ты была?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "В кладовой.\\nМы с Нино проверяли, сколько еды осталось."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "В кладовой. Мы с Нино проверяли, сколько еды осталось."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "В кладовой. Мы с Нино проверяли, сколько еды осталось."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Правда?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Ну вот видите?\\nЯ была права."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Ну вот видите? Я была права."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Ну вот видите? Я была права."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Откуда ты знала?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Ну... наверное, благодаря любви."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "ЧТО-О? Любви?!\\nИ ты говоришь это прямо перед её родным братом?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "ЧТО-О? Любви?! И ты говоришь это прямо перед её родным братом?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "ЧТО-О? Любви?! И ты говоришь это прямо перед её родным братом?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "О? Но ведь вы сами не смогли её найти?\\nИ после этого такое говорите?\\nВас это расстраивает?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "О? Но ведь вы сами не смогли её найти? И после этого такое говорите? Вас это расстраивает?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "О? Но ведь вы сами не смогли её найти? И после этого такое говорите? Вас это расстраивает?"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Н-ничего меня не расстраивает!\\nТы просто наугад сказала и попала в точку."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Н-ничего меня не расстраивает! Ты просто наугад сказала и попала в точку."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Н-ничего меня не расстраивает! Ты просто наугад сказала и попала в точку."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Неправда! Мы с Райхой-тян близки.\\nНа свете есть и другие узы, кроме семейных."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Неправда! Мы с Райхой-тян близки. На свете есть и другие узы, кроме семейных."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Неправда! Мы с Райхой-тян близки. На свете есть и другие узы, кроме семейных."
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Гр-р...!"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "cl05_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Братик, зачем вы соревнуетесь?"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Это... ведь соба?"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Ага, сказали, что соба с темпурой."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Но овощная темпура раскрошилась,\\nи под ней не видно лапши."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Но овощная темпура раскрошилась, и под ней не видно лапши."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Но овощная темпура раскрошилась, и под ней не видно лапши."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "...Выглядит неважно,\\nно приготовлено как надо, так что всё нормально."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "...Выглядит неважно, но приготовлено как надо, так что всё нормально."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "...Выглядит неважно, но приготовлено как надо, так что всё нормально."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да... Лапша впитывает бульон\\nи размокает."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Да... Лапша впитывает бульон и размокает."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Да... Лапша впитывает бульон и размокает."
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Э-это нехорошо!\\nДавайте скорее есть!"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Э-это нехорошо! Давайте скорее есть!"
+  },
+  {
+    "file": "ea09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Э-это нехорошо! Давайте скорее есть!"
+  }
+]

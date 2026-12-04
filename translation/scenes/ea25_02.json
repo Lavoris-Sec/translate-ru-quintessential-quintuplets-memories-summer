@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О, сегодня фруктовый суп.\\nНо разве он и правда такой простой?"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "О, сегодня фруктовый суп. Но разве он и правда такой простой?"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "О, сегодня фруктовый суп. Но разве он и правда такой простой?"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Давайте попробуем."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "...Немного отличается от десерта, да?"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Оказывается, фрукты можно использовать где угодно.\\nДаже в горячем виде они бывают вкусными."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Оказывается, фрукты можно использовать где угодно. Даже в горячем виде они бывают вкусными."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Оказывается, фрукты можно использовать где угодно. Даже в горячем виде они бывают вкусными."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да, настоящее открытие."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Но кажется, что одного вида фруктов\\nздесь немного не хватает..."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Но кажется, что одного вида фруктов здесь немного не хватает..."
+  },
+  {
+    "file": "ea25_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Но кажется, что одного вида фруктов здесь немного не хватает..."
+  }
+]

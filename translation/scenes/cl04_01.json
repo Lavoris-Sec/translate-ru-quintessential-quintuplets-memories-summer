@@ -1,0 +1,392 @@
+[
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Уэсуги-сан,\\nя хотела вас кое о чём спросить."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Уэсуги-сан, я хотела вас кое о чём спросить."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Уэсуги-сан, я хотела вас кое о чём спросить."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "О чём?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "В Японии водятся акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Акулы?\\nИх можно увидеть в океанариуме."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Акулы? Их можно увидеть в океанариуме."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Акулы? Их можно увидеть в океанариуме."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "А, я не так выразилась, простите.\\nВ японских морях водятся дикие акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "А, я не так выразилась, простите. В японских морях водятся дикие акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "А, я не так выразилась, простите. В японских морях водятся дикие акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Да, конечно."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "О-о-о!\\nЗначит, они есть и в воде вокруг этого острова?!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "О-о-о! Значит, они есть и в воде вокруг этого острова?!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "О-о-о! Значит, они есть и в воде вокруг этого острова?!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ну, кто знает.\\nЯ не слишком хорошо в этом разбираюсь%p-2;――"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Ну, кто знает. Я не слишком хорошо в этом разбираюсь%p-2;――"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Ну, кто знает. Я не слишком хорошо в этом разбираюсь%p-2;――"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Погоди, ты что, видела здесь акулу?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Нет, дело не в том, что я её не видела!\\nЯ ХОЧУ её увидеть! Дикую акулу!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Нет, дело не в том, что я её не видела! Я ХОЧУ её увидеть! Дикую акулу!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Нет, дело не в том, что я её не видела! Я ХОЧУ её увидеть! Дикую акулу!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Что-то ты слишком оживилась.\\nТебе нравятся акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Что-то ты слишком оживилась. Тебе нравятся акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Что-то ты слишком оживилась. Тебе нравятся акулы?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "ОБОЖАЮ!\\nЯ посмотрела все фильмы про акул!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "ОБОЖАЮ! Я посмотрела все фильмы про акул!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "ОБОЖАЮ! Я посмотрела все фильмы про акул!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "(Значит, у неё такое увлечение...)"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Как любительнице фильмов про акул,\\nмне хочется ощутить их мощь вблизи."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Как любительнице фильмов про акул, мне хочется ощутить их мощь вблизи."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Как любительнице фильмов про акул, мне хочется ощутить их мощь вблизи."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "И чего ты ожидаешь?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Конечно же, битвы людей с акулами за выживание!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Конечно же, битвы людей с акулами за выживание!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Конечно же, битвы людей с акулами за выживание!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Я бы не хотел в такое попасть.\\nДа и акулы не настолько свирепые создания."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Я бы не хотел в такое попасть. Да и акулы не настолько свирепые создания."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Я бы не хотел в такое попасть. Да и акулы не настолько свирепые создания."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "А? Правда?\\nНо очень большая акула может проглотить человека целиком?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "А? Правда? Но очень большая акула может проглотить человека целиком?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "А? Правда? Но очень большая акула может проглотить человека целиком?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Если ты про больших, вроде китовой акулы,\\nто они питаются в основном планктоном.\\nНа людей не нападают."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Если ты про больших, вроде китовой акулы, то они питаются в основном планктоном. На людей не нападают."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Если ты про больших, вроде китовой акулы, то они питаются в основном планктоном. На людей не нападают."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "На людей нападают от силы десяток видов акул.\\nБелые акулы известны всем, но они ведь не нападают\\nна людей без разбора%p-2;――"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "На людей нападают от силы десяток видов акул. Белые акулы известны всем, но они ведь не нападают на людей без разбора%p-2;――"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "На людей нападают от силы десяток видов акул. Белые акулы известны всем, но они ведь не нападают на людей без разбора%p-2;――"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Вы не понимаете, Уэсуги-сан."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "А? Чего не понимаю?"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Фильмы про акул - это не логика, а романтика!"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Эх, вот оно что.\\nЕсли дело в романтике, тут я бессилен."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Эх, вот оно что. Если дело в романтике, тут я бессилен."
+  },
+  {
+    "file": "cl04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Эх, вот оно что. Если дело в романтике, тут я бессилен."
+  }
+]

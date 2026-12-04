@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Что это такое?!"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "А? Что случилось?\\nОчень вкусно запеклось."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "А? Что случилось? Очень вкусно запеклось."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "А? Что случилось? Очень вкусно запеклось."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Здесь нет приправ.\\nЭто просто рыба, завёрнутая в фольгу и запечённая."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Здесь нет приправ. Это просто рыба, завёрнутая в фольгу и запечённая."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Здесь нет приправ. Это просто рыба, завёрнутая в фольгу и запечённая."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "А, значит, простая рыба в фольге без приправ."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Сейчас не время шутить."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Если пресно, разве нельзя приправить по вкусу?\\nВот соевый соус."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Если пресно, разве нельзя приправить по вкусу? Вот соевый соус."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Если пресно, разве нельзя приправить по вкусу? Вот соевый соус."
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea21_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Эх, ну ничего не понимаю..."
+  }
+]

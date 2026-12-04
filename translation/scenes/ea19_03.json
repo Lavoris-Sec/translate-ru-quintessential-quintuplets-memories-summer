@@ -1,0 +1,72 @@
+[
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О-о-о! Вкусно!"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Да, вкус в самый раз, отлично получилось."
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "С хлебом просто невозможно остановиться!"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Ицуки, еда никуда не убежит, не волнуйся."
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "...Я принесу воды."
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Хи-хи, мы на необитаемом острове,\\nа такое чувство, будто обедаем на курорте."
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Хи-хи, мы на необитаемом острове, а такое чувство, будто обедаем на курорте."
+  },
+  {
+    "file": "ea19_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Хи-хи, мы на необитаемом острове, а такое чувство, будто обедаем на курорте."
+  }
+]

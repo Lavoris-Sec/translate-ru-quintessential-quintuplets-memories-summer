@@ -1,0 +1,357 @@
+[
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Фу-кун, принесёшь тарелки?\\nПо одной прямоугольной на каждого."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Фу-кун, принесёшь тарелки? По одной прямоугольной на каждого."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Фу-кун, принесёшь тарелки? По одной прямоугольной на каждого."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Нам правда столько нужно?\\nЕсли подать на общем блюде,\\nпосуды мыть придётся меньше."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Нам правда столько нужно? Если подать на общем блюде, посуды мыть придётся меньше."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Нам правда столько нужно? Если подать на общем блюде, посуды мыть придётся меньше."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Господи, ты совсем ничего не понимаешь."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "На общем блюде подают то, что хорошо выглядит,\\nдаже если его немного перемешать, например салат."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "На общем блюде подают то, что хорошо выглядит, даже если его немного перемешать, например салат."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "На общем блюде подают то, что хорошо выглядит, даже если его немного перемешать, например салат."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Основные блюда, например рыбу или мясо,\\nнужно красиво оформлять для каждого отдельно."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Основные блюда, например рыбу или мясо, нужно красиво оформлять для каждого отдельно."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Основные блюда, например рыбу или мясо, нужно красиво оформлять для каждого отдельно."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Мы не в ресторане.\\nМеня устроит и общее блюдо."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Мы не в ресторане. Меня устроит и общее блюдо."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Мы не в ресторане. Меня устроит и общее блюдо."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Фу-кун, готовка нужна не только для того,\\nчтобы набить живот. Красиво поданная еда радует глаз."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Фу-кун, готовка нужна не только для того, чтобы набить живот. Красиво поданная еда радует глаз."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Фу-кун, готовка нужна не только для того, чтобы набить живот. Красиво поданная еда радует глаз."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Ты ведь только что подумал,\\nчто красивой подачей сыт не будешь?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Ты ведь только что подумал, что красивой подачей сыт не будешь?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Ты ведь только что подумал, что красивой подачей сыт не будешь?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Но это же правда, разве нет?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Я понимаю, почему тебе это кажется глупостью,\\nособенно в нашей ситуации, когда продуктов мало."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Я понимаю, почему тебе это кажется глупостью, особенно в нашей ситуации, когда продуктов мало."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Я понимаю, почему тебе это кажется глупостью, особенно в нашей ситуации, когда продуктов мало."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Понимаю, но именно поэтому нам НУЖНО\\nнемного душевного простора."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Знаешь, что будет, если целый месяц\\nносить дорогие украшения?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Знаешь, что будет, если целый месяц носить дорогие украшения?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Знаешь, что будет, если целый месяц носить дорогие украшения?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Не знаю.\\nЧто будет?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Не знаю. Что будет?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Не знаю. Что будет?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Появится уверенность в себе.\\nЛюди могут измениться, просто зная,\\nчто у них есть что-то ценное."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Появится уверенность в себе. Люди могут измениться, просто зная, что у них есть что-то ценное."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Появится уверенность в себе. Люди могут измениться, просто зная, что у них есть что-то ценное."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "С едой то же самое.\\nМы подаём её не только ради насыщения."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "С едой то же самое. Мы подаём её не только ради насыщения."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "С едой то же самое. Мы подаём её не только ради насыщения."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Важно приготовить еду так, чтобы люди получили\\nудовольствие и с нетерпением ждали следующей трапезы."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Важно приготовить еду так, чтобы люди получили удовольствие и с нетерпением ждали следующей трапезы."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Важно приготовить еду так, чтобы люди получили удовольствие и с нетерпением ждали следующей трапезы."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Ого.\\nКакая замечательная мысль."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Ого. Какая замечательная мысль."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Ого. Какая замечательная мысль."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Не знаю, разве это не немного напыщенно?"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ты и правда ничего не понимаешь.\\nВпрочем, у тебя своеобразное чувство вкуса..."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Ты и правда ничего не понимаешь. Впрочем, у тебя своеобразное чувство вкуса..."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Ты и правда ничего не понимаешь. Впрочем, у тебя своеобразное чувство вкуса..."
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Я открою тебе новый мир, Фу-кун."
+  }
+]

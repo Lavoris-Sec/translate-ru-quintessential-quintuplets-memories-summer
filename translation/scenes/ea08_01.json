@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Ого, паста с овощами, как полезно."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "...М? Немного водянистая.\\nИз овощей вышло слишком много влаги,\\nи вкус стал пресным."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "...М? Немного водянистая. Из овощей вышло слишком много влаги, и вкус стал пресным."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "...М? Немного водянистая. Из овощей вышло слишком много влаги, и вкус стал пресным."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "А, теперь заметила.\\nНо если представить, что это суп с пастой,\\nможет, получится съесть?"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "А, теперь заметила. Но если представить, что это суп с пастой, может, получится съесть?"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "А, теперь заметила. Но если представить, что это суп с пастой, может, получится съесть?"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Ни за что.\\nБульон жидкий и невкусный."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Ни за что. Бульон жидкий и невкусный."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Ни за что. Бульон жидкий и невкусный."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Может, посолить?"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Это... как-то уныло, не находишь?"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Подождите минутку.\\nПопробую переделать это во что-нибудь другое."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Подождите минутку. Попробую переделать это во что-нибудь другое."
+  },
+  {
+    "file": "ea08_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Подождите минутку. Попробую переделать это во что-нибудь другое."
+  }
+]

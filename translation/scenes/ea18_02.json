@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Это якисоба!\\nЯ по запаху узнала!"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Это якисоба! Я по запаху узнала!"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Это якисоба! Я по запаху узнала!"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "И правда такой сильный запах.\\nПора есть."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "И правда такой сильный запах. Пора есть."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "И правда такой сильный запах. Пора есть."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Обе"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "А..."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "М? Что случилось?\\nНевкусно?"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "М? Что случилось? Невкусно?"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "М? Что случилось? Невкусно?"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Довольно вкусно."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Братик, овощи здесь почти сырые,\\nтак что я пожарю их ещё немного."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Братик, овощи здесь почти сырые, так что я пожарю их ещё немного."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Братик, овощи здесь почти сырые, так что я пожарю их ещё немного."
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea18_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "А..."
+  }
+]

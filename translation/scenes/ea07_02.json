@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Ого!\\nСегодня в хот-догах так много овощей!"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Ого! Сегодня в хот-догах так много овощей!"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Ого! Сегодня в хот-догах так много овощей!"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Такой свежий вкус,\\nа продуктов понадобилось совсем немного...\\nХорошо придумано."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Такой свежий вкус, а продуктов понадобилось совсем немного... Хорошо придумано."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Такой свежий вкус, а продуктов понадобилось совсем немного... Хорошо придумано."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Просто, но размер немного великоват."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Хрум, хрум..."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да, салат так приятно хрустит, Уэсуги-сан."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Да, салат так приятно хрустит, Уэсуги-сан."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Да, салат так приятно хрустит, Уэсуги-сан."
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "(Приятно хрустит...\\n Интересно, это она хвалит еду?)"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "(Приятно хрустит...  Интересно, это она хвалит еду?)"
+  },
+  {
+    "file": "ea07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "(Приятно хрустит...  Интересно, это она хвалит еду?)"
+  }
+]

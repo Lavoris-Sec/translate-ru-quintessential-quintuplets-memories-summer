@@ -1,0 +1,572 @@
+[
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "...Температура всё ещё высокая, да?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Если бы тогда мы пошли вместе,\nа не попросили её остаться,\nэтого бы не случилось..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Если бы тогда мы пошли вместе,\nа не попросили её остаться,\nэтого бы не случилось..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Если бы тогда мы пошли вместе,\nа не попросили её остаться,\nэтого бы не случилось..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Это всё, что я могу сейчас сделать для тебя, Райха-тян..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Если у этого кристалла правда есть таинственная сила..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Пожалуйста, одолжи нам свою силу,\nчтобы Райха-тян поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Пожалуйста, одолжи нам свою силу,\nчтобы Райха-тян поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Пожалуйста, одолжи нам свою силу,\nчтобы Райха-тян поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ицуки, я вхожу."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Мику?\nРазве ещё не время меняться?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Мику?\nРазве ещё не время меняться?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Мику?\nРазве ещё не время меняться?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Да, ещё немного.\nКак Райха-тян?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Да, ещё немного.\nКак Райха-тян?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Да, ещё немного.\nКак Райха-тян?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Сейчас она спит спокойно,\nно температура не падает..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Сейчас она спит спокойно,\nно температура не падает..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Сейчас она спит спокойно,\nно температура не падает..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Вот как..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "А, это...\nКристалл у подушки Райхи-тян?\nТы положила его туда, Ицуки?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "А, это...\nКристалл у подушки Райхи-тян?\nТы положила его туда, Ицуки?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "А, это...\nКристалл у подушки Райхи-тян?\nТы положила его туда, Ицуки?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Да, согласно легенде,\nон должен защищать своего владельца...\nХотя это может быть лишь пустая надежда."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Да, согласно легенде,\nон должен защищать своего владельца...\nХотя это может быть лишь пустая надежда."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Да, согласно легенде,\nон должен защищать своего владельца...\nХотя это может быть лишь пустая надежда."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Значит, у тебя была та же мысль."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Это нормально?\nТы ведь собиралась отдать его Уэсуги-куну?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Это нормально?\nТы ведь собиралась отдать его Уэсуги-куну?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Это нормально?\nТы ведь собиралась отдать его Уэсуги-куну?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Всё нормально.\nЭто не имеет отношения к Футаро,\nя просто хочу, чтобы Райха-тян поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Всё нормально.\nЭто не имеет отношения к Футаро,\nя просто хочу, чтобы Райха-тян поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Всё нормально.\nЭто не имеет отношения к Футаро,\nя просто хочу, чтобы Райха-тян поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Я вхожу."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Нино?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "О, здесь и Мику.\nЗначит..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "О, здесь и Мику.\nЗначит..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "О, здесь и Мику.\nЗначит..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "А, я так и знала.\nТы пришла отдать свой кристалл Райхе-тян."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "А, я так и знала.\nТы пришла отдать свой кристалл Райхе-тян."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "А, я так и знала.\nТы пришла отдать свой кристалл Райхе-тян."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Это нормально, Нино?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Это ради Райхи-тян.\nЯ не против его отдать."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Это ради Райхи-тян.\nЯ не против его отдать."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Это ради Райхи-тян.\nЯ не против его отдать."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "К тому же\nмне не нужно полагаться на силу какой-то легенды.\nЯ сама заставлю Фу-куна обратить на меня внимание."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "К тому же\nмне не нужно полагаться на силу какой-то легенды.\nЯ сама заставлю Фу-куна обратить на меня внимание."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "К тому же\nмне не нужно полагаться на силу какой-то легенды.\nЯ сама заставлю Фу-куна обратить на меня внимание."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Вот, все здесь.\nКак я и говорила."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Вот, все здесь.\nКак я и говорила."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Вот, все здесь.\nКак я и говорила."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Ёцуба, Ицуки.\nВы двое тоже пришли."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "Ёцуба, Ицуки.\nВы двое тоже пришли."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "Ёцуба, Ицуки.\nВы двое тоже пришли."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Да. Как и ожидалось,\nвсе мы думаем об одном и том же."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Да. Как и ожидалось,\nвсе мы думаем об одном и том же."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Да. Как и ожидалось,\nвсе мы думаем об одном и том же."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "Я молюсь, чтобы Райха-тян скорее поправилась..."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "Райха-тян...\nТы не должна сдаться из-за какой-то болезни."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][3]",
+    "translation": "Райха-тян...\nТы не должна сдаться из-за какой-то болезни."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][4]",
+    "translation": "Райха-тян...\nТы не должна сдаться из-за какой-то болезни."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "Есть пять легендарных кристаллов,\nтак что Райха-тян обязательно скоро поправится."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][3]",
+    "translation": "Есть пять легендарных кристаллов,\nтак что Райха-тян обязательно скоро поправится."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][4]",
+    "translation": "Есть пять легендарных кристаллов,\nтак что Райха-тян обязательно скоро поправится."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][1]",
+    "translation": "...Мы правда ладим только в такие моменты,\nда?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][3]",
+    "translation": "...Мы правда ладим только в такие моменты,\nда?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][4]",
+    "translation": "...Мы правда ладим только в такие моменты,\nда?"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][1]",
+    "translation": "В конце концов, мы пятерняшки."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][1]",
+    "translation": "Да, мы пятерняшки."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][1]",
+    "translation": "Да, а милота Райхи-тян настолько велика,\nчто может тронуть весь мир. Это неизбежно."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][3]",
+    "translation": "Да, а милота Райхи-тян настолько велика,\nчто может тронуть весь мир. Это неизбежно."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][4]",
+    "translation": "Да, а милота Райхи-тян настолько велика,\nчто может тронуть весь мир. Это неизбежно."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][1]",
+    "translation": "Хе-хе, это правда."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][1]",
+    "translation": "...Райха-тян, Уэсуги-кун\nи все мы желаем, чтобы ты скорее поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][3]",
+    "translation": "...Райха-тян, Уэсуги-кун\nи все мы желаем, чтобы ты скорее поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][4]",
+    "translation": "...Райха-тян, Уэсуги-кун\nи все мы желаем, чтобы ты скорее поправилась."
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_26.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][1]",
+    "translation": "Пожалуйста, не проигрывай этой болезни, хорошо?"
+  }
+]

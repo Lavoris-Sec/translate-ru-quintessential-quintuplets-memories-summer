@@ -1,0 +1,557 @@
+[
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Посмотреть обучение по составлению расписания?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].searchtext",
+    "translation": "Посмотреть обучение по составлению расписания?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].speechtext",
+    "translation": "Посмотреть обучение по составлению расписания?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].text",
+    "translation": "Посмотреть обучение по составлению расписания?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].searchtext",
+    "translation": "Посмотреть обучение"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].speechtext",
+    "translation": "Посмотреть обучение"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].text",
+    "translation": "Посмотреть обучение"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].searchtext",
+    "translation": "Пропустить обучение"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].speechtext",
+    "translation": "Пропустить обучение"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].text",
+    "translation": "Пропустить обучение"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][1]",
+    "translation": "Сейчас я объясню, как работает составление расписания."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][1]",
+    "translation": "...Что? Эм?\\nЧ-что это вдруг?\\nКакое ещё расписание?!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][3]",
+    "translation": "...Что? Эм? Ч-что это вдруг? Какое ещё расписание?!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][4]",
+    "translation": "...Что? Эм? Ч-что это вдруг? Какое ещё расписание?!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][1]",
+    "translation": "П-прошу прощения!\\nПожалуйста, объясните!!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][3]",
+    "translation": "П-прошу прощения! Пожалуйста, объясните!!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][4]",
+    "translation": "П-прошу прощения! Пожалуйста, объясните!!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][1]",
+    "translation": "(Даже после объяснений отца\\n я всё равно ничего не понимаю,\\n так что лучше помолчу и послушаю...)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][3]",
+    "translation": "(Даже после объяснений отца  я всё равно ничего не понимаю,  так что лучше помолчу и послушаю...)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][4]",
+    "translation": "(Даже после объяснений отца  я всё равно ничего не понимаю,  так что лучше помолчу и послушаю...)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[5][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[5][1][1][1]",
+    "translation": "Игровой день разделён на три периода:\\nутро, день и вечер."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[5][1][1][3]",
+    "translation": "Игровой день разделён на три периода: утро, день и вечер."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[5][1][1][4]",
+    "translation": "Игровой день разделён на три периода: утро, день и вечер."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[6][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[6][1][1][1]",
+    "translation": "Если не происходит особого события,\\nв каждом периоде будут учёба и готовка."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[6][1][1][3]",
+    "translation": "Если не происходит особого события, в каждом периоде будут учёба и готовка."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[6][1][1][4]",
+    "translation": "Если не происходит особого события, в каждом периоде будут учёба и готовка."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[7][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[7][1][1][1]",
+    "translation": "Во время учёбы вы можете составить расписание\\nмоих дочерей и выбрать, кому помогать."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[7][1][1][3]",
+    "translation": "Во время учёбы вы можете составить расписание моих дочерей и выбрать, кому помогать."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[7][1][1][4]",
+    "translation": "Во время учёбы вы можете составить расписание моих дочерей и выбрать, кому помогать."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[8][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[8][1][1][1]",
+    "translation": "Прошу вас следить за параметрами моих дочерей,\\nсоставлять подходящее расписание\\nи повышать уровень их знаний."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[8][1][1][3]",
+    "translation": "Прошу вас следить за параметрами моих дочерей, составлять подходящее расписание и повышать уровень их знаний."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[8][1][1][4]",
+    "translation": "Прошу вас следить за параметрами моих дочерей, составлять подходящее расписание и повышать уровень их знаний."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[9][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[9][1][1][1]",
+    "translation": "Особое внимание следует уделять\\nнастроению и здоровью."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[9][1][1][3]",
+    "translation": "Особое внимание следует уделять настроению и здоровью."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[9][1][1][4]",
+    "translation": "Особое внимание следует уделять настроению и здоровью."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[10][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[10][1][1][1]",
+    "translation": "Показатель здоровья отражает запас физических сил."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[11][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[11][1][1][1]",
+    "translation": "Если любой из этих показателей низок,\\nесть вероятность, что девушка потеряет сознание."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[11][1][1][3]",
+    "translation": "Если любой из этих показателей низок, есть вероятность, что девушка потеряет сознание."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[11][1][1][4]",
+    "translation": "Если любой из этих показателей низок, есть вероятность, что девушка потеряет сознание."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[12][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[12][1][1][1]",
+    "translation": "В таком случае она не выполнит запланированное\\nна этот период занятие, а её знания\\nзначительно ухудшатся."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[12][1][1][3]",
+    "translation": "В таком случае она не выполнит запланированное на этот период занятие, а её знания значительно ухудшатся."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[12][1][1][4]",
+    "translation": "В таком случае она не выполнит запланированное на этот период занятие, а её знания значительно ухудшатся."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[13][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[13][1][1][1]",
+    "translation": "И тогда она не сможет хорошо справиться\\nс подготовленным вами тестом, не так ли?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[13][1][1][3]",
+    "translation": "И тогда она не сможет хорошо справиться с подготовленным вами тестом, не так ли?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[13][1][1][4]",
+    "translation": "И тогда она не сможет хорошо справиться с подготовленным вами тестом, не так ли?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[14][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[14][1][1][1]",
+    "translation": "Прошу вас быть осторожнее."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[15][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[15][1][1][1]",
+    "translation": "Разумеется, недопустимо браться за руководство\\nи при этом не заботиться о состоянии остальных."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[15][1][1][3]",
+    "translation": "Разумеется, недопустимо браться за руководство и при этом не заботиться о состоянии остальных."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[15][1][1][4]",
+    "translation": "Разумеется, недопустимо браться за руководство и при этом не заботиться о состоянии остальных."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[16][1][1][1]",
+    "translation": "(При составлении расписания две или более сестры\\n не могут изучать один предмет\\n или собирать еду в одном месте.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[16][1][1][3]",
+    "translation": "(При составлении расписания две или более сестры  не могут изучать один предмет  или собирать еду в одном месте.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[16][1][1][4]",
+    "translation": "(При составлении расписания две или более сестры  не могут изучать один предмет  или собирать еду в одном месте.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[17][1][1][1]",
+    "translation": "(Пожалуйста, учитывайте это.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[18][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[18][1][1][1]",
+    "translation": "Теперь о готовке."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[19][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[19][1][1][1]",
+    "translation": "Здесь вам нужно выбрать, кто будет готовить\\nи какое блюдо вы хотите приготовить."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[19][1][1][3]",
+    "translation": "Здесь вам нужно выбрать, кто будет готовить и какое блюдо вы хотите приготовить."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[19][1][1][4]",
+    "translation": "Здесь вам нужно выбрать, кто будет готовить и какое блюдо вы хотите приготовить."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[20][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[20][1][1][1]",
+    "translation": "Разумеется, без ингредиентов приготовить еду нельзя.\\nЕсли отказаться от готовки, настроение и здоровье\\nдевушек значительно ухудшатся."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[20][1][1][3]",
+    "translation": "Разумеется, без ингредиентов приготовить еду нельзя. Если отказаться от готовки, настроение и здоровье девушек значительно ухудшатся."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[20][1][1][4]",
+    "translation": "Разумеется, без ингредиентов приготовить еду нельзя. Если отказаться от готовки, настроение и здоровье девушек значительно ухудшатся."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[21][1][1][1]",
+    "translation": "(Нельзя назначить одного персонажа\\n дежурным по кухне больше одного раза в день.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[21][1][1][3]",
+    "translation": "(Нельзя назначить одного персонажа  дежурным по кухне больше одного раза в день.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[21][1][1][4]",
+    "translation": "(Нельзя назначить одного персонажа  дежурным по кухне больше одного раза в день.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[22][1][1][1]",
+    "translation": "(На это тоже следует обратить внимание.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[22][1][1][3]",
+    "translation": "(На это тоже следует обратить внимание.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[22][1][1][4]",
+    "translation": "(На это тоже следует обратить внимание.)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[23][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[23][1][1][1]",
+    "translation": "На этом объяснение составления расписания окончено."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[23][1][1][3]",
+    "translation": "На этом объяснение составления расписания окончено."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[23][1][1][4]",
+    "translation": "На этом объяснение составления расписания окончено."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[24][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[24][1][1][1]",
+    "translation": "Учёба, готовка и сбор продуктов."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[25][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[25][1][1][1]",
+    "translation": "Правильно распределяя время между этими занятиями,\\nвы непременно улучшите успеваемость моих дочерей."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[25][1][1][3]",
+    "translation": "Правильно распределяя время между этими занятиями, вы непременно улучшите успеваемость моих дочерей."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[25][1][1][4]",
+    "translation": "Правильно распределяя время между этими занятиями, вы непременно улучшите успеваемость моих дочерей."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[26][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[26][1][1][1]",
+    "translation": "Что ж, Уэсуги-кун."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[27][1][1][0]",
+    "translation": "Маруо Накано"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[27][1][1][1]",
+    "translation": "Я рассчитываю, что мои дочери\\nблагополучно вернутся домой."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[27][1][1][3]",
+    "translation": "Я рассчитываю, что мои дочери благополучно вернутся домой."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[27][1][1][4]",
+    "translation": "Я рассчитываю, что мои дочери благополучно вернутся домой."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[28][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[28][1][1][1]",
+    "translation": "Д-да!"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[29][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[29][1][1][1]",
+    "translation": "Братик? Что с тобой вдруг?"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[30][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[30][1][1][1]",
+    "translation": "А, нет, ничего..."
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[31][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[31][1][1][1]",
+    "translation": "(Близость? Концовки? Учёба по расписанию?\\n Что за%p-2;――%p; Ничего не понимаю!\\n Что это сейчас за сон был?!)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[31][1][1][3]",
+    "translation": "(Близость? Концовки? Учёба по расписанию?  Что за%p-2;――%p; Ничего не понимаю!  Что это сейчас за сон был?!)"
+  },
+  {
+    "file": "tu02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[31][1][1][4]",
+    "translation": "(Близость? Концовки? Учёба по расписанию?  Что за%p-2;――%p; Ничего не понимаю!  Что это сейчас за сон был?!)"
+  }
+]

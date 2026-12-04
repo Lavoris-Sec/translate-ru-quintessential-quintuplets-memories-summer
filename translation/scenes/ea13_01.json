@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А..."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Что такое, Райха?"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Эм... надо было ещё немного подождать,\\nпрежде чем есть эти жареные овощи."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Эм... надо было ещё немного подождать, прежде чем есть эти жареные овощи."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Эм... надо было ещё немного подождать, прежде чем есть эти жареные овощи."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Теперь, когда ты сказала, я тоже заметила.\\nНаверное, их недостаточно долго готовили: они сырые."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Теперь, когда ты сказала, я тоже заметила. Наверное, их недостаточно долго готовили: они сырые."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Теперь, когда ты сказала, я тоже заметила. Наверное, их недостаточно долго готовили: они сырые."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Скорее похоже на слегка подгоревший салат,\\nчем на жареные овощи."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Скорее похоже на слегка подгоревший салат, чем на жареные овощи."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Скорее похоже на слегка подгоревший салат, чем на жареные овощи."
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea13_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Подождите, я попробую их дожарить!"
+  }
+]

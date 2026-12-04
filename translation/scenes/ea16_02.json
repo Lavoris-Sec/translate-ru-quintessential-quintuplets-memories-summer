@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Вот сегодняшний рис с маринованными продуктами."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Выглядит хорошо!\\nМаринованные кусочки кажутся очень вкусными."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Выглядит хорошо! Маринованные кусочки кажутся очень вкусными."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Выглядит хорошо! Маринованные кусочки кажутся очень вкусными."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "М?!\\nИцуки, подай воду, пожалуйста?!"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "М?! Ицуки, подай воду, пожалуйста?!"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "М?! Ицуки, подай воду, пожалуйста?!"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Держите.\\nЭтот рис немного солоноват."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Держите. Этот рис немного солоноват."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Держите. Этот рис немного солоноват."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Думаешь?\\nПо-моему, неплохо."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Думаешь? По-моему, неплохо."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Думаешь? По-моему, неплохо."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Наверное, вкусы у всех разные?\\nДля меня довольно солёно..."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Наверное, вкусы у всех разные? Для меня довольно солёно..."
+  },
+  {
+    "file": "ea16_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Наверное, вкусы у всех разные? Для меня довольно солёно..."
+  }
+]

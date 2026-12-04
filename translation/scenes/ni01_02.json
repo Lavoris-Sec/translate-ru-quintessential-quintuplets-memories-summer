@@ -1,0 +1,322 @@
+[
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "(Сегодня я много работал.\\n Пора отдохнуть перед завтрашним днём.)"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "(Сегодня я много работал.  Пора отдохнуть перед завтрашним днём.)"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "(Сегодня я много работал.  Пора отдохнуть перед завтрашним днём.)"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "(М? Кто-то здесь.\\n Смотрит в окно... Это Итика.)"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "(М? Кто-то здесь.  Смотрит в окно... Это Итика.)"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "(М? Кто-то здесь.  Смотрит в окно... Это Итика.)"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Фух..."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Что ты здесь делаешь?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "О, это ты.\\nНичего особенного... Просто смотрела в окно\\nи думала, как там темно."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "О, это ты. Ничего особенного... Просто смотрела в окно и думала, как там темно."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "О, это ты. Ничего особенного... Просто смотрела в окно и думала, как там темно."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ну, свет горит только на этой вилле."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Точно.\\nВообще-то, если бы мы увидели отсюда свет,\\nто стали бы гадать, что это."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Точно. Вообще-то, если бы мы увидели отсюда свет, то стали бы гадать, что это."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Точно. Вообще-то, если бы мы увидели отсюда свет, то стали бы гадать, что это."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Когда не видно даже собственных ног, опасно ходить.\\nТак что ограничься видом из окна."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Когда не видно даже собственных ног, опасно ходить. Так что ограничься видом из окна."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Когда не видно даже собственных ног, опасно ходить. Так что ограничься видом из окна."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Если что-то случится,\\nне знаю, сможем ли мы справиться сами.\\nНезачем искать опасности."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Если что-то случится, не знаю, сможем ли мы справиться сами. Незачем искать опасности."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Если что-то случится, не знаю, сможем ли мы справиться сами. Незачем искать опасности."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Как говорится, умный в гору не пойдёт."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Ты прав.\\nЗа пределами виллы много опасного."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Ты прав. За пределами виллы много опасного."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Ты прав. За пределами виллы много опасного."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Кстати, ты знал, что людям легче всего влюбиться,\\nкогда они вместе оказываются в опасной ситуации?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Кстати, ты знал, что людям легче всего влюбиться, когда они вместе оказываются в опасной ситуации?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Кстати, ты знал, что людям легче всего влюбиться, когда они вместе оказываются в опасной ситуации?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Влюбиться?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "На мосту над глубокой пропастью очень страшно, правда?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "На мосту над глубокой пропастью очень страшно, правда?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "На мосту над глубокой пропастью очень страшно, правда?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Мозг путает страх с любовным волнением,\\nпоэтому легче влюбиться в человека,\\nс которым ты это пережил."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Мозг путает страх с любовным волнением, поэтому легче влюбиться в человека, с которым ты это пережил."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Мозг путает страх с любовным волнением, поэтому легче влюбиться в человека, с которым ты это пережил."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "А, эффект подвесного моста."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Да-да, он.\\nМы почти потерпели крушение на необитаемом острове...\\nНаша ситуация очень похожа, правда?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Да-да, он. Мы почти потерпели крушение на необитаемом острове... Наша ситуация очень похожа, правда?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Да-да, он. Мы почти потерпели крушение на необитаемом острове... Наша ситуация очень похожа, правда?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Так что не превращайся в волка, хорошо?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Кто станет такое делать?"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ха-ха-ха, ты точно травоядный, да?\\nНу что ж, спокойной ночи, Футаро-кун."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Ха-ха-ха, ты точно травоядный, да? Ну что ж, спокойной ночи, Футаро-кун."
+  },
+  {
+    "file": "ni01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Ха-ха-ха, ты точно травоядный, да? Ну что ж, спокойной ночи, Футаро-кун."
+  }
+]

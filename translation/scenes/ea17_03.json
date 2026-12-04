@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О, какой аппетитный цвет.\\nОт этого чудесного запаха слюнки текут."
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "О, какой аппетитный цвет. От этого чудесного запаха слюнки текут."
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "О, какой аппетитный цвет. От этого чудесного запаха слюнки текут."
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Хватит комментировать, скорее попробуй."
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "М-м-м...\\nТакое мягкое,\\nи из мяса прямо вытекает сок!"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "М-м-м... Такое мягкое, и из мяса прямо вытекает сок!"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "М-м-м... Такое мягкое, и из мяса прямо вытекает сок!"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Это благодаря тому, что мясо отбили,\\nчтобы разорвать жёсткие волокна!"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Это благодаря тому, что мясо отбили, чтобы разорвать жёсткие волокна!"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Это благодаря тому, что мясо отбили, чтобы разорвать жёсткие волокна!"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Верно.\\nЕсли правильно подготовить,\\nможет получиться очень вкусно."
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Верно. Если правильно подготовить, может получиться очень вкусно."
+  },
+  {
+    "file": "ea17_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Верно. Если правильно подготовить, может получиться очень вкусно."
+  }
+]

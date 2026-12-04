@@ -1,0 +1,182 @@
+[
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Футаро, ты уже собираешься спать?"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Нет, ещё немного посижу.\\nМне самому нужно позаниматься."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Нет, ещё немного посижу. Мне самому нужно позаниматься."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Нет, ещё немного посижу. Мне самому нужно позаниматься."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ну же, у тебя каникулы."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "(Не совсем такие каникулы я представлял, но...\\n Ха-ха-ха...)"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "(Не совсем такие каникулы я представлял, но...  Ха-ха-ха...)"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "(Не совсем такие каникулы я представлял, но...  Ха-ха-ха...)"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Разве нельзя заняться чем-то кроме учёбы?\\nНапример, тем, что можно делать только здесь."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Разве нельзя заняться чем-то кроме учёбы? Например, тем, что можно делать только здесь."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Разве нельзя заняться чем-то кроме учёбы? Например, тем, что можно делать только здесь."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Может быть... Но, как я уже говорил,\\nв такие моменты важно делать то,\\nчто мы делали всегда."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Может быть... Но, как я уже говорил, в такие моменты важно делать то, что мы делали всегда."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Может быть... Но, как я уже говорил, в такие моменты важно делать то, что мы делали всегда."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Привычные дела дают чувство спокойствия.\\nВ такой ситуации важно держаться\\nза то, что нам знакомо."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Привычные дела дают чувство спокойствия. В такой ситуации важно держаться за то, что нам знакомо."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Привычные дела дают чувство спокойствия. В такой ситуации важно держаться за то, что нам знакомо."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Держаться за знакомое..."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Да, согласна.\\nВозможно, ты прав, Футаро."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Да, согласна. Возможно, ты прав, Футаро."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Да, согласна. Возможно, ты прав, Футаро."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Ладно, я пойду спать.\\nСпокойной ночи, Футаро."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Ладно, я пойду спать. Спокойной ночи, Футаро."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Ладно, я пойду спать. Спокойной ночи, Футаро."
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Ага, спокойной ночи."
+  }
+]

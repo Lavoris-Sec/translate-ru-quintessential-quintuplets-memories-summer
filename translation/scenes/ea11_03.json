@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Эй, эта рыба неплоха."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Братик, если хочешь сказать, что вкусно,\\nтак прямо и скажи."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Братик, если хочешь сказать, что вкусно, так прямо и скажи."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Братик, если хочешь сказать, что вкусно, так прямо и скажи."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Костей нет, соли в меру,\\nи с рисом отлично сочетается.\\nНадо быть осторожнее, чтобы не переесть."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Костей нет, соли в меру, и с рисом отлично сочетается. Надо быть осторожнее, чтобы не переесть."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Костей нет, соли в меру, и с рисом отлично сочетается. Надо быть осторожнее, чтобы не переесть."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Итика-сан, ты следишь за калориями\\nпотому, что ты актриса?"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Итика-сан, ты следишь за калориями потому, что ты актриса?"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Итика-сан, ты следишь за калориями потому, что ты актриса?"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Конечно.\\nТак поступают профессионалы на диете."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Конечно. Так поступают профессионалы на диете."
+  },
+  {
+    "file": "ea11_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Конечно. Так поступают профессионалы на диете."
+  }
+]

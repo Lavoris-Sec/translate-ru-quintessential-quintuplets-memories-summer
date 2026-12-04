@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Этот сладкий запах - фрукты?"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Сегодня мы достали свежие фрукты\\nи собирались их съесть, но..."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Сегодня мы достали свежие фрукты и собирались их съесть, но..."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Сегодня мы достали свежие фрукты и собирались их съесть, но..."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Они немного потеряли форму."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Может, они переспели или мякоть слишком мягкая,\\nпоэтому нарезать красиво не получилось."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Может, они переспели или мякоть слишком мягкая, поэтому нарезать красиво не получилось."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Может, они переспели или мякоть слишком мягкая, поэтому нарезать красиво не получилось."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "...Как жалко хорошие фрукты."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ну, ничего не поделаешь.\\nНе думаю, что вкус изменился из-за внешнего вида.\\nДавайте есть."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Ну, ничего не поделаешь. Не думаю, что вкус изменился из-за внешнего вида. Давайте есть."
+  },
+  {
+    "file": "ea15_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Ну, ничего не поделаешь. Не думаю, что вкус изменился из-за внешнего вида. Давайте есть."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "...Разве смузи должен быть таким?"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Хм...\\nНа вкус неплохо, но, кажется,\\nон должен быть немного другим."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Хм... На вкус неплохо, но, кажется, он должен быть немного другим."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Хм... На вкус неплохо, но, кажется, он должен быть немного другим."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Глоток...\\nВы правы. Вкус хороший,\\nно с консистенцией что-то не так."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Глоток... Вы правы. Вкус хороший, но с консистенцией что-то не так."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Глоток... Вы правы. Вкус хороший, но с консистенцией что-то не так."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Может, будет вкуснее,\\nесли немного изменить состав.\\nГлоток..."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Может, будет вкуснее, если немного изменить состав. Глоток..."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Может, будет вкуснее, если немного изменить состав. Глоток..."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "А ты не перестаёшь пить, Ицуки-тян."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "По-моему, он не противный,\\nа выбрасывать было бы жалко."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "По-моему, он не противный, а выбрасывать было бы жалко."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "По-моему, он не противный, а выбрасывать было бы жалко."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Вот как...\\nНу, тогда пей сколько хочешь."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Вот как... Ну, тогда пей сколько хочешь."
+  },
+  {
+    "file": "ea05_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Вот как... Ну, тогда пей сколько хочешь."
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Ладно, сегодня будем рыбачить здесь."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Мы используем насекомых как наживку, да?\\nЯ... не могу к этому прикоснуться."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Мы используем насекомых как наживку, да? Я... не могу к этому прикоснуться."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Мы используем насекомых как наживку, да? Я... не могу к этому прикоснуться."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ладно, я сделаю за тебя."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Рыбачить обязательно стоя?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Рыбалка занимает много времени, Нино.\\nЯ даже нашёл хорошие камни, чтобы сесть."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Рыбалка занимает много времени, Нино. Я даже нашёл хорошие камни, чтобы сесть."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Рыбалка занимает много времени, Нино. Я даже нашёл хорошие камни, чтобы сесть."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ого, как заботливо, Фу-кун.\\nНо... здесь не грязно?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Ого, как заботливо, Фу-кун. Но... здесь не грязно?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Ого, как заботливо, Фу-кун. Но... здесь не грязно?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Конечно, грязно.\\nКамни лежат здесь целую вечность."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Конечно, грязно. Камни лежат здесь целую вечность."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Конечно, грязно. Камни лежат здесь целую вечность."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "...Одежда испачкается."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Испачкается - постираешь."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Эх...\\nТебя это точно не волнует, Фу-кун."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Эх... Тебя это точно не волнует, Фу-кун."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Эх... Тебя это точно не волнует, Фу-кун."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Ой, А-А-А!!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Что? Что случилось?!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Что-то движется у меня под ногами!\\nКакое-то чёрное насекомое!\\nСмотри, вон там!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Что-то движется у меня под ногами! Какое-то чёрное насекомое! Смотри, вон там!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Что-то движется у меня под ногами! Какое-то чёрное насекомое! Смотри, вон там!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Это... морской таракан.\\nВыглядит не очень, но он безвредный.\\nОставь его в покое."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Это... морской таракан. Выглядит не очень, но он безвредный. Оставь его в покое."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Это... морской таракан. Выглядит не очень, но он безвредный. Оставь его в покое."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Это твоё мнение, но..."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Давай скорее начнём рыбачить.\\nСегодняшний ужин зависит от улова."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Давай скорее начнём рыбачить. Сегодняшний ужин зависит от улова."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Давай скорее начнём рыбачить. Сегодняшний ужин зависит от улова."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "О-ох, понимаю..."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "ФУ! КАКАЯ ГАДОСТЬ!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Что такое..."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "На нижней стороне камня полно гадостей!!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "На нижней стороне камня полно гадостей!!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "На нижней стороне камня полно гадостей!!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Это морские жёлуди.\\nИх можно увидеть на любом пляже.\\nТы никогда не видела?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Это морские жёлуди. Их можно увидеть на любом пляже. Ты никогда не видела?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Это морские жёлуди. Их можно увидеть на любом пляже. Ты никогда не видела?"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "А, кажется, я видел, как из них готовят бульон..."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "А, кажется, я видел, как из них готовят бульон..."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "А, кажется, я видел, как из них готовят бульон..."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "НИ ЗА ЧТО! Я не стану это готовить!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Может, это вкусно."
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Совершенно исключено!\\nВсё, буду рыбачить стоя!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Совершенно исключено! Всё, буду рыбачить стоя!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Совершенно исключено! Всё, буду рыбачить стоя!"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "(Ну и ну,\\n она поднимает шум из-за каждой мелочи...)"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "(Ну и ну,  она поднимает шум из-за каждой мелочи...)"
+  },
+  {
+    "file": "up02_09_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "(Ну и ну,  она поднимает шум из-за каждой мелочи...)"
+  }
+]

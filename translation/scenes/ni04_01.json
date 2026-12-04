@@ -1,0 +1,192 @@
+[
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "(Перед сном стоит распланировать завтрашнюю работу.\\n Нужно жить с умом.)"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "(Перед сном стоит распланировать завтрашнюю работу.  Нужно жить с умом.)"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "(Перед сном стоит распланировать завтрашнюю работу.  Нужно жить с умом.)"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "А, Уэсуги-сан!\\nВы скоро ложитесь спать?"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "А, Уэсуги-сан! Вы скоро ложитесь спать?"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "А, Уэсуги-сан! Вы скоро ложитесь спать?"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Нет, ещё не скоро.\\nПеред сном планирую, что делать завтра."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Нет, ещё не скоро. Перед сном планирую, что делать завтра."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Нет, ещё не скоро. Перед сном планирую, что делать завтра."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Вот как?\\nПростите. Спасибо, что так заботитесь о нас."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Вот как? Простите. Спасибо, что так заботитесь о нас."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Вот как? Простите. Спасибо, что так заботитесь о нас."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Не волнуйся.\\nЯ сам вызвался быть лидером,\\nтак что некоторые трудности неизбежны."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Не волнуйся. Я сам вызвался быть лидером, так что некоторые трудности неизбежны."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Не волнуйся. Я сам вызвался быть лидером, так что некоторые трудности неизбежны."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "А ты иди спать.\\nЗавтра нам тоже нельзя бездельничать."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "А ты иди спать. Завтра нам тоже нельзя бездельничать."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "А ты иди спать. Завтра нам тоже нельзя бездельничать."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Хорошо, я поняла.\\nИ вы, Уэсуги-сан, не переутомляйтесь."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Хорошо, я поняла. И вы, Уэсуги-сан, не переутомляйтесь."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Хорошо, я поняла. И вы, Уэсуги-сан, не переутомляйтесь."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Если я могу чем-то помочь,\\nпожалуйста, обращайтесь!\\nФизическую работу предоставьте мне!"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Если я могу чем-то помочь, пожалуйста, обращайтесь! Физическую работу предоставьте мне!"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Если я могу чем-то помочь, пожалуйста, обращайтесь! Физическую работу предоставьте мне!"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Ага, когда придёт время, попрошу.\\nНу что ж, спокойной ночи."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Ага, когда придёт время, попрошу. Ну что ж, спокойной ночи."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Ага, когда придёт время, попрошу. Ну что ж, спокойной ночи."
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ni04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Спокойной ночи!"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хи-хи-хи, сегодня тонкацу?\\nВыглядит очень аппетитно."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Хи-хи-хи, сегодня тонкацу? Выглядит очень аппетитно."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Хи-хи-хи, сегодня тонкацу? Выглядит очень аппетитно."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Да, панировка получилась хрустящей. В самый раз."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ага, мясо немного жёсткое, но очень вкусное."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Мне нравится, что тонкацу можно подать не только\\nкак основное блюдо, но и в кацудоне, сэндвиче\\nили карри с отбивной."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Мне нравится, что тонкацу можно подать не только как основное блюдо, но и в кацудоне, сэндвиче или карри с отбивной."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Мне нравится, что тонкацу можно подать не только как основное блюдо, но и в кацудоне, сэндвиче или карри с отбивной."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "В следующий раз сама выбери,\\nкакое блюдо с тонкацу хочешь, Ицуки."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "В следующий раз сама выбери, какое блюдо с тонкацу хочешь, Ицуки."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "В следующий раз сама выбери, какое блюдо с тонкацу хочешь, Ицуки."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Нет.\\nИцуки точно скажет, что хочет попробовать всё."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Нет. Ицуки точно скажет, что хочет попробовать всё."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Нет. Ицуки точно скажет, что хочет попробовать всё."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Н-неправда!\\nХ-хотя не могу обещать,\\nчто не скажу..."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Н-неправда! Х-хотя не могу обещать, что не скажу..."
+  },
+  {
+    "file": "ea17_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Н-неправда! Х-хотя не могу обещать, что не скажу..."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Спасибо за угощение!"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "М-м, как вкусно было!"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "...Прости, можно честно?\\nКажется, одних фруктов маловато."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "...Прости, можно честно? Кажется, одних фруктов маловато."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "...Прости, можно честно? Кажется, одних фруктов маловато."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "А-ха-ха, я тоже так думаю.\\nБудто мы съели только десерт."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "А-ха-ха, я тоже так думаю. Будто мы съели только десерт."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "А-ха-ха, я тоже так думаю. Будто мы съели только десерт."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Может, это и жадно,\\nно я хотела попробовать больше разных фруктов."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Может, это и жадно, но я хотела попробовать больше разных фруктов."
+  },
+  {
+    "file": "ea15_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Может, это и жадно, но я хотела попробовать больше разных фруктов."
+  }
+]

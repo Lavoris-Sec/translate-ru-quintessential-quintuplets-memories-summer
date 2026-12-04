@@ -1,0 +1,1202 @@
+[
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Футаро, пить не хочешь?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "В холодильнике, который ты принёс,\\nпочти ничего не осталось."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "В холодильнике, который ты принёс, почти ничего не осталось."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "В холодильнике, который ты принёс, почти ничего не осталось."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Тогда можно мне чего-нибудь прохладного?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Хорошо, подожди.\\nСейчас приготовлю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Хорошо, подожди. Сейчас приготовлю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Хорошо, подожди. Сейчас приготовлю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Спасибо, Футаро.\\nНе думала, что мне доведётся увидеть звездопад."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Спасибо, Футаро. Не думала, что мне доведётся увидеть звездопад."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Спасибо, Футаро. Не думала, что мне доведётся увидеть звездопад."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Не за что меня благодарить.\\nНе я же заставляю звёзды падать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Не за что меня благодарить. Не я же заставляю звёзды падать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Не за что меня благодарить. Не я же заставляю звёзды падать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Я не об этом.\\nТы ведь прислушался к нашей просьбе."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Я не об этом. Ты ведь прислушался к нашей просьбе."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Я не об этом. Ты ведь прислушался к нашей просьбе."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ну, я ведь... здесь главный.\\nКонечно, я должен думать о вас."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Ну, я ведь... здесь главный. Конечно, я должен думать о вас."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Ну, я ведь... здесь главный. Конечно, я должен думать о вас."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Вот это меня и радует."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "...Ну и хорошо."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Спасибо, что подождал, Футаро-кун.\\nМику, это тебе."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Спасибо, что подождал, Футаро-кун. Мику, это тебе."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Спасибо, что подождал, Футаро-кун. Мику, это тебе."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "О, спасибо."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Спасибо."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "...Хм? Это лимонный сок?\\nВкус какой-то слабый."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "...Хм? Это лимонный сок? Вкус какой-то слабый."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "...Хм? Это лимонный сок? Вкус какой-то слабый."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Нет-нет, это не сок,\\nа вода с лимоном и огурцом."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Нет-нет, это не сок, а вода с лимоном и огурцом."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Нет-нет, это не сок, а вода с лимоном и огурцом."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Мне рассказали рецепт в агентстве.\\nГотовится просто, полезно для кожи\\nи летом помогает освежиться."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Мне рассказали рецепт в агентстве. Готовится просто, полезно для кожи и летом помогает освежиться."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Мне рассказали рецепт в агентстве. Готовится просто, полезно для кожи и летом помогает освежиться."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Полезно для кожи и помогает освежиться...?!"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "О, тебе понравилось?\\nТогда и дома буду делать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "О, тебе понравилось? Тогда и дома буду делать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "О, тебе понравилось? Тогда и дома буду делать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Да, и меня научи, пожалуйста."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Конечно.\\nФутаро-кун, тебе тоже показать?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Конечно. Футаро-кун, тебе тоже показать?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Конечно. Футаро-кун, тебе тоже показать?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Нет, мне и обычной воды хватит.\\nЗа кожей мне следить незачем."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Нет, мне и обычной воды хватит. За кожей мне следить незачем."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Нет, мне и обычной воды хватит. За кожей мне следить незачем."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Ахаха, это так на тебя похоже."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Слушай, Футаро-кун, раз мы смотрим на звёзды,\\nрасскажи о них что-нибудь интересное.\\nТолько без сложных научных лекций, хорошо?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Слушай, Футаро-кун, раз мы смотрим на звёзды, расскажи о них что-нибудь интересное. Только без сложных научных лекций, хорошо?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Слушай, Футаро-кун, раз мы смотрим на звёзды, расскажи о них что-нибудь интересное. Только без сложных научных лекций, хорошо?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Хм, хорошо...\\nЕсть одно созвездие, которое вам пятерым\\nотлично подходит."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Хм, хорошо... Есть одно созвездие, которое вам пятерым отлично подходит."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Хм, хорошо... Есть одно созвездие, которое вам пятерым отлично подходит."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Правда? Есть такое созвездие?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Да, Кассиопея."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Я знаю.\\nЭто созвездие из пяти звёзд."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Я знаю. Это созвездие из пяти звёзд."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Я знаю. Это созвездие из пяти звёзд."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "Уж это-то и я знаю.\\nНо, по-моему, нас роднит только число."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][3]",
+    "translation": "Уж это-то и я знаю. Но, по-моему, нас роднит только число."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][4]",
+    "translation": "Уж это-то и я знаю. Но, по-моему, нас роднит только число."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "Подожди, дай объяснить!\\nС помощью Кассиопеи можно найти Полярную звезду%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][3]",
+    "translation": "Подожди, дай объяснить! С помощью Кассиопеи можно найти Полярную звезду%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][4]",
+    "translation": "Подожди, дай объяснить! С помощью Кассиопеи можно найти Полярную звезду%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "На самом деле найти Полярную звезду можно\\nименно благодаря пяти звёздам Кассиопеи.\\nЕсли бы одной не хватало, ничего бы не вышло."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][3]",
+    "translation": "На самом деле найти Полярную звезду можно именно благодаря пяти звёздам Кассиопеи. Если бы одной не хватало, ничего бы не вышло."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][4]",
+    "translation": "На самом деле найти Полярную звезду можно именно благодаря пяти звёздам Кассиопеи. Если бы одной не хватало, ничего бы не вышло."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][1]",
+    "translation": "Хм.\\nПятеро вместе составляют единое целое?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][3]",
+    "translation": "Хм. Пятеро вместе составляют единое целое?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][4]",
+    "translation": "Хм. Пятеро вместе составляют единое целое?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][1]",
+    "translation": "Пятеро вместе составляют единое целое...\\nКак и мы, когда встретились с тобой, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][3]",
+    "translation": "Пятеро вместе составляют единое целое... Как и мы, когда встретились с тобой, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][4]",
+    "translation": "Пятеро вместе составляют единое целое... Как и мы, когда встретились с тобой, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][1]",
+    "translation": "Нет, думаю, дело не совсем в этом.\\nВедь только когда эти пять звёзд\\nстановятся на ночном небе Кассиопеей%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][3]",
+    "translation": "Нет, думаю, дело не совсем в этом. Ведь только когда эти пять звёзд становятся на ночном небе Кассиопеей%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][4]",
+    "translation": "Нет, думаю, дело не совсем в этом. Ведь только когда эти пять звёзд становятся на ночном небе Кассиопеей%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][1]",
+    "translation": "Они помогают людям совершать новые открытия."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][1]",
+    "translation": "Хи-хи, немного притянуто за уши.\\nНо я вроде понимаю, о чём ты."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][3]",
+    "translation": "Хи-хи, немного притянуто за уши. Но я вроде понимаю, о чём ты."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][4]",
+    "translation": "Хи-хи, немного притянуто за уши. Но я вроде понимаю, о чём ты."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][1]",
+    "translation": "Ну, если вы видите это иначе,\\nмне больше нечего сказать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][3]",
+    "translation": "Ну, если вы видите это иначе, мне больше нечего сказать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][4]",
+    "translation": "Ну, если вы видите это иначе, мне больше нечего сказать."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][1]",
+    "translation": "...Если мы Кассиопея, то Полярная звезда...\\nможет быть, это Футаро..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][3]",
+    "translation": "...Если мы Кассиопея, то Полярная звезда... может быть, это Футаро..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][4]",
+    "translation": "...Если мы Кассиопея, то Полярная звезда... может быть, это Футаро..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][1]",
+    "translation": "Что? Я?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][1]",
+    "translation": "Ах...\\nДа, пожалуй, я тоже понимаю, о чём она."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][3]",
+    "translation": "Ах... Да, пожалуй, я тоже понимаю, о чём она."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][4]",
+    "translation": "Ах... Да, пожалуй, я тоже понимаю, о чём она."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].disp",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].searchtext",
+    "translation": "Ах... Да, пожалуй, я тоже понимаю, о чём она."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].speechtext",
+    "translation": "Ах... Да, пожалуй, я тоже понимаю, о чём она."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].text",
+    "translation": "Ах... Да, пожалуй, я тоже понимаю, о чём она."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].searchtext",
+    "translation": "Совсем не понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].speechtext",
+    "translation": "Совсем не понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].text",
+    "translation": "Совсем не понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].searchtext",
+    "translation": "Я... немного понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].speechtext",
+    "translation": "Я... немного понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].text",
+    "translation": "Я... немного понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[2].language[1].searchtext",
+    "translation": "Мику, что ты имела в виду?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[2].language[1].speechtext",
+    "translation": "Мику, что ты имела в виду?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[2].language[1].text",
+    "translation": "Мику, что ты имела в виду?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][1]",
+    "translation": "Совсем не понимаю.\\nПочему это я Полярная звезда?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][3]",
+    "translation": "Совсем не понимаю. Почему это я Полярная звезда?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][4]",
+    "translation": "Совсем не понимаю. Почему это я Полярная звезда?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][0]",
+    "translation": "Обе"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][1]",
+    "translation": "Я так и думала, что ты это скажешь."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][1]",
+    "translation": "Потому что ты - это ты, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][1]",
+    "translation": "Нечестно, что только вы двое понимаете.\\nМику, объясни мне."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][3]",
+    "translation": "Нечестно, что только вы двое понимаете. Мику, объясни мне."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[4][1][1][4]",
+    "translation": "Нечестно, что только вы двое понимаете. Мику, объясни мне."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[0][1][1][1]",
+    "translation": "Я... немного понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][1]",
+    "translation": "Правда?\\nМожет, ты просто сказал это из вежливости?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][3]",
+    "translation": "Правда? Может, ты просто сказал это из вежливости?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][4]",
+    "translation": "Правда? Может, ты просто сказал это из вежливости?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[2][1][1][1]",
+    "translation": "Нет.\\nНо только немного... Совсем немного понимаю.\\nИ не могу толком объяснить почему."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[2][1][1][3]",
+    "translation": "Нет. Но только немного... Совсем немного понимаю. И не могу толком объяснить почему."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[2][1][1][4]",
+    "translation": "Нет. Но только немного... Совсем немного понимаю. И не могу толком объяснить почему."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[3][1][1][1]",
+    "translation": "Хм, вот как?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[5][1][1][1]",
+    "translation": "Тогда давай сверим ответы,\\nчтобы узнать, правда ли ты понял."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[5][1][1][3]",
+    "translation": "Тогда давай сверим ответы, чтобы узнать, правда ли ты понял."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[5][1][1][4]",
+    "translation": "Тогда давай сверим ответы, чтобы узнать, правда ли ты понял."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[0][1][1][1]",
+    "translation": "Мику, что ты имела в виду?\\nПочему я - Полярная звезда?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[0][1][1][3]",
+    "translation": "Мику, что ты имела в виду? Почему я - Полярная звезда?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[0][1][1][4]",
+    "translation": "Мику, что ты имела в виду? Почему я - Полярная звезда?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[1][1][1][1]",
+    "translation": "А?!"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][1]",
+    "translation": "Как это связано с тем, что вы - Кассиопея?\\nЯ совсем не понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][3]",
+    "translation": "Как это связано с тем, что вы - Кассиопея? Я совсем не понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][4]",
+    "translation": "Как это связано с тем, что вы - Кассиопея? Я совсем не понимаю."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[3][1][1][1]",
+    "translation": "Тебе любопытно узнать почему?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][1]",
+    "translation": "Да.\\nЕстественно интересоваться тем, чего не знаешь."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][3]",
+    "translation": "Да. Естественно интересоваться тем, чего не знаешь."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][4]",
+    "translation": "Да. Естественно интересоваться тем, чего не знаешь."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[5][1][1][1]",
+    "translation": "Но тебе ведь необязательно это знать?\\nЭто просто мои мысли. К тебе они\\nне обязательно имеют отношение, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[5][1][1][3]",
+    "translation": "Но тебе ведь необязательно это знать? Это просто мои мысли. К тебе они не обязательно имеют отношение, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[5][1][1][4]",
+    "translation": "Но тебе ведь необязательно это знать? Это просто мои мысли. К тебе они не обязательно имеют отношение, Футаро."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[6][1][1][1]",
+    "translation": "Ну да, это верно...\\nНо мне всё равно интересно."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[6][1][1][3]",
+    "translation": "Ну да, это верно... Но мне всё равно интересно."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[6][1][1][4]",
+    "translation": "Ну да, это верно... Но мне всё равно интересно."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[7][1][1][1]",
+    "translation": "Ладно, тогда расскажу."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][1]",
+    "translation": "Эм... Если думать о них просто как о звёздах\\nво Вселенной, Кассиопея и Полярная звезда\\nникак не связаны."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][3]",
+    "translation": "Эм... Если думать о них просто как о звёздах во Вселенной, Кассиопея и Полярная звезда никак не связаны."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][4]",
+    "translation": "Эм... Если думать о них просто как о звёздах во Вселенной, Кассиопея и Полярная звезда никак не связаны."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][1]",
+    "translation": "Но когда люди соединяют звёзды линиями\\nв созвездия, они становятся\\nнеотъемлемой частью друг друга%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][3]",
+    "translation": "Но когда люди соединяют звёзды линиями в созвездия, они становятся неотъемлемой частью друг друга%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][4]",
+    "translation": "Но когда люди соединяют звёзды линиями в созвездия, они становятся неотъемлемой частью друг друга%p-2;――"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[2][1][1][1]",
+    "translation": "И теперь мы обычно говорим об этих звёздах,\\nсвязывая их друг с другом, как только что."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[2][1][1][3]",
+    "translation": "И теперь мы обычно говорим об этих звёздах, связывая их друг с другом, как только что."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[2][1][1][4]",
+    "translation": "И теперь мы обычно говорим об этих звёздах, связывая их друг с другом, как только что."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[3][1][1][1]",
+    "translation": "Я подумала, что мы с тобой\\nнемного на них похожи..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[3][1][1][3]",
+    "translation": "Я подумала, что мы с тобой немного на них похожи..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[3][1][1][4]",
+    "translation": "Я подумала, что мы с тобой немного на них похожи..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[4][1][1][1]",
+    "translation": "...Понятно."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][1]",
+    "translation": "А ещё между Кассиопеей и Полярной звездой\\nесть расстояние. Мне кажется, в этом они\\nтоже на нас похожи."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][3]",
+    "translation": "А ещё между Кассиопеей и Полярной звездой есть расстояние. Мне кажется, в этом они тоже на нас похожи."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][4]",
+    "translation": "А ещё между Кассиопеей и Полярной звездой есть расстояние. Мне кажется, в этом они тоже на нас похожи."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[6][1][1][1]",
+    "translation": "Расстояние, значит..."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[7][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[7][1][1][1]",
+    "translation": "М? Что такое?\\nУдивлён, что я такое сказала?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[7][1][1][3]",
+    "translation": "М? Что такое? Удивлён, что я такое сказала?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[7][1][1][4]",
+    "translation": "М? Что такое? Удивлён, что я такое сказала?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[9][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[9][1][1][1]",
+    "translation": "Ахаха, не смотри так.\\nЯ не вкладывала в это особого смысла."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[9][1][1][3]",
+    "translation": "Ахаха, не смотри так. Я не вкладывала в это особого смысла."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[9][1][1][4]",
+    "translation": "Ахаха, не смотри так. Я не вкладывала в это особого смысла."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[10][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[10][1][1][1]",
+    "translation": "Мы ведь ещё не всё тебе рассказали, Футаро.\\nДля некоторых слов нужно подходящее время."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[10][1][1][3]",
+    "translation": "Мы ведь ещё не всё тебе рассказали, Футаро. Для некоторых слов нужно подходящее время."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[10][1][1][4]",
+    "translation": "Мы ведь ещё не всё тебе рассказали, Футаро. Для некоторых слов нужно подходящее время."
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[11][1][1][1]",
+    "translation": "У тебя ведь тоже так, правда... Футаро?"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "st01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[12][1][1][1]",
+    "translation": "...Да, верно."
+  }
+]

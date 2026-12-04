@@ -1,0 +1,342 @@
+[
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А-а-а, больше не могу...\\nЕсли увижу ещё хоть один ряд химических формул,\\nу меня голова заболит..."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "А-а-а, больше не могу... Если увижу ещё хоть один ряд химических формул, у меня голова заболит..."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "А-а-а, больше не могу... Если увижу ещё хоть один ряд химических формул, у меня голова заболит..."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Футаро-кун, а ты в порядке?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Конечно, это всего лишь ряды знаков.\\nКаждый обозначает элемент, верно?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Конечно, это всего лишь ряды знаков. Каждый обозначает элемент, верно?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Конечно, это всего лишь ряды знаков. Каждый обозначает элемент, верно?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да, я понимаю, но..."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Химические формулы тоже основаны на простых правилах.\\nЕсли их выучить, каждый сможет разобраться.\\nНичего сложного."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Химические формулы тоже основаны на простых правилах. Если их выучить, каждый сможет разобраться. Ничего сложного."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Химические формулы тоже основаны на простых правилах. Если их выучить, каждый сможет разобраться. Ничего сложного."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ещё как сложно!\\nСимволов элементов так много, а формулы так запутаны,\\nчто непонятно, где что."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Ещё как сложно! Символов элементов так много, а формулы так запутаны, что непонятно, где что."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Ещё как сложно! Символов элементов так много, а формулы так запутаны, что непонятно, где что."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Кто вообще придумал эти правила?\\nРазве он не подумал, как тяжело потом\\nпридётся таким молодым людям, как мы?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Кто вообще придумал эти правила? Разве он не подумал, как тяжело потом придётся таким молодым людям, как мы?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Кто вообще придумал эти правила? Разве он не подумал, как тяжело потом придётся таким молодым людям, как мы?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ты просто вымещаешь злость.\\nИх как раз придумали, чтобы было понятно."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Ты просто вымещаешь злость. Их как раз придумали, чтобы было понятно."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Ты просто вымещаешь злость. Их как раз придумали, чтобы было понятно."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Так говорит человек, которому легко учиться.\\nЧтобы химией увлекалось больше людей,\\nнужен более простой путь к пониманию."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Так говорит человек, которому легко учиться. Чтобы химией увлекалось больше людей, нужен более простой путь к пониманию."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Так говорит человек, которому легко учиться. Чтобы химией увлекалось больше людей, нужен более простой путь к пониманию."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "А как же труды наших предшественников,\\nкоторые усердно занимались исследованиями\\nи заложили основы современной химии?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "А как же труды наших предшественников, которые усердно занимались исследованиями и заложили основы современной химии?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "А как же труды наших предшественников, которые усердно занимались исследованиями и заложили основы современной химии?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Основы химии...\\nРаньше химия была похожа на магию, правда?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Основы химии... Раньше химия была похожа на магию, правда?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Основы химии... Раньше химия была похожа на магию, правда?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Конечно, здорово, что люди раскрыли её тайны,\\nно кто создал самые основы химии...\\nБог?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Конечно, здорово, что люди раскрыли её тайны, но кто создал самые основы химии... Бог?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Конечно, здорово, что люди раскрыли её тайны, но кто создал самые основы химии... Бог?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Не знаю."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "А? Не знаешь? Как это?\\nТы же должен знать, Футаро-кун."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "А? Не знаешь? Как это? Ты же должен знать, Футаро-кун."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "А? Не знаешь? Как это? Ты же должен знать, Футаро-кун."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Почему я должен это знать?!\\nЭто не творение бога,\\nэто законы природы!"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Почему я должен это знать?! Это не творение бога, это законы природы!"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Почему я должен это знать?! Это не творение бога, это законы природы!"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Но если мы не видим водород и кислород,\\nпочему они соединяются и становятся водой,\\nкоторую можно увидеть и потрогать? Это не дело бога?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Но если мы не видим водород и кислород, почему они соединяются и становятся водой, которую можно увидеть и потрогать? Это не дело бога?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Но если мы не видим водород и кислород, почему они соединяются и становятся водой, которую можно увидеть и потрогать? Это не дело бога?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Нет.\\nХимию можно подробно объяснить.\\nХочешь, объясню прямо сейчас?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Нет. Химию можно подробно объяснить. Хочешь, объясню прямо сейчас?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Нет. Химию можно подробно объяснить. Хочешь, объясню прямо сейчас?"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Звучит долго. Не надо."
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "(Тьфу...!\\n Она должна была слушать с восхищением...)"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "(Тьфу...!  Она должна была слушать с восхищением...)"
+  },
+  {
+    "file": "up01_03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "(Тьфу...!  Она должна была слушать с восхищением...)"
+  }
+]

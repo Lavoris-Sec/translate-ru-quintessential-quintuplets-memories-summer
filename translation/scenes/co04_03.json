@@ -1,0 +1,422 @@
+[
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хм, чего-то здесь не хватает."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Думаешь? Уже очень вкусно, разве нет?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Что-то случилось?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "О, Ёцуба-сан.\\nЯ пробую блюдо.\\nКажется, не хватает какого-то вкуса."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "О, Ёцуба-сан. Я пробую блюдо. Кажется, не хватает какого-то вкуса."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "О, Ёцуба-сан. Я пробую блюдо. Кажется, не хватает какого-то вкуса."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Понятно, понятно.\\nМожно попробовать?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Понятно, понятно. Можно попробовать?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Понятно, понятно. Можно попробовать?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Вот, держи."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "...Хм-м, посмотрим.\\nПо-моему, немного сладковато."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "...Хм-м, посмотрим. По-моему, немного сладковато."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "...Хм-м, посмотрим. По-моему, немного сладковато."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "С кислинкой вкус мог бы стать лучше.\\nПочему бы не добавить немного уксуса?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "С кислинкой вкус мог бы стать лучше. Почему бы не добавить немного уксуса?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "С кислинкой вкус мог бы стать лучше. Почему бы не добавить немного уксуса?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Уксуса?\\nХорошо, попробую."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Уксуса? Хорошо, попробую."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Уксуса? Хорошо, попробую."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Если не хочешь, чтобы получилось слишком кисло,\\nможно взять мягкий чёрный уксус."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Если не хочешь, чтобы получилось слишком кисло, можно взять мягкий чёрный уксус."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Если не хочешь, чтобы получилось слишком кисло, можно взять мягкий чёрный уксус."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Или рисовый?\\nЗерновой не советую: он слишком кислый."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Или рисовый? Зерновой не советую: он слишком кислый."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Или рисовый? Зерновой не советую: он слишком кислый."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Ты и правда разбираешься во всех тонкостях.\\nЕсли подумать, ты ведь хорошо чувствуешь вкус..."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Ты и правда разбираешься во всех тонкостях. Если подумать, ты ведь хорошо чувствуешь вкус..."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Ты и правда разбираешься во всех тонкостях. Если подумать, ты ведь хорошо чувствуешь вкус..."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "А? О чём вы задумались?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Помнишь, мы как-то ходили обедать?\\nВ ресторан, куда за нами увязались Ицуки и остальные."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Помнишь, мы как-то ходили обедать? В ресторан, куда за нами увязались Ицуки и остальные."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Помнишь, мы как-то ходили обедать? В ресторан, куда за нами увязались Ицуки и остальные."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "!.."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Ах да, мы же туда ходили!\\nУэсуги-сан, какая у вас хорошая память!"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Ах да, мы же туда ходили! Уэсуги-сан, какая у вас хорошая память!"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Ах да, мы же туда ходили! Уэсуги-сан, какая у вас хорошая память!"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Вы ходили обедать вдвоём?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Мы ведь и тебя тогда встретили, Райха-тян!\\nВ прошлогодний День труда."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Мы ведь и тебя тогда встретили, Райха-тян! В прошлогодний День труда."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Мы ведь и тебя тогда встретили, Райха-тян! В прошлогодний День труда."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "О! В тот день.\\nВы вдвоём обедали в ресторане -\\nнаверное, было замечательно."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "О! В тот день. Вы вдвоём обедали в ресторане - наверное, было замечательно."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "О! В тот день. Вы вдвоём обедали в ресторане - наверное, было замечательно."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Вообще-то тогда меня пригласил Уэсуги-сан.\\nЭто было очень яркое событие."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Вообще-то тогда меня пригласил Уэсуги-сан. Это было очень яркое событие."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Вообще-то тогда меня пригласил Уэсуги-сан. Это было очень яркое событие."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Но, кажется, ты о нём забыла?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "А, ну, ха-ха-ха.\\nПросто после этого столько всего произошло!"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "А, ну, ха-ха-ха. Просто после этого столько всего произошло!"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "А, ну, ха-ха-ха. Просто после этого столько всего произошло!"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "В общем, давайте скорее решим, как улучшить вкус.\\nКакой уксус выберем?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "В общем, давайте скорее решим, как улучшить вкус. Какой уксус выберем?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "В общем, давайте скорее решим, как улучшить вкус. Какой уксус выберем?"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Хм, давай попробуем чёрный."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Есть, есть!\\nСейчас принесу."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Есть, есть! Сейчас принесу."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Есть, есть! Сейчас принесу."
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "co04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "...Конечно, я помню."
+  }
+]

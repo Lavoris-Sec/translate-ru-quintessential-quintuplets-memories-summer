@@ -1,0 +1,26 @@
+{
+  "powershell": {
+    "version": "7.7.0",
+    "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-x64.zip",
+    "sha256": "7c74e03b20a75b59715847439d046a6214b1863ee79b187872980f139bb4a05f",
+    "size": 115330228,
+    "executable": "pwsh.exe",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/PowerShell/PowerShell/blob/master/LICENSE.txt"
+  },
+  "freemote": {
+    "version": "4.8.0",
+    "url": "https://github.com/UlyssesWu/FreeMote/releases/download/v4.8.0/Ulysses-FreeMoteToolkit-v4.8.0.zip",
+    "sha256": "ee1353b8c2be08b343665046f737d2740a049238aaf2191145b6799a1289bea3",
+    "size": 5146118,
+    "executable": "PsbDecompile.exe",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://github.com/UlyssesWu/FreeMote/wiki/License",
+    "requires": ".NET Framework 4.8"
+  },
+  "requirements": {
+    "windows": "Windows 10/11 x64",
+    "netFrameworkRelease": 528040,
+    "netFrameworkUrl": "https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48"
+  }
+}

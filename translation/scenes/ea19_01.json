@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О? Сегодня у нас набэ?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Наверное, что-то варится.\\nИнтересно, можно заглянуть под крышку?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Наверное, что-то варится. Интересно, можно заглянуть под крышку?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Наверное, что-то варится. Интересно, можно заглянуть под крышку?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "КХ?!\\nЧто это за рыбный запах оттуда доносится?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "КХ?! Что это за рыбный запах оттуда доносится?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "КХ?! Что это за рыбный запах оттуда доносится?"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Похоже, это аква-пацца,\\nно пахнет не очень..."
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Похоже, это аква-пацца, но пахнет не очень..."
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Похоже, это аква-пацца, но пахнет не очень..."
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea19_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Может, что-то пошло не так при подготовке..."
+  }
+]

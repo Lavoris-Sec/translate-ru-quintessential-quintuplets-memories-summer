@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О, сегодня тонкацу.\\nВыглядит аппетитно%p-2;――"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "О, сегодня тонкацу. Выглядит аппетитно%p-2;――"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "О, сегодня тонкацу. Выглядит аппетитно%p-2;――"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "А?\\nЭта свиная отбивная с кровью, как странно."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "А? Эта свиная отбивная с кровью, как странно."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "А? Эта свиная отбивная с кровью, как странно."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "...Я точно никогда не слышал о тонкацу с кровью."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "...Я точно никогда не слышал о тонкацу с кровью."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "...Я точно никогда не слышал о тонкацу с кровью."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Подождите!\\nОтбивная не прожарилась как следует,\\nне ешьте её!"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Подождите! Отбивная не прожарилась как следует, не ешьте её!"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Подождите! Отбивная не прожарилась как следует, не ешьте её!"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "А, так я и думала.\\nВ некоторых ресторанах подают тонкацу с кровью,\\nно любителям готовить её опасно."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "А, так я и думала. В некоторых ресторанах подают тонкацу с кровью, но любителям готовить её опасно."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "А, так я и думала. В некоторых ресторанах подают тонкацу с кровью, но любителям готовить её опасно."
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "(Тонкацу с кровью...\\n Наверное, чтобы так приготовить мясо,\\n нужна низкая температура.)"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "(Тонкацу с кровью...  Наверное, чтобы так приготовить мясо,  нужна низкая температура.)"
+  },
+  {
+    "file": "ea17_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "(Тонкацу с кровью...  Наверное, чтобы так приготовить мясо,  нужна низкая температура.)"
+  }
+]

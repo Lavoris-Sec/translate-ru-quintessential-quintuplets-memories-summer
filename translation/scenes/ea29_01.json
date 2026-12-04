@@ -1,0 +1,107 @@
+[
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Это набэ... да?\\nВыглядит как-то... беспорядочно?"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Это набэ... да? Выглядит как-то... беспорядочно?"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Это набэ... да? Выглядит как-то... беспорядочно?"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Похоже, так получилось, потому что каждый\\nположил туда то, что ему нравится."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Похоже, так получилось, потому что каждый положил туда то, что ему нравится."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Похоже, так получилось, потому что каждый положил туда то, что ему нравится."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ничего, уверена, будет вкусно.\\nВедь там есть всё, что мы любим."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Ничего, уверена, будет вкусно. Ведь там есть всё, что мы любим."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Ничего, уверена, будет вкусно. Ведь там есть всё, что мы любим."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да, каким-нибудь чудом может получиться вкусно."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Ладно, приятного аппетита!"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "...Ха-ха-ха."
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea29_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Похоже, сегодня чудес не случилось."
+  }
+]

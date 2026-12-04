@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хм?\\nЭто карри не отдаёт гарью?"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Хм? Это карри не отдаёт гарью?"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Хм? Это карри не отдаёт гарью?"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "А, всё-таки подгорело?\\nДно кастрюли пригорело.\\nЯ думала, удалось этого избежать."
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "А, всё-таки подгорело? Дно кастрюли пригорело. Я думала, удалось этого избежать."
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "А, всё-таки подгорело? Дно кастрюли пригорело. Я думала, удалось этого избежать."
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Может, ты ошиблась с огнём,\\nкогда оно варилось?"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Может, ты ошиблась с огнём, когда оно варилось?"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Может, ты ошиблась с огнём, когда оно варилось?"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Не настолько плохо, чтобы нельзя было есть,\\nтак что давайте попробуем."
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Не настолько плохо, чтобы нельзя было есть, так что давайте попробуем."
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Не настолько плохо, чтобы нельзя было есть, так что давайте попробуем."
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea30_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да, еду выбрасывать нехорошо."
+  }
+]

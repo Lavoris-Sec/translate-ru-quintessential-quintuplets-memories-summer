@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "УЭСУГИ-СА-АН!\\nСегодня у нас фруктовый суп!"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "УЭСУГИ-СА-АН! Сегодня у нас фруктовый суп!"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "УЭСУГИ-СА-АН! Сегодня у нас фруктовый суп!"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Я нечасто берусь за это блюдо.\\nОсобенно трудно готовить его,\\nкогда выбор ингредиентов так ограничен."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Я нечасто берусь за это блюдо. Особенно трудно готовить его, когда выбор ингредиентов так ограничен."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Я нечасто берусь за это блюдо. Особенно трудно готовить его, когда выбор ингредиентов так ограничен."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ну что, попробую! Приятного аппетита!\\nМ-м..."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Ну что, попробую! Приятного аппетита! М-м..."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Ну что, попробую! Приятного аппетита! М-м..."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Сладко!\\nНеужели одни фрукты могут дать столько сладости!"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Сладко! Неужели одни фрукты могут дать столько сладости!"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Сладко! Неужели одни фрукты могут дать столько сладости!"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да, я удивлён."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "В лучших фруктовых супах используют\\nмного разных фруктов.\\nВкус каждого раскрывается по-своему."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "В лучших фруктовых супах используют много разных фруктов. Вкус каждого раскрывается по-своему."
+  },
+  {
+    "file": "ea25_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "В лучших фруктовых супах используют много разных фруктов. Вкус каждого раскрывается по-своему."
+  }
+]

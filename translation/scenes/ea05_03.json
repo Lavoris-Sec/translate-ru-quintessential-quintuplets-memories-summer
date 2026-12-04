@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Да, этот смузи потрясающий!\\nИ вкус, и консистенция такие,\\nчто его можно продавать в магазине."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Да, этот смузи потрясающий! И вкус, и консистенция такие, что его можно продавать в магазине."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Да, этот смузи потрясающий! И вкус, и консистенция такие, что его можно продавать в магазине."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "И правда вкусно.\\nЯ бы не отказался пить такой каждый день."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "И правда вкусно. Я бы не отказался пить такой каждый день."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "И правда вкусно. Я бы не отказался пить такой каждый день."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Фу-кун, ты наконец оценил смузи?\\nТогда, когда у нас будут ингредиенты получше,\\nя дам тебе попробовать кое-что ещё вкуснее."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Фу-кун, ты наконец оценил смузи? Тогда, когда у нас будут ингредиенты получше, я дам тебе попробовать кое-что ещё вкуснее."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Фу-кун, ты наконец оценил смузи? Тогда, когда у нас будут ингредиенты получше, я дам тебе попробовать кое-что ещё вкуснее."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Ого, ты уверена в себе.\\nБуду ждать твоего смузи, Нино."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Ого, ты уверена в себе. Буду ждать твоего смузи, Нино."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Ого, ты уверена в себе. Буду ждать твоего смузи, Нино."
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea05_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Хи-хи, положись на меня!"
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Мало того что надо запоминать историю Японии,\\nтак ещё и всемирную историю..."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Мало того что надо запоминать историю Японии, так ещё и всемирную историю..."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Мало того что надо запоминать историю Японии, так ещё и всемирную историю..."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "По-моему, пусть прошлое изучают\\nтолько те, кому интересна старина."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "По-моему, пусть прошлое изучают только те, кому интересна старина."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "По-моему, пусть прошлое изучают только те, кому интересна старина."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Глупости!\\nИстория - не просто запоминание того,\\nчто произошло давным-давно."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Глупости! История - не просто запоминание того, что произошло давным-давно."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Глупости! История - не просто запоминание того, что произошло давным-давно."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Как события повлияли на будущее?\\nКак не повторить трагедии прошлого%p-2;――\\n%p;многому можно научиться."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Как события повлияли на будущее? Как не повторить трагедии прошлого%p-2;―― %p;многому можно научиться."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Как события повлияли на будущее? Как не повторить трагедии прошлого%p-2;―― %p;многому можно научиться."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Хм, если так сказать,\\nкажется, что это и правда важно."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Хм, если так сказать, кажется, что это и правда важно."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Хм, если так сказать, кажется, что это и правда важно."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Кстати, учебники истории Японии и всемирной истории\\nодинаковой толщины, но весь мир ведь слишком велик,\\nчтобы уместить его в учебнике?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Кстати, учебники истории Японии и всемирной истории одинаковой толщины, но весь мир ведь слишком велик, чтобы уместить его в учебнике?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Кстати, учебники истории Японии и всемирной истории одинаковой толщины, но весь мир ведь слишком велик, чтобы уместить его в учебнике?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Ну, для учебников всемирной истории\\nотбирают только главное."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Ну, для учебников всемирной истории отбирают только главное."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Ну, для учебников всемирной истории отбирают только главное."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Значит, мы изучаем\\nлишь крошечную часть всемирной истории."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Значит, мы изучаем лишь крошечную часть всемирной истории."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Значит, мы изучаем лишь крошечную часть всемирной истории."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Ну, если так выразиться... ты права."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "И ещё: история ведь не перестала развиваться\\nс тех пор, как мы родились?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "И ещё: история ведь не перестала развиваться с тех пор, как мы родились?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "И ещё: история ведь не перестала развиваться с тех пор, как мы родились?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Значит, каждый год в учебники добавляют что-то новое?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Значит, каждый год в учебники добавляют что-то новое?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Значит, каждый год в учебники добавляют что-то новое?"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Не думаю, что новейшую историю дополняют так часто,\\nно если произойдёт крупное событие,\\nучебники, наверное, изменятся."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Не думаю, что новейшую историю дополняют так часто, но если произойдёт крупное событие, учебники, наверное, изменятся."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Не думаю, что новейшую историю дополняют так часто, но если произойдёт крупное событие, учебники, наверное, изменятся."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Если подумать, история растёт,\\nсловно живое существо."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Если подумать, история растёт, словно живое существо."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Если подумать, история растёт, словно живое существо."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "...Несомненно. Странно думать, что в далёком будущем\\nкто-то будет изучать эпоху, в которой жили мы."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "...Несомненно. Странно думать, что в далёком будущем кто-то будет изучать эпоху, в которой жили мы."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "...Несомненно. Странно думать, что в далёком будущем кто-то будет изучать эпоху, в которой жили мы."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Только не делай ничего странного,\\nчтобы твоё имя попало в учебники истории."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Только не делай ничего странного, чтобы твоё имя попало в учебники истории."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Только не делай ничего странного, чтобы твоё имя попало в учебники истории."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Об этом тебе точно не нужно беспокоиться."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "...Мы малы по сравнению с историей всего мира,\\nно тоже создаём историю,\\nкоторую люди будут изучать в будущем."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "...Мы малы по сравнению с историей всего мира, но тоже создаём историю, которую люди будут изучать в будущем."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "...Мы малы по сравнению с историей всего мира, но тоже создаём историю, которую люди будут изучать в будущем."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Наверное, важно знать эту историю.\\nНо есть и много того,\\nчто никогда не попадёт в учебники..."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Наверное, важно знать эту историю. Но есть и много того, что никогда не попадёт в учебники..."
+  },
+  {
+    "file": "up01_04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Наверное, важно знать эту историю. Но есть и много того, что никогда не попадёт в учебники..."
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Так, эта задача решена правильно."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "О, отлично!"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Следующее доказательство тоже сделано хорошо.\\nНекоторые задачи тебе ещё не даются,\\nно ты уверенно продвигаешься."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Следующее доказательство тоже сделано хорошо. Некоторые задачи тебе ещё не даются, но ты уверенно продвигаешься."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Следующее доказательство тоже сделано хорошо. Некоторые задачи тебе ещё не даются, но ты уверенно продвигаешься."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "О-о, Футаро-кун меня хвалит.\\nКакая неожиданность."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "О-о, Футаро-кун меня хвалит. Какая неожиданность."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "О-о, Футаро-кун меня хвалит. Какая неожиданность."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Я всегда внимательно оцениваю своих учениц..."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ты и раньше опережала сестёр в математике,\\nа развивать сильную сторону - хорошая идея."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Ты и раньше опережала сестёр в математике, а развивать сильную сторону - хорошая идея."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Ты и раньше опережала сестёр в математике, а развивать сильную сторону - хорошая идея."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Угу, может, и по другим предметам\\nскоро их всех обгоню."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Угу, может, и по другим предметам скоро их всех обгоню."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Угу, может, и по другим предметам скоро их всех обгоню."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Не забегай вперёд.\\nДаже в математике твой отрыв от них\\nна самом деле невелик."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Не забегай вперёд. Даже в математике твой отрыв от них на самом деле невелик."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Не забегай вперёд. Даже в математике твой отрыв от них на самом деле невелик."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Не забывай: пусть ты и впереди,\\nваш общий уровень всё ещё НИЗКИЙ."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Не забывай: пусть ты и впереди, ваш общий уровень всё ещё НИЗКИЙ."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Не забывай: пусть ты и впереди, ваш общий уровень всё ещё НИЗКИЙ."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Разве не стоит хвалить меня больше?\\nНекоторые ученики растут благодаря похвале."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Разве не стоит хвалить меня больше? Некоторые ученики растут благодаря похвале."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Разве не стоит хвалить меня больше? Некоторые ученики растут благодаря похвале."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Хотя, может, есть причина, почему я\\nне боюсь математики%p-2;――\\n%p;Точнее, вычислений."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Хотя, может, есть причина, почему я не боюсь математики%p-2;―― %p;Точнее, вычислений."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Хотя, может, есть причина, почему я не боюсь математики%p-2;―― %p;Точнее, вычислений."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Вот как?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Я уже давно веду домашний бюджет,\\nс тех пор как мы переехали в нынешнюю квартиру."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Я уже давно веду домашний бюджет, с тех пор как мы переехали в нынешнюю квартиру."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Я уже давно веду домашний бюджет, с тех пор как мы переехали в нынешнюю квартиру."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Мне всегда приходилось подсчитывать\\nи тщательно проверять счета и чеки."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Мне всегда приходилось подсчитывать и тщательно проверять счета и чеки."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Мне всегда приходилось подсчитывать и тщательно проверять счета и чеки."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Понятно, ты вела семейный бюджет за сестёр?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Понятно, ты вела семейный бюджет за сестёр?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Понятно, ты вела семейный бюджет за сестёр?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Хотя, наверное, это неважно.\\nВсего лишь нажимала кнопки на калькуляторе,\\nа тут вдруг талант к математике! Странно, правда?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Хотя, наверное, это неважно. Всего лишь нажимала кнопки на калькуляторе, а тут вдруг талант к математике! Странно, правда?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Хотя, наверное, это неважно. Всего лишь нажимала кнопки на калькуляторе, а тут вдруг талант к математике! Странно, правда?"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Да, было бы странно, если бы математические\\nспособности улучшились только из-за этого.\\nНо%p-2;――"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Да, было бы странно, если бы математические способности улучшились только из-за этого. Но%p-2;――"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Да, было бы странно, если бы математические способности улучшились только из-за этого. Но%p-2;――"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Возможно, благодаря тем заботам\\nты укрепила основы. Ведь говорят:\\nнет ничего лучше практики."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Возможно, благодаря тем заботам ты укрепила основы. Ведь говорят: нет ничего лучше практики."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Возможно, благодаря тем заботам ты укрепила основы. Ведь говорят: нет ничего лучше практики."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Футаро-кун..."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Сегодня ты решила задачи\\nисключительно благодаря своим способностям.\\nЗначит, ничего не прошло зря."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Сегодня ты решила задачи исключительно благодаря своим способностям. Значит, ничего не прошло зря."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Сегодня ты решила задачи исключительно благодаря своим способностям. Значит, ничего не прошло зря."
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Хорошо. Спасибо."
+  }
+]

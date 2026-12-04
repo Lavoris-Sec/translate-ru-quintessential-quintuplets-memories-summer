@@ -1,0 +1,642 @@
+[
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "(Фух...\nСегодня мы и правда здорово повеселились.\nЯ голоднее обычного.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "(Фух...\nСегодня мы и правда здорово повеселились.\nЯ голоднее обычного.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "(Фух...\nСегодня мы и правда здорово повеселились.\nЯ голоднее обычного.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "(Да, поэтому я много съела за обедом.\nНо я ведь не переела!)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "(Да, поэтому я много съела за обедом.\nНо я ведь не переела!)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "(Да, поэтому я много съела за обедом.\nНо я ведь не переела!)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "(И мы наконец-то попрощаемся\nс жизнью в экономии еды.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "(И мы наконец-то попрощаемся\nс жизнью в экономии еды.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "(И мы наконец-то попрощаемся\nс жизнью в экономии еды.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "(*вздох*\nХочу скорее покинуть остров\nи поесть новых летних сладостей.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "(*вздох*\nХочу скорее покинуть остров\nи поесть новых летних сладостей.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "(*вздох*\nХочу скорее покинуть остров\nи поесть новых летних сладостей.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "(Итика?\nКстати, она закончила есть раньше.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "(Итика?\nКстати, она закончила есть раньше.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "(Итика?\nКстати, она закончила есть раньше.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "...Фух."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "(Она опять смотрит в телефон?\nЯ думала, после разговора со всеми\nона хоть немного избавилась от тревоги...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "(Она опять смотрит в телефон?\nЯ думала, после разговора со всеми\nона хоть немного избавилась от тревоги...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "(Она опять смотрит в телефон?\nЯ думала, после разговора со всеми\nона хоть немного избавилась от тревоги...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "(Я хочу изо всех сил поддерживать сестёр,\nесли у них проблемы.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "(Я хочу изо всех сил поддерживать сестёр,\nесли у них проблемы.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "(Я хочу изо всех сил поддерживать сестёр,\nесли у них проблемы.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "(Общество не слишком добро\nк тем, кто не может справиться со своими детскими чувствами.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "(Общество не слишком добро\nк тем, кто не может справиться со своими детскими чувствами.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "(Общество не слишком добро\nк тем, кто не может справиться со своими детскими чувствами.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "(Поэтому...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "...Итика."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "М?\nИцуки-тян, что случилось?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "М?\nИцуки-тян, что случилось?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "М?\nИцуки-тян, что случилось?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Ты не устала?\nТы выглядела так, словно смотрела в пустоту."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Ты не устала?\nТы выглядела так, словно смотрела в пустоту."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Ты не устала?\nТы выглядела так, словно смотрела в пустоту."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "А, нет.\nЯ сортировала фотографии, которые сделала раньше."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "А, нет.\nЯ сортировала фотографии, которые сделала раньше."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "А, нет.\nЯ сортировала фотографии, которые сделала раньше."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Вот, посмотри.\nСначала все были такими зажатыми,\nно потом постепенно стали замечательно улыбаться."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Вот, посмотри.\nСначала все были такими зажатыми,\nно потом постепенно стали замечательно улыбаться."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Вот, посмотри.\nСначала все были такими зажатыми,\nно потом постепенно стали замечательно улыбаться."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Конечно,\nя ещё хочу тщательно отобрать смешные лица\nиз начала и добавить их в альбом."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Конечно,\nя ещё хочу тщательно отобрать смешные лица\nиз начала и добавить их в альбом."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Конечно,\nя ещё хочу тщательно отобрать смешные лица\nиз начала и добавить их в альбом."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "О, но ты же, Ицуки-тян,\nхотела убедиться,\nчто на общем фото нет смешных лиц?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "О, но ты же, Ицуки-тян,\nхотела убедиться,\nчто на общем фото нет смешных лиц?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "О, но ты же, Ицуки-тян,\nхотела убедиться,\nчто на общем фото нет смешных лиц?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "...Итика.\nНе думаешь, что тебе тоже пора\nпофотографироваться?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "...Итика.\nНе думаешь, что тебе тоже пора\nпофотографироваться?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "...Итика.\nНе думаешь, что тебе тоже пора\nпофотографироваться?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Сфотографируйся с Уэсуги-куном.\nОставь фотосъёмку мне и остальным."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Сфотографируйся с Уэсуги-куном.\nОставь фотосъёмку мне и остальным."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Сфотографируйся с Уэсуги-куном.\nОставь фотосъёмку мне и остальным."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Не только я...\nУверена, остальные думают так же."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Не только я...\nУверена, остальные думают так же."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Не только я...\nУверена, остальные думают так же."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Тебе тоже нужно создать воспоминания\nс Райхой-тян и Уэсуги-куном."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Тебе тоже нужно создать воспоминания\nс Райхой-тян и Уэсуги-куном."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Тебе тоже нужно создать воспоминания\nс Райхой-тян и Уэсуги-куном."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Нет смысла в альбоме, где ты,\nта, кто вообще предложила эту чудесную идею,\nсама не смеёшься от души."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Нет смысла в альбоме, где ты,\nта, кто вообще предложила эту чудесную идею,\nсама не смеёшься от души."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Нет смысла в альбоме, где ты,\nта, кто вообще предложила эту чудесную идею,\nсама не смеёшься от души."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Эй, Ицуки-тян?\nНе волнуйся об этом так сильно."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "Эй, Ицуки-тян?\nНе волнуйся об этом так сильно."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "Эй, Ицуки-тян?\nНе волнуйся об этом так сильно."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Я тогда вздохнула потому,\nчто просто подумала,\nчто плохо умею фотографировать."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Я тогда вздохнула потому,\nчто просто подумала,\nчто плохо умею фотографировать."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Я тогда вздохнула потому,\nчто просто подумала,\nчто плохо умею фотографировать."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "А?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "Ты волновалась, потому что\nя смотрела в смартфон\nс каким-то грустным лицом, верно?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][3]",
+    "translation": "Ты волновалась, потому что\nя смотрела в смартфон\nс каким-то грустным лицом, верно?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][4]",
+    "translation": "Ты волновалась, потому что\nя смотрела в смартфон\nс каким-то грустным лицом, верно?"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "Э-это не так..."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][1]",
+    "translation": "Профессиональные фотографы и правда потрясающие.\nИх снимки совсем не похожи на мои.\nДаже грубо сравнивать их с фотографиями, которые сделала я."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][3]",
+    "translation": "Профессиональные фотографы и правда потрясающие.\nИх снимки совсем не похожи на мои.\nДаже грубо сравнивать их с фотографиями, которые сделала я."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][4]",
+    "translation": "Профессиональные фотографы и правда потрясающие.\nИх снимки совсем не похожи на мои.\nДаже грубо сравнивать их с фотографиями, которые сделала я."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][1]",
+    "translation": "Но в таких вещах важен и энтузиазм.\nВерно, я ещё не потеряла свой запал!"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][3]",
+    "translation": "Но в таких вещах важен и энтузиазм.\nВерно, я ещё не потеряла свой запал!"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][4]",
+    "translation": "Но в таких вещах важен и энтузиазм.\nВерно, я ещё не потеряла свой запал!"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][1]",
+    "translation": "Ладно, пойду заряжу смартфон.\nУвидимся позже."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][3]",
+    "translation": "Ладно, пойду заряжу смартфон.\nУвидимся позже."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][4]",
+    "translation": "Ладно, пойду заряжу смартфон.\nУвидимся позже."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][1]",
+    "translation": "Итика, ты..."
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][1]",
+    "translation": "(Правда ведь, ты сдерживаешься?\nТы всё ещё переживаешь из-за школьной поездки...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][3]",
+    "translation": "(Правда ведь, ты сдерживаешься?\nТы всё ещё переживаешь из-за школьной поездки...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][4]",
+    "translation": "(Правда ведь, ты сдерживаешься?\nТы всё ещё переживаешь из-за школьной поездки...)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][1]",
+    "translation": "(Поэтому ты так стараешься,\nчтобы Мику, Нино, Ёцуба и даже я\nсоздали весёлые воспоминания с Уэсуги-куном.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][3]",
+    "translation": "(Поэтому ты так стараешься,\nчтобы Мику, Нино, Ёцуба и даже я\nсоздали весёлые воспоминания с Уэсуги-куном.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][4]",
+    "translation": "(Поэтому ты так стараешься,\nчтобы Мику, Нино, Ёцуба и даже я\nсоздали весёлые воспоминания с Уэсуги-куном.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][1]",
+    "translation": "(Уверена...\nты винишь себя\nи думаешь, что не заслуживаешь того же.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][3]",
+    "translation": "(Уверена...\nты винишь себя\nи думаешь, что не заслуживаешь того же.)"
+  },
+  {
+    "file": "ca01_10.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][4]",
+    "translation": "(Уверена...\nты винишь себя\nи думаешь, что не заслуживаешь того же.)"
+  }
+]

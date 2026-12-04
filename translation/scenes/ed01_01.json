@@ -1,0 +1,782 @@
+[
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "(Где же Итика?\\n Мы вроде договорились встретиться здесь...)"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "(Где же Итика?  Мы вроде договорились встретиться здесь...)"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "(Где же Итика?  Мы вроде договорились встретиться здесь...)"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Футаро-ку-ун!\\nСюда! Я здесь!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Футаро-ку-ун! Сюда! Я здесь!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Футаро-ку-ун! Сюда! Я здесь!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Привет, прости, я опоздал?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Нет, я тоже только пришла.\\nНе переживай."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Нет, я тоже только пришла. Не переживай."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Нет, я тоже только пришла. Не переживай."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Давно не виделись.\\nЧем ты занимался после нашего возвращения?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Давно не виделись. Чем ты занимался после нашего возвращения?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Давно не виделись. Чем ты занимался после нашего возвращения?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Решал накопившиеся учебные задания."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Ого, всё ТОЧНО как я и представляла...\\nА ведь сейчас летние каникулы.\\nКакая трата времени."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Ого, всё ТОЧНО как я и представляла... А ведь сейчас летние каникулы. Какая трата времени."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Ого, всё ТОЧНО как я и представляла... А ведь сейчас летние каникулы. Какая трата времени."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ну, на острове я нагулялся вдоволь,\\nтак что это вовсе не трата времени."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Ну, на острове я нагулялся вдоволь, так что это вовсе не трата времени."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Ну, на острове я нагулялся вдоволь, так что это вовсе не трата времени."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Ты тоже могла бы делать задания понемногу,\\nвместо того чтобы спешно заканчивать их\\nперед самой церемонией открытия учебного года."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Ты тоже могла бы делать задания понемногу, вместо того чтобы спешно заканчивать их перед самой церемонией открытия учебного года."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Ты тоже могла бы делать задания понемногу, вместо того чтобы спешно заканчивать их перед самой церемонией открытия учебного года."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Стоп! Всё, хватит разговоров об учёбе.\\nСегодня я позвала тебя по другому поводу."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Стоп! Всё, хватит разговоров об учёбе. Сегодня я позвала тебя по другому поводу."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Стоп! Всё, хватит разговоров об учёбе. Сегодня я позвала тебя по другому поводу."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "А, вот как.\\nКак-то само вырвалось."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "А, вот как. Как-то само вырвалось."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "А, вот как. Как-то само вырвалось."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Ты всё такой же заботливый,\\nвечно обо всём беспокоишься."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Ты всё такой же заботливый, вечно обо всём беспокоишься."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Ты всё такой же заботливый, вечно обо всём беспокоишься."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Ладно, теперь я расскажу,\\nзачем попросила тебя прийти."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Ладно, теперь я расскажу, зачем попросила тебя прийти."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Ладно, теперь я расскажу, зачем попросила тебя прийти."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Та-дам! Что это?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "...Альбом? Значит..."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "...Альбом? Значит..."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "...Альбом? Значит..."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Верно, он готов.\\nНаш общий альбом воспоминаний."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Верно, он готов. Наш общий альбом воспоминаний."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Верно, он готов. Наш общий альбом воспоминаний."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Точно!\\nМожно сейчас посмотреть?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Точно! Можно сейчас посмотреть?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Точно! Можно сейчас посмотреть?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Конечно.\\nЯ потому его и принесла."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Конечно. Я потому его и принесла."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Конечно. Я потому его и принесла."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Я не стала обрезать или редактировать фотографии,\\nпоэтому их тут очень много."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Я не стала обрезать или редактировать фотографии, поэтому их тут очень много."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Я не стала обрезать или редактировать фотографии, поэтому их тут очень много."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ого, все так хорошо получились.\\nСовременные смартфоны и правда многое умеют."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Ого, все так хорошо получились. Современные смартфоны и правда многое умеют."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Ого, все так хорошо получились. Современные смартфоны и правда многое умеют."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "А? Вот что тебя впечатлило?\\nДавай лучше поговорим о чём-нибудь вроде\\nживых выражений лиц на снимках."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "А? Вот что тебя впечатлило? Давай лучше поговорим о чём-нибудь вроде живых выражений лиц на снимках."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "А? Вот что тебя впечатлило? Давай лучше поговорим о чём-нибудь вроде живых выражений лиц на снимках."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Не торопись, я только первым впечатлением поделился."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Но тут немало фотографий, глядя на которые\\nтак и хочется спросить: когда это сняли?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Но тут немало фотографий, глядя на которые так и хочется спросить: когда это сняли?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Но тут немало фотографий, глядя на которые так и хочется спросить: когда это сняли?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Смотри, забавно вышло: её поймали в самый момент.\\nУ Ёцубы тут такое лицо."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Смотри, забавно вышло: её поймали в самый момент. У Ёцубы тут такое лицо."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Смотри, забавно вышло: её поймали в самый момент. У Ёцубы тут такое лицо."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Ха-ха-ха, точно.\\nА Нино здесь тоже чудно выглядит."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Ха-ха-ха, точно. А Нино здесь тоже чудно выглядит."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Ха-ха-ха, точно. А Нино здесь тоже чудно выглядит."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Хе-хе!\\nХороший снимок. Сразу видно, какая она на самом деле."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "Хе-хе! Хороший снимок. Сразу видно, какая она на самом деле."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "Хе-хе! Хороший снимок. Сразу видно, какая она на самом деле."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Да. Теперь, когда бы мы ни открыли этот альбом,\\nмы вспомним время на острове,\\nулыбнёмся и поностальгируем."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Да. Теперь, когда бы мы ни открыли этот альбом, мы вспомним время на острове, улыбнёмся и поностальгируем."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Да. Теперь, когда бы мы ни открыли этот альбом, мы вспомним время на острове, улыбнёмся и поностальгируем."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "Ага.\\nНа этих фотографиях запечатлены воспоминания,\\nкоторые никогда не сотрутся."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][3]",
+    "translation": "Ага. На этих фотографиях запечатлены воспоминания, которые никогда не сотрутся."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][4]",
+    "translation": "Ага. На этих фотографиях запечатлены воспоминания, которые никогда не сотрутся."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "Здорово.\\nЯ рада, что ты так сказал, Футаро-кун."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][3]",
+    "translation": "Здорово. Я рада, что ты так сказал, Футаро-кун."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][4]",
+    "translation": "Здорово. Я рада, что ты так сказал, Футаро-кун."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "Но фотографий и правда много.\\nКакую ты поместила в самом конце?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][3]",
+    "translation": "Но фотографий и правда много. Какую ты поместила в самом конце?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][4]",
+    "translation": "Но фотографий и правда много. Какую ты поместила в самом конце?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][1]",
+    "translation": "О, хочешь заглянуть?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][1]",
+    "translation": "...М? М-М-М?!\\nЧ-ЧТО ЭТО ТАКОЕ?!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][3]",
+    "translation": "...М? М-М-М?! Ч-ЧТО ЭТО ТАКОЕ?!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][4]",
+    "translation": "...М? М-М-М?! Ч-ЧТО ЭТО ТАКОЕ?!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][1]",
+    "translation": "Что такое?"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][1]",
+    "translation": "Почему на последней фотографии в альбоме я сплю?!\\nИ когда вообще это сняли?!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][3]",
+    "translation": "Почему на последней фотографии в альбоме я сплю?! И когда вообще это сняли?!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][4]",
+    "translation": "Почему на последней фотографии в альбоме я сплю?! И когда вообще это сняли?!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][1]",
+    "translation": "Хм, и правда, когда же?\\nДаже не представляю."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][3]",
+    "translation": "Хм, и правда, когда же? Даже не представляю."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][4]",
+    "translation": "Хм, и правда, когда же? Даже не представляю."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][1]",
+    "translation": "Нельзя помещать это в альбом!\\nНемедленно уничтожь снимок!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][3]",
+    "translation": "Нельзя помещать это в альбом! Немедленно уничтожь снимок!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][4]",
+    "translation": "Нельзя помещать это в альбом! Немедленно уничтожь снимок!"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][1]",
+    "translation": "А разве это не нечестно?\\nФотографии Ёцубы и Нино ты ведь\\nхочешь оставить как есть."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][3]",
+    "translation": "А разве это не нечестно? Фотографии Ёцубы и Нино ты ведь хочешь оставить как есть."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][4]",
+    "translation": "А разве это не нечестно? Фотографии Ёцубы и Нино ты ведь хочешь оставить как есть."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][1]",
+    "translation": "Кх...\\nЭ-это... ну..."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][3]",
+    "translation": "Кх... Э-это... ну..."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][4]",
+    "translation": "Кх... Э-это... ну..."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][1]",
+    "translation": "Ничего не поделаешь.\\nЛадно, я выну этот снимок,\\nи это будет наш маленький секрет."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][3]",
+    "translation": "Ничего не поделаешь. Ладно, я выну этот снимок, и это будет наш маленький секрет."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][4]",
+    "translation": "Ничего не поделаешь. Ладно, я выну этот снимок, и это будет наш маленький секрет."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[39][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[39][1][1][1]",
+    "translation": "Х-хорошо, если ты так сделаешь... буду благодарен."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[40][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[40][1][1][1]",
+    "translation": "Я не стану помещать его в альбом...\\nА надёжно спрячу в своём сердце."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[40][1][1][3]",
+    "translation": "Я не стану помещать его в альбом... А надёжно спрячу в своём сердце."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[40][1][1][4]",
+    "translation": "Я не стану помещать его в альбом... А надёжно спрячу в своём сердце."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[41][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[41][1][1][1]",
+    "translation": "Тогда... маленький Футаро-кун будет только МОИМ."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[42][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[42][1][1][1]",
+    "translation": "!.."
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[43][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ed01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[43][1][1][1]",
+    "translation": "Шучу!"
+  }
+]

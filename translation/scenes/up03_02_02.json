@@ -1,0 +1,357 @@
+[
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Футаро,\\nменя кое-что беспокоит."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Футаро, меня кое-что беспокоит."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Футаро, меня кое-что беспокоит."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Подожди.\\nНе хочу больше слышать про яблоки\\nи отрицательные числа."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Подожди. Не хочу больше слышать про яблоки и отрицательные числа."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Подожди. Не хочу больше слышать про яблоки и отрицательные числа."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Так и знал!\\nВопросы не по теме оставь на потом."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Так и знал! Вопросы не по теме оставь на потом."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Так и знал! Вопросы не по теме оставь на потом."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Значит, по теме можно?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Тогда скажи, почему существуют разные системы\\nсчисления, например двоичная и десятичная?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Тогда скажи, почему существуют разные системы счисления, например двоичная и десятичная?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Тогда скажи, почему существуют разные системы счисления, например двоичная и десятичная?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Этот вопрос не относится к теме."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Относится.\\nЭто же математика?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Относится. Это же математика?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Относится. Это же математика?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "...Ладно.\\nВсё равно объясню."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "...Ладно. Всё равно объясню."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "...Ладно. Всё равно объясню."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Ты спросила, почему есть несколько способов\\nзаписывать числа, например двоичный и десятичный."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Ты спросила, почему есть несколько способов записывать числа, например двоичный и десятичный."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Ты спросила, почему есть несколько способов записывать числа, например двоичный и десятичный."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Да, честно говоря, это сбивает с толку."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Такие записи нужны для вычислений\\nв компьютерах и электронных устройствах,\\nособенно двоичная система."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Такие записи нужны для вычислений в компьютерах и электронных устройствах, особенно двоичная система."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Такие записи нужны для вычислений в компьютерах и электронных устройствах, особенно двоичная система."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Электронных устройствах? Почему?"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Если просто, так эффективнее."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Ты ничего не объяснил..."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Подробное объяснение заняло бы много времени."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Понимаю.\\nТогда объясни мне как-нибудь в другой раз."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Понимаю. Тогда объясни мне как-нибудь в другой раз."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Понимаю. Тогда объясни мне как-нибудь в другой раз."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Это очень выручит."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Но здорово, что тебя интересует столько разных вещей."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Но здорово, что тебя интересует столько разных вещей."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Но здорово, что тебя интересует столько разных вещей."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Я хочу больше знать о том,\\nчто знаешь ты, Футаро."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Я хочу больше знать о том, что знаешь ты, Футаро."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Я хочу больше знать о том, что знаешь ты, Футаро."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Однако!\\nНесмотря на это, основы у тебя слабые!\\nСейчас от любопытства мало толку!"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Однако! Несмотря на это, основы у тебя слабые! Сейчас от любопытства мало толку!"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Однако! Несмотря на это, основы у тебя слабые! Сейчас от любопытства мало толку!"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Ты всегда должен об этом напомнить."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Но... ты прав, Футаро.\\nМне ещё далеко до твоего уровня."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Но... ты прав, Футаро. Мне ещё далеко до твоего уровня."
+  },
+  {
+    "file": "up03_02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Но... ты прав, Футаро. Мне ещё далеко до твоего уровня."
+  }
+]

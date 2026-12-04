@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Что-о-о?!\\nОткуда эта гора пасты?!"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Что-о-о?! Откуда эта гора пасты?!"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Что-о-о?! Откуда эта гора пасты?!"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Сам точно не знаю,\\nно, похоже, произошла ошибка\\nи приготовили столько пасты."
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Сам точно не знаю, но, похоже, произошла ошибка и приготовили столько пасты."
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Сам точно не знаю, но, похоже, произошла ошибка и приготовили столько пасты."
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "От одного вида уже сыта...\\nМы сможем всё это съесть?"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "От одного вида уже сыта... Мы сможем всё это съесть?"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "От одного вида уже сыта... Мы сможем всё это съесть?"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Еду нельзя выбрасывать, зна-а-ете."
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Я постараюсь!"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea14_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ну же, Ицуки!"
+  }
+]

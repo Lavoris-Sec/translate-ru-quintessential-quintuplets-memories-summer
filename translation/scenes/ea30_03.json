@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Можно мне добавку карри?"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Мне тоже добавку!"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "У сегодняшнего карри насыщенный вкус, правда?\\n...Я не очень разбираюсь, но очень вкусно."
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "У сегодняшнего карри насыщенный вкус, правда? ...Я не очень разбираюсь, но очень вкусно."
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "У сегодняшнего карри насыщенный вкус, правда? ...Я не очень разбираюсь, но очень вкусно."
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Хм, думаю, туда добавили что-то ещё,\\nкроме порошка карри...\\nТы можешь определить, Нино?"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Хм, думаю, туда добавили что-то ещё, кроме порошка карри... Ты можешь определить, Нино?"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Хм, думаю, туда добавили что-то ещё, кроме порошка карри... Ты можешь определить, Нино?"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Сказала бы, что здесь немного сока,\\nа ещё, возможно, кофе и соус\\nв качестве секретных ингредиентов."
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Сказала бы, что здесь немного сока, а ещё, возможно, кофе и соус в качестве секретных ингредиентов."
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Сказала бы, что здесь немного сока, а ещё, возможно, кофе и соус в качестве секретных ингредиентов."
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "(Вот почему вкус карри стал насыщеннее.\\n Ого, секретный ингредиент и правда многое меняет.)"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "(Вот почему вкус карри стал насыщеннее.  Ого, секретный ингредиент и правда многое меняет.)"
+  },
+  {
+    "file": "ea30_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "(Вот почему вкус карри стал насыщеннее.  Ого, секретный ингредиент и правда многое меняет.)"
+  }
+]

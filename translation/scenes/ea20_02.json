@@ -1,0 +1,72 @@
+[
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Эй, я слышала, что сегодня никузяга?"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Здесь больше «зяга», чем «нику»."
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ха-ха-ха, точно."
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Нечего смеяться!\\nЭто можно подать с рисом как гарнир, знаете ли?"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Нечего смеяться! Это можно подать с рисом как гарнир, знаете ли?"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Нечего смеяться! Это можно подать с рисом как гарнир, знаете ли?"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "(Рис и картошка...\\n Уже от одной мысли чувствую тяжесть в животе.)"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "(Рис и картошка...  Уже от одной мысли чувствую тяжесть в животе.)"
+  },
+  {
+    "file": "ea20_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "(Рис и картошка...  Уже от одной мысли чувствую тяжесть в животе.)"
+  }
+]

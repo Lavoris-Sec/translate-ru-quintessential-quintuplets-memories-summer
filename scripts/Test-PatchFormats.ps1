@@ -1,4 +1,4 @@
-param([string]$TestRoot = (Join-Path (Split-Path -Parent $PSScriptRoot) 'build\test-patch-formats'))
+﻿param([string]$TestRoot = (Join-Path (Split-Path -Parent $PSScriptRoot) 'build\test-patch-formats'))
 $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force $TestRoot | Out-Null
 $scenario = Join-Path $TestRoot 'sample.json'

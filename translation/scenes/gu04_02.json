@@ -1,0 +1,367 @@
+[
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "ДОБРОЕ УТРО-О!\\nУже утро, Уэсуги-сан!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "ДОБРОЕ УТРО-О! Уже утро, Уэсуги-сан!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "ДОБРОЕ УТРО-О! Уже утро, Уэсуги-сан!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Хр-р..."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Уэсуги-сан, Уэсуги-са-ан!\\nУЭСУГИ-САН!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Уэсуги-сан, Уэсуги-са-ан! УЭСУГИ-САН!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Уэсуги-сан, Уэсуги-са-ан! УЭСУГИ-САН!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Хр-р..."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Ой, тогда я просто войду?"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Хр-р..."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Так! Подтверждаю: цель крепко спит.\\nНачинаем операцию по пробуждению!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Так! Подтверждаю: цель крепко спит. Начинаем операцию по пробуждению!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Так! Подтверждаю: цель крепко спит. Начинаем операцию по пробуждению!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Сначала СДЁРНЕМ одеяло!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "А-А?! Ч-что за чёрт?"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Подтверждаю: цель проснулась!\\nТеперь последний штрих!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Подтверждаю: цель проснулась! Теперь последний штрих!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Подтверждаю: цель проснулась! Теперь последний штрих!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Готовы, Уэсуги-сан?\\nПротяните руку."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Готовы, Уэсуги-сан? Протяните руку."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Готовы, Уэсуги-сан? Протяните руку."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Э, а, вот так?"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Хорошо, начинаем.\\nИ-и... РАЗ, ДВА!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Хорошо, начинаем. И-и... РАЗ, ДВА!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Хорошо, начинаем. И-и... РАЗ, ДВА!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "ОГО?!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Цель покинула кровать!\\nЗадание выполнено!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Цель покинула кровать! Задание выполнено!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Цель покинула кровать! Задание выполнено!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Кстати, доброе утро!\\nПохоже, вы проснулись, Уэсуги-сан."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Кстати, доброе утро! Похоже, вы проснулись, Уэсуги-сан."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Кстати, доброе утро! Похоже, вы проснулись, Уэсуги-сан."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Ага, окончательно.\\nДоброе утро, Ёцуба."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Ага, окончательно. Доброе утро, Ёцуба."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Ага, окончательно. Доброе утро, Ёцуба."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Но ты так легко вытащила меня из кровати.\\nТы и правда очень сильная."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Но ты так легко вытащила меня из кровати. Ты и правда очень сильная."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Но ты так легко вытащила меня из кровати. Ты и правда очень сильная."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Потому что тренируюсь. Если понадобится помощь\\nс физической работой, пожалуйста, скажите.\\nЯ уверена в делах, где не нужно думать!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Потому что тренируюсь. Если понадобится помощь с физической работой, пожалуйста, скажите. Я уверена в делах, где не нужно думать!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Потому что тренируюсь. Если понадобится помощь с физической работой, пожалуйста, скажите. Я уверена в делах, где не нужно думать!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Нет, не могу я тебя об этом просить."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "А-ха-ха, да, понимаю.\\nЯ так и думала, что вы это скажете."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "А-ха-ха, да, понимаю. Я так и думала, что вы это скажете."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "А-ха-ха, да, понимаю. Я так и думала, что вы это скажете."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Отныне, даже если придётся думать,\\nя постараюсь вам помочь, Уэсуги-сан!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Отныне, даже если придётся думать, я постараюсь вам помочь, Уэсуги-сан!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Отныне, даже если придётся думать, я постараюсь вам помочь, Уэсуги-сан!"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "...Ну, главное, не переусердствуй."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Ладно, переодевайтесь.\\nВсе ждут в гостиной."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Ладно, переодевайтесь. Все ждут в гостиной."
+  },
+  {
+    "file": "gu04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Ладно, переодевайтесь. Все ждут в гостиной."
+  }
+]

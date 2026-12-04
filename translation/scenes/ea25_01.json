@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Что это?\\nВ суповой миске что-то вроде фруктового желе."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Что это? В суповой миске что-то вроде фруктового желе."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Что это? В суповой миске что-то вроде фруктового желе."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Вроде десерт,\\nно в то же время и нет..."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Вроде десерт, но в то же время и нет..."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Вроде десерт, но в то же время и нет..."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Думаю, это фруктовый суп."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "У-А-А?!\\nТакой горький!\\nОн и должен быть таким?"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "У-А-А?! Такой горький! Он и должен быть таким?"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "У-А-А?! Такой горький! Он и должен быть таким?"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Нет, думаю, на этот раз не получилось.\\nВряд ли это вообще можно назвать едой..."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Нет, думаю, на этот раз не получилось. Вряд ли это вообще можно назвать едой..."
+  },
+  {
+    "file": "ea25_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Нет, думаю, на этот раз не получилось. Вряд ли это вообще можно назвать едой..."
+  }
+]

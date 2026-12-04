@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А!\\nСегодняшний мисо-суп со свининой очень вкусный."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "А! Сегодняшний мисо-суп со свининой очень вкусный."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "А! Сегодняшний мисо-суп со свининой очень вкусный."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Такой подают в хорошей столовой."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Было бы хорошо всегда питаться так же вкусно\\nи надёжно, как в столовой."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Было бы хорошо всегда питаться так же вкусно и надёжно, как в столовой."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Было бы хорошо всегда питаться так же вкусно и надёжно, как в столовой."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Если подумать, возможность каждый день\\nесть такую еду - настоящая роскошь."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Если подумать, возможность каждый день есть такую еду - настоящая роскошь."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Если подумать, возможность каждый день есть такую еду - настоящая роскошь."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Наверное, мои взгляды немного изменились.\\nЭтот вкусный суп...\\nЯ буду наслаждаться каждой ложкой."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Наверное, мои взгляды немного изменились. Этот вкусный суп... Я буду наслаждаться каждой ложкой."
+  },
+  {
+    "file": "ea10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Наверное, мои взгляды немного изменились. Этот вкусный суп... Я буду наслаждаться каждой ложкой."
+  }
+]

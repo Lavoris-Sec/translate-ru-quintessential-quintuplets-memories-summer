@@ -19,3 +19,7 @@ Thumbs.db
 
 # Local handoff notes for Codex sessions
 CONTINUATION.md
+__pycache__/
+*.pyc
+/dist/
+/work/

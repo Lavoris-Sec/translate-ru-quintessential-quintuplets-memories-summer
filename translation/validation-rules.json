@@ -1,0 +1,256 @@
+{
+  "allowedSpeakers": [
+    "???",
+    "Ёцуба",
+    "Все",
+    "Все 5",
+    "Все 6",
+    "Все пятеро",
+    "Все четверо",
+    "Все шестеро",
+    "Исанари",
+    "Итика",
+    "Ицуки",
+    "Маруо Накано",
+    "Мику",
+    "Нино",
+    "Оба",
+    "Обе",
+    "Райха",
+    "Футаро"
+  ],
+  "maxLineLength": 80,
+  "latinExceptions": [
+    {
+      "file": "ni03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 15,
+      "words": [
+        "Fi",
+        "Wi"
+      ]
+    },
+    {
+      "file": "up02_04_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 0,
+      "words": [
+        "XVI"
+      ]
+    },
+    {
+      "file": "up02_05_01.txt.scn.m.json",
+      "scene": 0,
+      "text": 10,
+      "words": [
+        "Debate"
+      ]
+    },
+    {
+      "file": "up02_05_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 17,
+      "words": [
+        "nail"
+      ]
+    },
+    {
+      "file": "up02_05_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 22,
+      "words": [
+        "wind"
+      ]
+    },
+    {
+      "file": "up03_03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 2,
+      "words": [
+        "N",
+        "S"
+      ]
+    },
+    {
+      "file": "up03_03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 6,
+      "words": [
+        "N",
+        "north"
+      ]
+    },
+    {
+      "file": "up03_03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 9,
+      "words": [
+        "N"
+      ]
+    },
+    {
+      "file": "up03_03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 10,
+      "words": [
+        "N"
+      ]
+    },
+    {
+      "file": "up03_03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 16,
+      "words": [
+        "N",
+        "North"
+      ]
+    },
+    {
+      "file": "up03_05_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 0,
+      "words": [
+        "castella"
+      ]
+    },
+    {
+      "file": "up03_05_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 1,
+      "words": [
+        "cake",
+        "sponge"
+      ]
+    },
+    {
+      "file": "up03_05_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 5,
+      "words": [
+        "job",
+        "part",
+        "time"
+      ]
+    },
+    {
+      "file": "up03_07_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 10,
+      "words": [
+        "f"
+      ]
+    },
+    {
+      "file": "up03_07_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 11,
+      "words": [
+        "f"
+      ]
+    },
+    {
+      "file": "up03_07_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 12,
+      "words": [
+        "f"
+      ]
+    },
+    {
+      "file": "up03_07_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 17,
+      "words": [
+        "f"
+      ]
+    },
+    {
+      "file": "up03_08_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 5,
+      "words": [
+        "pH"
+      ]
+    },
+    {
+      "file": "up03_08_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 6,
+      "words": [
+        "pH"
+      ]
+    },
+    {
+      "file": "up03_08_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 9,
+      "words": [
+        "pH"
+      ]
+    },
+    {
+      "file": "up04_03_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 21,
+      "words": [
+        "He"
+      ]
+    },
+    {
+      "file": "up04_05_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 2,
+      "words": [
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X"
+      ]
+    },
+    {
+      "file": "up04_05_02.txt.scn.m.json",
+      "scene": 0,
+      "text": 4,
+      "words": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ]
+    },
+    {
+      "file": "up04_05_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 0,
+      "words": [
+        "Feb",
+        "February",
+        "Jan",
+        "January"
+      ]
+    },
+    {
+      "file": "up04_05_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 11,
+      "words": [
+        "June"
+      ]
+    },
+    {
+      "file": "up04_05_03.txt.scn.m.json",
+      "scene": 0,
+      "text": 12,
+      "words": [
+        "June",
+        "Juno"
+      ]
+    }
+  ]
+}

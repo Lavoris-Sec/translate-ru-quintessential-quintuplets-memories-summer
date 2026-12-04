@@ -1,0 +1,432 @@
+[
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хорошо, следующий вопрос."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Бразилия, Индонезия и Кения.\\nЧто общего у этих трёх стран?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Бразилия, Индонезия и Кения. Что общего у этих трёх стран?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Бразилия, Индонезия и Кения. Что общего у этих трёх стран?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Через все три проходит экватор?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Через все три проходит экватор?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Через все три проходит экватор?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Верно.\\nЭто программа средней школы,\\nно ты всё ещё помнишь."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Верно. Это программа средней школы, но ты всё ещё помнишь."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Верно. Это программа средней школы, но ты всё ещё помнишь."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "На ТАКИЕ вопросы я вполне способна ответить."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Кстати, ты ведь знаешь, что экватор -\\nэто не настоящая красная линия на земле?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Кстати, ты ведь знаешь, что экватор - это не настоящая красная линия на земле?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Кстати, ты ведь знаешь, что экватор - это не настоящая красная линия на земле?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Конечно, ЗНАЮ!\\nТы слишком сомневаешься в моих знаниях!"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Конечно, ЗНАЮ! Ты слишком сомневаешься в моих знаниях!"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Конечно, ЗНАЮ! Ты слишком сомневаешься в моих знаниях!"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Я просто проверяю.\\nЕсть люди, которые думают, что он настоящий,\\nвот я и решил спросить."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Я просто проверяю. Есть люди, которые думают, что он настоящий, вот я и решил спросить."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Я просто проверяю. Есть люди, которые думают, что он настоящий, вот я и решил спросить."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "...Правда?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Правда."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "...Ладно, поверю тебе."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Но меня это всё равно не устраивает,\\nтак что я тоже задам тебе вопрос."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "О? Ну давай."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Уэсуги-кун, ты слышал о празднике\\nпересечения экватора?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Уэсуги-кун, ты слышал о празднике пересечения экватора?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Уэсуги-кун, ты слышал о празднике пересечения экватора?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Если правильно помню, это обряд посвящения\\nдля моряков, впервые пересекающих экватор?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Если правильно помню, это обряд посвящения для моряков, впервые пересекающих экватор?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Если правильно помню, это обряд посвящения для моряков, впервые пересекающих экватор?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Ух ты, конечно, ты знаешь.\\nА как именно он проходит?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Ух ты, конечно, ты знаешь. А как именно он проходит?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Ух ты, конечно, ты знаешь. А как именно он проходит?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "М-м..."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Ну, знаешь?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "...Сдаюсь. Какой ответ?"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "По сути, это праздник.\\nЛюди наряжаются и разыгрывают небольшие сценки."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "По сути, это праздник. Люди наряжаются и разыгрывают небольшие сценки."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "По сути, это праздник. Люди наряжаются и разыгрывают небольшие сценки."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "А затем членов экипажа бросают с корабля в море."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "А затем членов экипажа бросают с корабля в море."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "А затем членов экипажа бросают с корабля в море."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Откуда мне было знать?!\\nИ вообще, откуда ТЫ это знаешь?!"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Откуда мне было знать?! И вообще, откуда ТЫ это знаешь?!"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Откуда мне было знать?! И вообще, откуда ТЫ это знаешь?!"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Потому что я сама участвовала."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Участвовала?.."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Да.\\nОднажды во время круиза."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Да. Однажды во время круиза."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Да. Однажды во время круиза."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "(Ч-чёртовы богачи...\\n А я было подумал, что она это выучила.)"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "(Ч-чёртовы богачи...  А я было подумал, что она это выучила.)"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "(Ч-чёртовы богачи...  А я было подумал, что она это выучила.)"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Хе-хе, ты постоянно надо мной подшучиваешь,\\nтак что теперь мне приятно."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Хе-хе, ты постоянно надо мной подшучиваешь, так что теперь мне приятно."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Хе-хе, ты постоянно надо мной подшучиваешь, так что теперь мне приятно."
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "(Ух... Не понимаю...)"
+  }
+]

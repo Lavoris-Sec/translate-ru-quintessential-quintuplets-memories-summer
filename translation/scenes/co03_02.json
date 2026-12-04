@@ -1,0 +1,352 @@
+[
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Эм, Райха-тян.\\nВ готовке есть какой-нибудь секрет?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Эм, Райха-тян. В готовке есть какой-нибудь секрет?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Эм, Райха-тян. В готовке есть какой-нибудь секрет?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Секрет...\\nХм, думаю, это любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Секрет... Хм, думаю, это любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Секрет... Хм, думаю, это любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да, любовь!\\nТы ведь тоже так думаешь, братик?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Да, любовь! Ты ведь тоже так думаешь, братик?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Да, любовь! Ты ведь тоже так думаешь, братик?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Почему ты меня спрашиваешь?\\nРазве дело не в практике?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Почему ты меня спрашиваешь? Разве дело не в практике?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Почему ты меня спрашиваешь? Разве дело не в практике?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Конечно, практика тоже важна.\\nНо лучшие приправы - это голод и любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Конечно, практика тоже важна. Но лучшие приправы - это голод и любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Конечно, практика тоже важна. Но лучшие приправы - это голод и любовь."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Если готовить для кого-то, думая о нём,\\nблюдо получится тем вкуснее,\\nчем больше заботы ты вложишь. Я уверена."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Если готовить для кого-то, думая о нём, блюдо получится тем вкуснее, чем больше заботы ты вложишь. Я уверена."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Если готовить для кого-то, думая о нём, блюдо получится тем вкуснее, чем больше заботы ты вложишь. Я уверена."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Чем больше заботы..."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "(Может, она и права.\\n Если готовишь для дорогого человека,\\n будешь стараться внимательнее.)"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "(Может, она и права.  Если готовишь для дорогого человека,  будешь стараться внимательнее.)"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "(Может, она и права.  Если готовишь для дорогого человека,  будешь стараться внимательнее.)"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Слушай, Футаро!\\nМожно я теперь буду произносить заклинание над твоей едой?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Слушай, Футаро! Можно я теперь буду произносить заклинание над твоей едой?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Слушай, Футаро! Можно я теперь буду произносить заклинание над твоей едой?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "А? Заклинание?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Вроде «стань очень-очень вкусной» или что-то такое."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "...Это ещё ЧТО?"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Я буду говорить еде: «Стань очень-очень вкусной»."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Нет, я спрашиваю, что это такое."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Заклинание."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "(Разговор... ходит по кругу...)"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "В-в общем, мне не нужны такие выдумки.\\nОбычной еды достаточно. Обычной."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "В-в общем, мне не нужны такие выдумки. Обычной еды достаточно. Обычной."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "В-в общем, мне не нужны такие выдумки. Обычной еды достаточно. Обычной."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Тогда, может, вместо этого сердечко?\\nНарисую его кетчупом."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Тогда, может, вместо этого сердечко? Нарисую его кетчупом."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Тогда, может, вместо этого сердечко? Нарисую его кетчупом."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "А, это было бы мило!"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Хватит!\\nСколько раз повторять, что обычной еды достаточно?!"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Хватит! Сколько раз повторять, что обычной еды достаточно?!"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Хватит! Сколько раз повторять, что обычной еды достаточно?!"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Пока рисовать сердечки не станет обычным делом."
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "НИ ЗА ЧТО!!\\nТакое никогда не станет обычным делом!"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "НИ ЗА ЧТО!! Такое никогда не станет обычным делом!"
+  },
+  {
+    "file": "co03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "НИ ЗА ЧТО!! Такое никогда не станет обычным делом!"
+  }
+]

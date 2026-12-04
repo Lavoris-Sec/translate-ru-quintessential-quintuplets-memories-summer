@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Мику, ты знаешь, что сегодня в меню?"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Кажется, рубленый стейк..."
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "ЭТО?"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Во всяком случае, я знаю другой рубленый стейк.\\nЭто какое-то жареное мясо."
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Во всяком случае, я знаю другой рубленый стейк. Это какое-то жареное мясо."
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Во всяком случае, я знаю другой рубленый стейк. Это какое-то жареное мясо."
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Наверное, он развалился во время приготовления..."
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Эх...\\nКто это был? Кто не выпустил воздух\\nиз котлеты во время подготовки?"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Эх... Кто это был? Кто не выпустил воздух из котлеты во время подготовки?"
+  },
+  {
+    "file": "ea27_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Эх... Кто это был? Кто не выпустил воздух из котлеты во время подготовки?"
+  }
+]

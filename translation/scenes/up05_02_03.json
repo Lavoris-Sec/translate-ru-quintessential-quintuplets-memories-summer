@@ -1,0 +1,397 @@
+[
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "...Иными словами,\\nэто соотношение называется «золотым сечением»."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "...Иными словами, это соотношение называется «золотым сечением»."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "...Иными словами, это соотношение называется «золотым сечением»."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Это я знаю."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Да, оно довольно известное.\\nА про «серебряное сечение» слышала?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Да, оно довольно известное. А про «серебряное сечение» слышала?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Да, оно довольно известное. А про «серебряное сечение» слышала?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Серебряное?..\\nА это что?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Серебряное?.. А это что?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Серебряное?.. А это что?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Серебряное сечение.\\nЕго также называют пропорцией Ямато.\\nОно считается таким же красивым, как золотое."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Серебряное сечение. Его также называют пропорцией Ямато. Оно считается таким же красивым, как золотое."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Серебряное сечение. Его также называют пропорцией Ямато. Оно считается таким же красивым, как золотое."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "...Немного сложно.\\nЯ впервые об этом слышу."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "...Немного сложно. Я впервые об этом слышу."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "...Немного сложно. Я впервые об этом слышу."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Вообще-то считается, что японцам\\nсеребряное сечение привычнее золотого."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Вообще-то считается, что японцам серебряное сечение привычнее золотого."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Вообще-то считается, что японцам серебряное сечение привычнее золотого."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Правда?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Да, похоже, людям оно подсознательно нравится."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Да, похоже, людям оно подсознательно нравится."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Да, похоже, людям оно подсознательно нравится."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Известный пример - пятиярусная пагода\\nхрама Хорю-дзи, при постройке которой его использовали."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Известный пример - пятиярусная пагода храма Хорю-дзи, при постройке которой его использовали."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Известный пример - пятиярусная пагода храма Хорю-дзи, при постройке которой его использовали."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Значит, у её всемирной славы\\nесть и техническое объяснение."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Значит, у её всемирной славы есть и техническое объяснение."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Значит, у её всемирной славы есть и техническое объяснение."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "И всё же...\\nПропорция, которая нравится людям подсознательно?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "И всё же... Пропорция, которая нравится людям подсознательно?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "И всё же... Пропорция, которая нравится людям подсознательно?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "О чём-то задумалась?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "А, нет.\\nПросто мне почему-то показалось,\\nчто в отношениях между людьми есть нечто похожее."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "А, нет. Просто мне почему-то показалось, что в отношениях между людьми есть нечто похожее."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "А, нет. Просто мне почему-то показалось, что в отношениях между людьми есть нечто похожее."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Бывает ведь, что рядом с определённым человеком\\nпочему-то чувствуешь себя спокойно?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Бывает ведь, что рядом с определённым человеком почему-то чувствуешь себя спокойно?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Бывает ведь, что рядом с определённым человеком почему-то чувствуешь себя спокойно?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Да, если так посмотреть, возможно."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "И не замечаешь, как начинаешь думать,\\nчто такими отношения и должны быть..."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "И не замечаешь, как начинаешь думать, что такими отношения и должны быть..."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "И не замечаешь, как начинаешь думать, что такими отношения и должны быть..."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Хм? Что?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Н-нет, ничего!\\nЛучше давай совсем перестанем\\nговорить о серебряном сечении?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Н-нет, ничего! Лучше давай совсем перестанем говорить о серебряном сечении?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Н-нет, ничего! Лучше давай совсем перестанем говорить о серебряном сечении?"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Л-ладно, хватит.\\nМы и так отвлеклись от темы."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Л-ладно, хватит. Мы и так отвлеклись от темы."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Л-ладно, хватит. Мы и так отвлеклись от темы."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Тогда продолжим заниматься!\\nДа! Мы только время теряем."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Тогда продолжим заниматься! Да! Мы только время теряем."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Тогда продолжим заниматься! Да! Мы только время теряем."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "С чего ты вдруг?\\nХотя я рад, что ты так взялась за учёбу."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "С чего ты вдруг? Хотя я рад, что ты так взялась за учёбу."
+  },
+  {
+    "file": "up05_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "С чего ты вдруг? Хотя я рад, что ты так взялась за учёбу."
+  }
+]

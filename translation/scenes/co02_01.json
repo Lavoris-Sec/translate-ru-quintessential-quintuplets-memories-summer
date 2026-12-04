@@ -1,0 +1,422 @@
+[
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Ну что.\\nДля начала подготовим продукты."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Ну что. Для начала подготовим продукты."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Ну что. Для начала подготовим продукты."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Фу-кун, почистишь овощи вместе с Райхой-тян?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Фу-кун, почистишь овощи вместе с Райхой-тян?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Фу-кун, почистишь овощи вместе с Райхой-тян?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Конечно, понял."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Сначала поставим основное блюдо в духовку\\nи подготовим рис..."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Сначала поставим основное блюдо в духовку и подготовим рис..."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Сначала поставим основное блюдо в духовку и подготовим рис..."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Отлично.\\nПока всё готовится, успеем сделать гарнир."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Отлично. Пока всё готовится, успеем сделать гарнир."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Отлично. Пока всё готовится, успеем сделать гарнир."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Нино-сан, ты такая умелая!"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Я готовлю дома,\\nтак что привыкла готовить много, на пятерых."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Я готовлю дома, так что привыкла готовить много, на пятерых."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Я готовлю дома, так что привыкла готовить много, на пятерых."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "А, понимаю. Я тоже иногда готовлю\\nсразу много еды у нас дома."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "А, понимаю. Я тоже иногда готовлю сразу много еды у нас дома."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "А, понимаю. Я тоже иногда готовлю сразу много еды у нас дома."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Кстати, Нино-сан, ты готовишь карри?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Конечно.\\nВсе едят карри без жалоб,\\nтак что оно очень выручает."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Конечно. Все едят карри без жалоб, так что оно очень выручает."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Конечно. Все едят карри без жалоб, так что оно очень выручает."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Кстати, ты добавляешь\\nкакой-нибудь секретный ингредиент в соус?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Кстати, ты добавляешь какой-нибудь секретный ингредиент в соус?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Кстати, ты добавляешь какой-нибудь секретный ингредиент в соус?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Да! Когда куриную грудку продают со скидкой,\\nя закупаю её и добавляю масло -\\nполучается карри с курицей в сливочном соусе."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Да! Когда куриную грудку продают со скидкой, я закупаю её и добавляю масло - получается карри с курицей в сливочном соусе."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Да! Когда куриную грудку продают со скидкой, я закупаю её и добавляю масло - получается карри с курицей в сливочном соусе."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Здорово, курица с маслом!\\nА лепёшки наан ты к ней тоже готовишь?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Здорово, курица с маслом! А лепёшки наан ты к ней тоже готовишь?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Здорово, курица с маслом! А лепёшки наан ты к ней тоже готовишь?"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Да, да!\\nС разрыхлителем можно сделать что-то похожее\\nпрямо на сковороде."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Да, да! С разрыхлителем можно сделать что-то похожее прямо на сковороде."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Да, да! С разрыхлителем можно сделать что-то похожее прямо на сковороде."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Но много таких лепёшек приготовить трудно."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Но много таких лепёшек приготовить трудно."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Но много таких лепёшек приготовить трудно."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Точно, на пятерых будет нелегко.\\nПока приготовишь все лепёшки,\\nпервая уже остынет."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Точно, на пятерых будет нелегко. Пока приготовишь все лепёшки, первая уже остынет."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Точно, на пятерых будет нелегко. Пока приготовишь все лепёшки, первая уже остынет."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "(Они так увлечённо разговаривают.\\n Хотя я понятия не имею, о чём речь.)"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "(Они так увлечённо разговаривают.  Хотя я понятия не имею, о чём речь.)"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "(Они так увлечённо разговаривают.  Хотя я понятия не имею, о чём речь.)"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Когда остаётся карри,\\nя смешиваю его с йогуртом и мариную курицу,\\nчтобы приготовить курицу тандури%p-2;――"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Когда остаётся карри, я смешиваю его с йогуртом и мариную курицу, чтобы приготовить курицу тандури%p-2;――"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Когда остаётся карри, я смешиваю его с йогуртом и мариную курицу, чтобы приготовить курицу тандури%p-2;――"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Тоже очень-очень вкусно!"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Ого! Хочу попробовать."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Очень советую!\\nЯ научу тебя рецепту."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Очень советую! Я научу тебя рецепту."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Очень советую! Я научу тебя рецепту."
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Спасибо, Нино-сан!"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "(Райха выглядит счастливой.\\n Вряд ли она может так поговорить о готовке\\n со многими школьными друзьями...)"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "(Райха выглядит счастливой.  Вряд ли она может так поговорить о готовке  со многими школьными друзьями...)"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "(Райха выглядит счастливой.  Вряд ли она может так поговорить о готовке  со многими школьными друзьями...)"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co02_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "(Надо будет потом поблагодарить Нино.)"
+  }
+]

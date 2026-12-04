@@ -1,0 +1,572 @@
+[
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хр-р... М-м-м..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Всё ещё спит, как я и думала."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Необычно видеть спящего Футаро-куна. Интересно."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Необычно видеть спящего Футаро-куна. Интересно."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Необычно видеть спящего Футаро-куна. Интересно."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Я всегда представляла,\\nчто это он будет приходить будить МЕНЯ..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Я всегда представляла, что это он будет приходить будить МЕНЯ..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Я всегда представляла, что это он будет приходить будить МЕНЯ..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Наверное, он тоже очень устал."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "(М...? Здесь кто-то есть...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Ты такой беззащитный.\\nЕсли будешь так спать...\\nна тебя ведь могут и напасть, знаешь?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Ты такой беззащитный. Если будешь так спать... на тебя ведь могут и напасть, знаешь?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Ты такой беззащитный. Если будешь так спать... на тебя ведь могут и напасть, знаешь?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Например, вот так."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "(Лёгкое тёплое, мягкое прикосновение к щеке...\\n неужели это...)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "(Лёгкое тёплое, мягкое прикосновение к щеке...  неужели это...)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "(Лёгкое тёплое, мягкое прикосновение к щеке...  неужели это...)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "А-А-А!!"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "А, доброе утро, Футаро-кун.\\nНаконец-то ты проснулся."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "А, доброе утро, Футаро-кун. Наконец-то ты проснулся."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "А, доброе утро, Футаро-кун. Наконец-то ты проснулся."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Какое ещё доброе утро...\\nИтика, что ты сделала...?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Какое ещё доброе утро... Итика, что ты сделала...?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Какое ещё доброе утро... Итика, что ты сделала...?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Хм, интересно.\\nХочешь узнать?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Хм, интересно. Хочешь узнать?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Хм, интересно. Хочешь узнать?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Ух..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Хо-очешь узнать?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Нет, обойдусь.\\nЧувствую, если узнаю, будут одни неприятности..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Нет, обойдусь. Чувствую, если узнаю, будут одни неприятности..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Нет, обойдусь. Чувствую, если узнаю, будут одни неприятности..."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Господи, какой ты холодный.\\nРаз ты ТАК говоришь%p-2;――"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Господи, какой ты холодный. Раз ты ТАК говоришь%p-2;――"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Господи, какой ты холодный. Раз ты ТАК говоришь%p-2;――"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Я поцелую тебя ещё раз."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "ЧТО...?!"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Хорошо, хорошо, теперь ты окончательно проснулся?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Погоди, ты... что сейчас сказала...?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "(То прикосновение...?\\n Не может быть, неужели это был...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "(То прикосновение...?  Не может быть, неужели это был...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "(То прикосновение...?  Не может быть, неужели это был...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "(Нет, такого не может быть.\\n Но погоди... нет, не может...)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "(Нет, такого не может быть.  Но погоди... нет, не может...)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "(Нет, такого не может быть.  Но погоди... нет, не может...)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "...Ты и правда меня поцеловала?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "А?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "То есть, эм... как бы сказать...\\nМ-мы поцеловались?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "То есть, эм... как бы сказать... М-мы поцеловались?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "То есть, эм... как бы сказать... М-мы поцеловались?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "ПФФ, А-ХА-ХА-ХА!\\nНу что ты, Футаро-кун, ты серьёзно?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "ПФФ, А-ХА-ХА-ХА! Ну что ты, Футаро-кун, ты серьёзно?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "ПФФ, А-ХА-ХА-ХА! Ну что ты, Футаро-кун, ты серьёзно?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "Я про-осто ткнула тебя указательным пальцем в щёку.\\nНаверное, так и почувствовалось, да?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][3]",
+    "translation": "Я про-осто ткнула тебя указательным пальцем в щёку. Наверное, так и почувствовалось, да?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][4]",
+    "translation": "Я про-осто ткнула тебя указательным пальцем в щёку. Наверное, так и почувствовалось, да?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "(Интересно, это не закончится тем,\\n что её отец сотрёт меня с лица земли...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][3]",
+    "translation": "(Интересно, это не закончится тем,  что её отец сотрёт меня с лица земли...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][4]",
+    "translation": "(Интересно, это не закончится тем,  что её отец сотрёт меня с лица земли...?)"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "Ну что? Разочарован?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][1]",
+    "translation": "Наоборот, я облегчённо вздохнул.\\nЕсли бы ты нападала на людей во сне,\\nпришлось бы тебя отучать."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][3]",
+    "translation": "Наоборот, я облегчённо вздохнул. Если бы ты нападала на людей во сне, пришлось бы тебя отучать."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][4]",
+    "translation": "Наоборот, я облегчённо вздохнул. Если бы ты нападала на людей во сне, пришлось бы тебя отучать."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][1]",
+    "translation": "Ого, какой горячий учитель.\\nНо разве это не выходит за рамки работы репетитора?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][3]",
+    "translation": "Ого, какой горячий учитель. Но разве это не выходит за рамки работы репетитора?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][4]",
+    "translation": "Ого, какой горячий учитель. Но разве это не выходит за рамки работы репетитора?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][1]",
+    "translation": "Поздновато такое говорить, не думаешь?\\nХотя я изначально не считал тебя такой девушкой."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][3]",
+    "translation": "Поздновато такое говорить, не думаешь? Хотя я изначально не считал тебя такой девушкой."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][4]",
+    "translation": "Поздновато такое говорить, не думаешь? Хотя я изначально не считал тебя такой девушкой."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][1]",
+    "translation": "...Хм.\\nПохоже, мне доверяют."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][3]",
+    "translation": "...Хм. Похоже, мне доверяют."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][4]",
+    "translation": "...Хм. Похоже, мне доверяют."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][1]",
+    "translation": "Ладно! Теперь переодевайся.\\nЯ ведь могу и помочь, знаешь?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][3]",
+    "translation": "Ладно! Теперь переодевайся. Я ведь могу и помочь, знаешь?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][4]",
+    "translation": "Ладно! Теперь переодевайся. Я ведь могу и помочь, знаешь?"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][1]",
+    "translation": "Отказываюсь!\\nТы ВСЁ ЕЩЁ воображаешь себя воспитательницей?!"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][3]",
+    "translation": "Отказываюсь! Ты ВСЁ ЕЩЁ воображаешь себя воспитательницей?!"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][4]",
+    "translation": "Отказываюсь! Ты ВСЁ ЕЩЁ воображаешь себя воспитательницей?!"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][1]",
+    "translation": "А, ты запомнил, что было в прошлый раз."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][1]",
+    "translation": "Хорошо, тогда я пойду первая и подожду тебя.\\nТолько снова не засыпай."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][3]",
+    "translation": "Хорошо, тогда я пойду первая и подожду тебя. Только снова не засыпай."
+  },
+  {
+    "file": "gu01_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][4]",
+    "translation": "Хорошо, тогда я пойду первая и подожду тебя. Только снова не засыпай."
+  }
+]

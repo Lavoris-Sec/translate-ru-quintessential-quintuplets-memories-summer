@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Эй, Мику, что это?"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "...Еда?"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Хм-хм... О-хо-хо... Понятно...\\nПо моим расчётам%p-2;――"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Хм-хм... О-хо-хо... Понятно... По моим расчётам%p-2;――"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Хм-хм... О-хо-хо... Понятно... По моим расчётам%p-2;――"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Это жареные овощи!"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Под ними видна паста.\\nЖареные овощи с пастой - довольно необычно."
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Под ними видна паста. Жареные овощи с пастой - довольно необычно."
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Под ними видна паста. Жареные овощи с пастой - довольно необычно."
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "...Наверное, паста с овощами?"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "(Наверное, овощами компенсировали\\n недостаток других продуктов.\\n Ну ладно, меня устраивает.)"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "(Наверное, овощами компенсировали  недостаток других продуктов.  Ну ладно, меня устраивает.)"
+  },
+  {
+    "file": "ea08_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "(Наверное, овощами компенсировали  недостаток других продуктов.  Ну ладно, меня устраивает.)"
+  }
+]

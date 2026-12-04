@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Это аква-пацца?"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Значит, даже такое необычное блюдо\\nможно приготовить на острове?"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ну, все ингредиенты довольно обычные,\\nтак что блюдо не такое уж редкое."
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Ну, все ингредиенты довольно обычные, так что блюдо не такое уж редкое."
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Ну, все ингредиенты довольно обычные, так что блюдо не такое уж редкое."
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Тогда приятного аппетита!"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "...Как жаль.\\nНемного подгорело, да?"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "...Как жаль. Немного подгорело, да?"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "...Как жаль. Немного подгорело, да?"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Несмотря на это, довольно вкусно.\\nДумаю, мне может понравиться такой вкус."
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Несмотря на это, довольно вкусно. Думаю, мне может понравиться такой вкус."
+  },
+  {
+    "file": "ea19_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Несмотря на это, довольно вкусно. Думаю, мне может понравиться такой вкус."
+  }
+]

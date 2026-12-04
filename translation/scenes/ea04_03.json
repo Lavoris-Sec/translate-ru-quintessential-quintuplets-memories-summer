@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А?\\nМы поджарили столько хлеба,\\nкак же тосты уже закончились?"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "А? Мы поджарили столько хлеба, как же тосты уже закончились?"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "А? Мы поджарили столько хлеба, как же тосты уже закончились?"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "ЧТО?! ВСЁ ЗАКОНЧИЛОСЬ?!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "С таким аппетитом брала добавку,\\nа теперь удивляешься..."
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "С таким аппетитом брала добавку, а теперь удивляешься..."
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "С таким аппетитом брала добавку, а теперь удивляешься..."
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Не беда!\\nВот, я поджарила ещё!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Не беда! Вот, я поджарила ещё!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Не беда! Вот, я поджарила ещё!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Большое спасибо!\\nРайха-тян, ты моя спасительница!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Большое спасибо! Райха-тян, ты моя спасительница!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Большое спасибо! Райха-тян, ты моя спасительница!"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea04_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Всё настолько серьёзно..."
+  }
+]

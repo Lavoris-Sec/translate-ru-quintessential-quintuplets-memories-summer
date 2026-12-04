@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О-о-о...\\nЭтот салат какой-то горький..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "О-о-о... Этот салат какой-то горький..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "О-о-о... Этот салат какой-то горький..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Такое с салатами бывает,\\nно этот слишком горький..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Такое с салатами бывает, но этот слишком горький..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Такое с салатами бывает, но этот слишком горький..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Правда?\\nРазве салаты не такими должны быть?"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Правда? Разве салаты не такими должны быть?"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Правда? Разве салаты не такими должны быть?"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "У горечи тоже есть предел..."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Хм, возможно, эти овощи не подходят для салата."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "И что же делать?\\nВыбрасывать еду жалко."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "И что же делать? Выбрасывать еду жалко."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "И что же делать? Выбрасывать еду жалко."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Если немного их обжарить,\\nобычно получается неплохо.\\nПодождите минутку."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Если немного их обжарить, обычно получается неплохо. Подождите минутку."
+  },
+  {
+    "file": "ea03_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Если немного их обжарить, обычно получается неплохо. Подождите минутку."
+  }
+]

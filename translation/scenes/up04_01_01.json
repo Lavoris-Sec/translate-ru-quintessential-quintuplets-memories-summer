@@ -1,0 +1,362 @@
+[
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хорошо, молодец. Ответ верный.\\nПонадобилось время, но ты отлично справилась."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Хорошо, молодец. Ответ верный. Понадобилось время, но ты отлично справилась."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Хорошо, молодец. Ответ верный. Понадобилось время, но ты отлично справилась."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Фух...\\nРада, что ответила правильно."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Фух... Рада, что ответила правильно."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Фух... Рада, что ответила правильно."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Хотя японский тебе хорошо даётся,\\nсегодня ты необычно долго мучилась.\\nБыло так сложно?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Хотя японский тебе хорошо даётся, сегодня ты необычно долго мучилась. Было так сложно?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Хотя японский тебе хорошо даётся, сегодня ты необычно долго мучилась. Было так сложно?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Эм, ну... по ходу дела мне вдруг кое-что пришло в голову."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "И я всё больше об этом думала."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "И я всё больше об этом думала."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "И я всё больше об этом думала."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Поэтому ты потеряла сосредоточенность.\\nО чём именно?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Поэтому ты потеряла сосредоточенность. О чём именно?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Поэтому ты потеряла сосредоточенность. О чём именно?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Примеры в задачах написаны примерно сто лет назад?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Примеры в задачах написаны примерно сто лет назад?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Примеры в задачах написаны примерно сто лет назад?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Да, примерно."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "И автор, наверное, давно умер?\\nТогда%p-2;――"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "И автор, наверное, давно умер? Тогда%p-2;――"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "И автор, наверное, давно умер? Тогда%p-2;――"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Мы не можем спросить, о чём думали персонажи\\nи какие ответы верны, поэтому я задумалась,\\nдействительно ли они правильные."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Мы не можем спросить, о чём думали персонажи и какие ответы верны, поэтому я задумалась, действительно ли они правильные."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Мы не можем спросить, о чём думали персонажи и какие ответы верны, поэтому я задумалась, действительно ли они правильные."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Но вопросы составляет не автор произведения."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Но вопросы составляет не автор произведения."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Но вопросы составляет не автор произведения."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Составитель заданий спрашивает,\\nчто чувствуют персонажи\\nи почему они так поступают."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Составитель заданий спрашивает, что чувствуют персонажи и почему они так поступают."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Составитель заданий спрашивает, что чувствуют персонажи и почему они так поступают."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Значит, составитель на сто процентов\\nпонимает чувства автора?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Значит, составитель на сто процентов понимает чувства автора?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Значит, составитель на сто процентов понимает чувства автора?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Э...\\nНу, это не обязательно значит,\\nчто он всё полностью понимает..."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Э... Ну, это не обязательно значит, что он всё полностью понимает..."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Э... Ну, это не обязательно значит, что он всё полностью понимает..."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Понятно.\\nТогда разве не странно, что ответы бывают\\nправильными и неправильными?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Понятно. Тогда разве не странно, что ответы бывают правильными и неправильными?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Понятно. Тогда разве не странно, что ответы бывают правильными и неправильными?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "В-возможно!\\nЭто вроде викторины составителя,\\nпоэтому и ответ исходит от него."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "В-возможно! Это вроде викторины составителя, поэтому и ответ исходит от него."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "В-возможно! Это вроде викторины составителя, поэтому и ответ исходит от него."
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Хм, понятно.\\nИнтересно, зачем тогда придумывают вопросы?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Хм, понятно. Интересно, зачем тогда придумывают вопросы?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Хм, понятно. Интересно, зачем тогда придумывают вопросы?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Может, чтобы развивать понимание японского текста?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Может, чтобы развивать понимание японского текста?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Может, чтобы развивать понимание японского текста?"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "(Эх...\\n Как и ожидалось, Ёцуба увела меня от темы.)"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "(Эх...  Как и ожидалось, Ёцуба увела меня от темы.)"
+  },
+  {
+    "file": "up04_01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "(Эх...  Как и ожидалось, Ёцуба увела меня от темы.)"
+  }
+]

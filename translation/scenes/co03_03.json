@@ -1,0 +1,392 @@
+[
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Эм, куда делись яйца..."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Они здесь.\\nДержи."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Они здесь. Держи."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Они здесь. Держи."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Спасибо."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Мику-сан, попробуешь?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "...Вкусно.\\nИ запах замечательный."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "...Вкусно. И запах замечательный."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "...Вкусно. И запах замечательный."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Ты так хорошо готовишь, Райха-тян. Завидую.\\nТы ведь отвечаешь за готовку у Футаро дома?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Ты так хорошо готовишь, Райха-тян. Завидую. Ты ведь отвечаешь за готовку у Футаро дома?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Ты так хорошо готовишь, Райха-тян. Завидую. Ты ведь отвечаешь за готовку у Футаро дома?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Верно.\\nА братик отвечает только за еду."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Верно. А братик отвечает только за еду."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Верно. А братик отвечает только за еду."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "...А какой Футаро дома?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Какой...\\nЭм... учится?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Какой... Эм... учится?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Какой... Эм... учится?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Возвращается домой, повторяет пройденное,\\nготовится к следующему дню, а остальное время\\nрешает задачи из учебников."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Возвращается домой, повторяет пройденное, готовится к следующему дню, а остальное время решает задачи из учебников."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Возвращается домой, повторяет пройденное, готовится к следующему дню, а остальное время решает задачи из учебников."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Вот как..."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Но если я о чём-нибудь попрошу,\\nон обязательно поможет.\\nДля меня он надёжный старший брат."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Но если я о чём-нибудь попрошу, он обязательно поможет. Для меня он надёжный старший брат."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Но если я о чём-нибудь попрошу, он обязательно поможет. Для меня он надёжный старший брат."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Понятно."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Братик... часто ведёт себя очень серьёзно,\\nпоэтому его легко неправильно понять.\\nНо на самом деле он очень добрый."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Братик... часто ведёт себя очень серьёзно, поэтому его легко неправильно понять. Но на самом деле он очень добрый."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Братик... часто ведёт себя очень серьёзно, поэтому его легко неправильно понять. Но на самом деле он очень добрый."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Да, я понимаю.\\nПравда понимаю."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Да, я понимаю. Правда понимаю."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Да, я понимаю. Правда понимаю."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Он ставит меня на первое место, а себя - на второе,\\nпоэтому я иногда волнуюсь."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Он ставит меня на первое место, а себя - на второе, поэтому я иногда волнуюсь."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Он ставит меня на первое место, а себя - на второе, поэтому я иногда волнуюсь."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Да, я замечала.\\nХотя он старается казаться таким бесчувственным."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Да, я замечала. Хотя он старается казаться таким бесчувственным."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Да, я замечала. Хотя он старается казаться таким бесчувственным."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Точно.\\nОн просто пытается выглядеть крутым."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Точно. Он просто пытается выглядеть крутым."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Точно. Он просто пытается выглядеть крутым."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Он и так крутой. Ему не нужно притворяться."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "...Эм, эй, девчонки?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "М? Что?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Можете обсуждать это,\\nкогда меня НЕТ рядом?\\nКажется, я больше не выдержу..."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Можете обсуждать это, когда меня НЕТ рядом? Кажется, я больше не выдержу..."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Можете обсуждать это, когда меня НЕТ рядом? Кажется, я больше не выдержу..."
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "А?"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Не надо мне этого «а?»!\\nПросто прекратите об этом говорить!"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Не надо мне этого «а?»! Просто прекратите об этом говорить!"
+  },
+  {
+    "file": "co03_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Не надо мне этого «а?»! Просто прекратите об этом говорить!"
+  }
+]

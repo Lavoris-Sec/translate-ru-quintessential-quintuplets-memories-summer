@@ -1,0 +1,70 @@
+{
+  "text": "Русский перевод: Lavoris-Sec",
+  "asset": "assets/ending-credit.png",
+  "pixelSha256": "d36680e0bac2929b88b576bf051a5f8ad068edae39bcfe2c4487d23317beb678",
+  "expectedOccurrences": 8,
+  "commands": [
+    [
+      "envupdate",
+      "update",
+      [
+        [
+          "new",
+          "ru_credit",
+          "event"
+        ],
+        {
+          "name": "ru_credit",
+          "class": "event",
+          "link": "",
+          "action": [
+            [
+              "leveloffset",
+              ""
+            ],
+            [
+              "zpos",
+              -59.67741935483871
+            ]
+          ],
+          "redraw": {
+            "disp": 2,
+            "imageFile": {
+              "file": "ru_credit"
+            },
+            "posName": null
+          },
+          "showmode": 3,
+          "trans": {
+            "method": "crossfade",
+            "time": 300
+          }
+        }
+      ],
+      "wait",
+      {
+        "list": [
+          {
+            "mode": 0,
+            "name": "ru_credit"
+          }
+        ]
+      }
+    ],
+    [
+      "wait",
+      "time",
+      "4000"
+    ],
+    [
+      "envupdate",
+      "update",
+      [
+        [
+          "del",
+          "ru_credit"
+        ]
+      ]
+    ]
+  ]
+}

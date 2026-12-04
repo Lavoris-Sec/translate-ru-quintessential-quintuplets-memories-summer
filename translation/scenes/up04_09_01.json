@@ -1,0 +1,312 @@
+[
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Смотри, медуза.\\nТак спокойно плывёт."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Смотри, медуза. Так спокойно плывёт."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Смотри, медуза. Так спокойно плывёт."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Выглядит безобидно,\\nно если приблизиться,\\nона ведь УДАРИТ током?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Выглядит безобидно, но если приблизиться, она ведь УДАРИТ током?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Выглядит безобидно, но если приблизиться, она ведь УДАРИТ током?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "С чего ты взяла, что током?\\nКонечно, электрические медузы бывают%p-2;――"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "С чего ты взяла, что током? Конечно, электрические медузы бывают%p-2;――"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "С чего ты взяла, что током? Конечно, электрические медузы бывают%p-2;――"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Но обычно такое ощущение вызывает яд\\nиз стрекательных клеток.\\nНаверное, ты об этом."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Но обычно такое ощущение вызывает яд из стрекательных клеток. Наверное, ты об этом."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Но обычно такое ощущение вызывает яд из стрекательных клеток. Наверное, ты об этом."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Электрические угри, электрические сомы,\\nтеперь ещё и медузы? Скоро, наверное,\\nпоявятся электрические акулы и львы."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Электрические угри, электрические сомы, теперь ещё и медузы? Скоро, наверное, появятся электрические акулы и львы."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Электрические угри, электрические сомы, теперь ещё и медузы? Скоро, наверное, появятся электрические акулы и львы."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Таких никогда не будет..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "А такую опасную медузу можно съесть, если совсем припрёт?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Даже представлять не хочу такую ситуацию."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Хм, но интересно, какая она на вкус: как кальмар\\nили хрустящая..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Хм, но интересно, какая она на вкус: как кальмар или хрустящая..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Хм, но интересно, какая она на вкус: как кальмар или хрустящая..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "А, точно!\\nТы знаешь, Уэсуги-сан?\\nКикурагэ - это вовсе не медуза."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "А, точно! Ты знаешь, Уэсуги-сан? Кикурагэ - это вовсе не медуза."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "А, точно! Ты знаешь, Уэсуги-сан? Кикурагэ - это вовсе не медуза."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Знаю.\\nКикурагэ - это гриб,\\nа не морской обитатель."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Знаю. Кикурагэ - это гриб, а не морской обитатель."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Знаю. Кикурагэ - это гриб, а не морской обитатель."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Да ладно?!\\nТы и правда знал?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Да ладно?! Ты и правда знал?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Да ладно?! Ты и правда знал?"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Конечно.\\nЯ бы не совершил такую глупую ошибку\\nи не принял древесный гриб за морепродукт."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Конечно. Я бы не совершил такую глупую ошибку и не принял древесный гриб за морепродукт."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Конечно. Я бы не совершил такую глупую ошибку и не принял древесный гриб за морепродукт."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Не может быть... Я недавно узнала и думала\\nкак-нибудь тебя этим удивить, Уэсуги-сан..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Не может быть... Я недавно узнала и думала как-нибудь тебя этим удивить, Уэсуги-сан..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Не может быть... Я недавно узнала и думала как-нибудь тебя этим удивить, Уэсуги-сан..."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Как жаль."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "По тебе совсем не видно, что тебе жаль!"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Обычно название этого гриба записывают\\nиероглифами «древесное ухо».\\nНичего морского."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Обычно название этого гриба записывают иероглифами «древесное ухо». Ничего морского."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Обычно название этого гриба записывают иероглифами «древесное ухо». Ничего морского."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Ух ты, «древесное ухо»?\\nА ведь и правда похоже на ухо."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Ух ты, «древесное ухо»? А ведь и правда похоже на ухо."
+  },
+  {
+    "file": "up04_09_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Ух ты, «древесное ухо»? А ведь и правда похоже на ухо."
+  }
+]

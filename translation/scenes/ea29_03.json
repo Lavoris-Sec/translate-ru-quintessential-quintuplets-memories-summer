@@ -1,0 +1,72 @@
+[
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Это набэ очень вкусное."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Набэ можно есть, даже если приготовить кое-как,\\nно такой вкус - почти чудо."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Набэ можно есть, даже если приготовить кое-как, но такой вкус - почти чудо."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Набэ можно есть, даже если приготовить кое-как, но такой вкус - почти чудо."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Было бы идеально, если бы сейчас была зима."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да, лучше всего оно, когда на улице холодно.\\nКогда придёт зима, давайте снова\\nсоберёмся все вместе за набэ."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Да, лучше всего оно, когда на улице холодно. Когда придёт зима, давайте снова соберёмся все вместе за набэ."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Да, лучше всего оно, когда на улице холодно. Когда придёт зима, давайте снова соберёмся все вместе за набэ."
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea29_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Согласна!"
+  }
+]

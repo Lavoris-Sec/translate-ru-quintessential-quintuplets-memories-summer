@@ -1,0 +1,357 @@
+[
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "В таком тёплом климате\\nздесь наверняка растут бананы."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "В таком тёплом климате здесь наверняка растут бананы."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "В таком тёплом климате здесь наверняка растут бананы."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Бананы?\\nЕсли они здесь есть, это очень поможет."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Бананы? Если они здесь есть, это очень поможет."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Бананы? Если они здесь есть, это очень поможет."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Они питательные, а в нашей жизни\\nна необитаемом острове сладкое особенно ценно."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Они питательные, а в нашей жизни на необитаемом острове сладкое особенно ценно."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Они питательные, а в нашей жизни на необитаемом острове сладкое особенно ценно."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Бананы...\\nКажется, на одном большом дереве\\nрастёт целая гроздь."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Бананы... Кажется, на одном большом дереве растёт целая гроздь."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Бананы... Кажется, на одном большом дереве растёт целая гроздь."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Кстати, ты знала?\\nБанан на самом деле травянистое растение."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Кстати, ты знала? Банан на самом деле травянистое растение."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Кстати, ты знала? Банан на самом деле травянистое растение."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "По лицу вижу, что не знала."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "П-подожди.\\nРазве банан - не фрукт?"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "П-подожди. Разве банан - не фрукт?"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "П-подожди. Разве банан - не фрукт?"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Не может же то, что висит\\nна таких высоких деревьях, быть травой..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Не может же то, что висит на таких высоких деревьях, быть травой..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Не может же то, что висит на таких высоких деревьях, быть травой..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Само растение - трава.\\nМягкие листья наслаиваются друг на друга,\\nпоэтому оно похоже на дерево."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Само растение - трава. Мягкие листья наслаиваются друг на друга, поэтому оно похоже на дерево."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Само растение - трава. Мягкие листья наслаиваются друг на друга, поэтому оно похоже на дерево."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Не может быть..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Поэтому его относят к овощам, а не фруктам."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Поэтому его относят к овощам, а не фруктам."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Поэтому его относят к овощам, а не фруктам."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Овощ... ОВОЩ...\\nНеужели сладкий банан - овощ?.."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Овощ... ОВОЩ... Неужели сладкий банан - овощ?.."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Овощ... ОВОЩ... Неужели сладкий банан - овощ?.."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "(Она потрясена сильнее, чем я думал.\\n Лучше не говорить, что арбузы и клубнику\\n тоже относят к овощам.)"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "(Она потрясена сильнее, чем я думал.  Лучше не говорить, что арбузы и клубнику  тоже относят к овощам.)"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "(Она потрясена сильнее, чем я думал.  Лучше не говорить, что арбузы и клубнику  тоже относят к овощам.)"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Ох...\\nНе думала, что еда меня предаст..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Ох... Не думала, что еда меня предаст..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Ох... Не думала, что еда меня предаст..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Н-ну, не нужно так зацикливаться."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Н-ну, не нужно так зацикливаться."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Н-ну, не нужно так зацикливаться."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Даже если их относят к овощам,\\nничего страшного, если ты считаешь их фруктами,\\nкогда ешь."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Даже если их относят к овощам, ничего страшного, если ты считаешь их фруктами, когда ешь."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Даже если их относят к овощам, ничего страшного, если ты считаешь их фруктами, когда ешь."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Даже если ты так говоришь...\\nЧто вообще такое овощи?\\nУ меня культурный шок..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Даже если ты так говоришь... Что вообще такое овощи? У меня культурный шок..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Даже если ты так говоришь... Что вообще такое овощи? У меня культурный шок..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Разве культурный шок - это не другое?"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Тогда банановый шок..."
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Это ещё что..."
+  }
+]

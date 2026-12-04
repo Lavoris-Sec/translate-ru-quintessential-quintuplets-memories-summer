@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Сегодня жареные овощи?\\nВыглядят очень аппетитно.\\nНу-ка, как на вкус?"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Сегодня жареные овощи? Выглядят очень аппетитно. Ну-ка, как на вкус?"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Сегодня жареные овощи? Выглядят очень аппетитно. Ну-ка, как на вкус?"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "О-о-о! Вкусно!\\nОвощи хрустящие и хорошо прожарены."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "О-о-о! Вкусно! Овощи хрустящие и хорошо прожарены."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "О-о-о! Вкусно! Овощи хрустящие и хорошо прожарены."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Они не водянистые,\\nно и не пережаренные. Превосходно."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Они не водянистые, но и не пережаренные. Превосходно."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Они не водянистые, но и не пережаренные. Превосходно."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Очень хорошо приготовленные овощи."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Жареные овощи кажутся основой кулинарии,\\nно если овладеть этим блюдом, оно станет настоящим угощением."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Жареные овощи кажутся основой кулинарии, но если овладеть этим блюдом, оно станет настоящим угощением."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Жареные овощи кажутся основой кулинарии, но если овладеть этим блюдом, оно станет настоящим угощением."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Именно.\\nВ готовке тоже важно освоить основы."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Именно. В готовке тоже важно освоить основы."
+  },
+  {
+    "file": "ea13_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Именно. В готовке тоже важно освоить основы."
+  }
+]

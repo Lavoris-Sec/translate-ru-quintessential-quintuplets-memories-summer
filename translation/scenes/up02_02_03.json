@@ -1,0 +1,372 @@
+[
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О-ох... Мозги плавятся..."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Эй, это лишь немного сложнее основ.\\nТы уже жалуешься?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Эй, это лишь немного сложнее основ. Ты уже жалуешься?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Эй, это лишь немного сложнее основ. Ты уже жалуешься?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Если у меня не получается, мне не нравится. Точка.\\nНо с конфетами я могла бы учиться усерднее."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Если у меня не получается, мне не нравится. Точка. Но с конфетами я могла бы учиться усерднее."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Если у меня не получается, мне не нравится. Точка. Но с конфетами я могла бы учиться усерднее."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Понятно, тебе нужен сахар."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Стоп! Хватит об этом."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "(Хм, она застряла.\\n Как репетитор я должен ей помочь...)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "(Хм, она застряла.  Как репетитор я должен ей помочь...)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "(Хм, она застряла.  Как репетитор я должен ей помочь...)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Фу-кун,\\nчто вообще интересного в математике?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Фу-кун, что вообще интересного в математике?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Фу-кун, что вообще интересного в математике?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Хм...\\nЕсли правильно всё вычислить,\\nответ будет верным в ста процентах случаев."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Хм... Если правильно всё вычислить, ответ будет верным в ста процентах случаев."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Хм... Если правильно всё вычислить, ответ будет верным в ста процентах случаев."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Хорошо, но где тут веселье?\\nНапример, если твоя жизнь уже предрешена,\\nэто будет ужасно скучно."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Хорошо, но где тут веселье? Например, если твоя жизнь уже предрешена, это будет ужасно скучно."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Хорошо, но где тут веселье? Например, если твоя жизнь уже предрешена, это будет ужасно скучно."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "(Она сравнивает математику и жизнь...)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "(Она сравнивает математику и жизнь...)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "(Она сравнивает математику и жизнь...)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Тебе бы такая жизнь понравилась, Фу-кун?\\nДля меня она была бы скучной и бессмысленной."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Тебе бы такая жизнь понравилась, Фу-кун? Для меня она была бы скучной и бессмысленной."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Тебе бы такая жизнь понравилась, Фу-кун? Для меня она была бы скучной и бессмысленной."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "(Она пытается уйти от учёбы,\\n заговорив о другом?)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "(Она пытается уйти от учёбы,  заговорив о другом?)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "(Она пытается уйти от учёбы,  заговорив о другом?)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Кстати, я вспомнила фразу из фильма:\\n«Любовь ничем не связана»."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Кстати, я вспомнила фразу из фильма: «Любовь ничем не связана»."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Кстати, я вспомнила фразу из фильма: «Любовь ничем не связана»."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "(Не хочу её переутомлять.\\n Может, лучше сейчас сделать перерыв.)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "(Не хочу её переутомлять.  Может, лучше сейчас сделать перерыв.)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "(Не хочу её переутомлять.  Может, лучше сейчас сделать перерыв.)"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Хорошая фраза.\\nТы так не думаешь, Фу-кун?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Хорошая фраза. Ты так не думаешь, Фу-кун?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Хорошая фраза. Ты так не думаешь, Фу-кун?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "М? Да, согласен."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Я уже знаю, что она значит.\\nМожешь угадать почему?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Я уже знаю, что она значит. Можешь угадать почему?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Я уже знаю, что она значит. Можешь угадать почему?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Я здесь не для загадок.\\nЛучше сосредоточься на учёбе."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Я здесь не для загадок. Лучше сосредоточься на учёбе."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Я здесь не для загадок. Лучше сосредоточься на учёбе."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Хотя тебе стоит сделать перерыв."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "А..."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Ч-что это за взгляд?"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Эх...\\nЭто так на тебя похоже, Фу-кун."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Эх... Это так на тебя похоже, Фу-кун."
+  },
+  {
+    "file": "up02_02_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Эх... Это так на тебя похоже, Фу-кун."
+  }
+]

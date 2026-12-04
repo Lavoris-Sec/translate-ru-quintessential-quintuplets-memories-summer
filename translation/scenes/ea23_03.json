@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Очень вкусно.\\nСтолько ингредиентов,\\nчто суп можно не только пить, но и есть."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Очень вкусно. Столько ингредиентов, что суп можно не только пить, но и есть."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Очень вкусно. Столько ингредиентов, что суп можно не только пить, но и есть."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Ага, приятная консистенция."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Приправы тоже хороши.\\nЛёгкий и освежающий, идеально для лета."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Приправы тоже хороши. Лёгкий и освежающий, идеально для лета."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Приправы тоже хороши. Лёгкий и освежающий, идеально для лета."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "О, он подойдёт для позднего перекуса.\\nНе слишком сытный и вроде бы полезный."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "О, он подойдёт для позднего перекуса. Не слишком сытный и вроде бы полезный."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "О, он подойдёт для позднего перекуса. Не слишком сытный и вроде бы полезный."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Мне кажется, я съем слишком много,\\nпотому что он очень вкусный."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Мне кажется, я съем слишком много, потому что он очень вкусный."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Мне кажется, я съем слишком много, потому что он очень вкусный."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Тебе стоит немного лучше себя контролировать."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Тебе стоит немного лучше себя контролировать."
+  },
+  {
+    "file": "ea23_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Тебе стоит немного лучше себя контролировать."
+  }
+]

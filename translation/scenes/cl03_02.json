@@ -1,0 +1,397 @@
+[
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Чего ты такая серьёзная, Мику?"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "А, Футаро."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да, задумалась немного.\\nО том, что приготовить на ужин."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Да, задумалась немного. О том, что приготовить на ужин."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Да, задумалась немного. О том, что приготовить на ужин."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Меню, значит.\\nДумать о трёх приёмах пищи в день\\nоказалось труднее, чем я ожидал."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Меню, значит. Думать о трёх приёмах пищи в день оказалось труднее, чем я ожидал."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Меню, значит. Думать о трёх приёмах пищи в день оказалось труднее, чем я ожидал."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Мамы всего мира просто замечательные.\\nМне и в школьной столовой было трудно решить,\\nчто взять на обед."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Мамы всего мира просто замечательные. Мне и в школьной столовой было трудно решить, что взять на обед."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Мамы всего мира просто замечательные. Мне и в школьной столовой было трудно решить, что взять на обед."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "(Мне в этом плане было проще.\\n Комплекс с жареной говядиной без говядины\\n был единственным возможным выбором.)"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "(Мне в этом плане было проще.  Комплекс с жареной говядиной без говядины  был единственным возможным выбором.)"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "(Мне в этом плане было проще.  Комплекс с жареной говядиной без говядины  был единственным возможным выбором.)"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Но здесь выбор блюд ограничен,\\nтак что не нужно слишком переживать.\\nНикто жаловаться не будет."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Но здесь выбор блюд ограничен, так что не нужно слишком переживать. Никто жаловаться не будет."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Но здесь выбор блюд ограничен, так что не нужно слишком переживать. Никто жаловаться не будет."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Но если всё время готовить одно и то же,\\nу всех испортится настроение."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Но если всё время готовить одно и то же, у всех испортится настроение."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Но если всё время готовить одно и то же, у всех испортится настроение."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Вот ты о чём..."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Футаро, есть что-нибудь, что ты хочешь съесть?\\nНе знаю, смогу ли приготовить,\\nно хотя бы буду знать, на что ориентироваться."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Футаро, есть что-нибудь, что ты хочешь съесть? Не знаю, смогу ли приготовить, но хотя бы буду знать, на что ориентироваться."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Футаро, есть что-нибудь, что ты хочешь съесть? Не знаю, смогу ли приготовить, но хотя бы буду знать, на что ориентироваться."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Нет, ничего особенного.\\nЯ буду рад чему угодно."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Нет, ничего особенного. Я буду рад чему угодно."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Нет, ничего особенного. Я буду рад чему угодно."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Это самый трудный ответ из возможных."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Э-э..."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Райха-тян тоже так говорит?"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Райха-тян тоже так говорит?"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Райха-тян тоже так говорит?"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Нет, Райха обычно сама решает, что приготовить,\\nи спрашивает, согласен ли я."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Нет, Райха обычно сама решает, что приготовить, и спрашивает, согласен ли я."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Нет, Райха обычно сама решает, что приготовить, и спрашивает, согласен ли я."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "А, понятно. Мне тоже стоит так делать.\\nРайха-тян такая умная."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "А, понятно. Мне тоже стоит так делать. Райха-тян такая умная."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "А, понятно. Мне тоже стоит так делать. Райха-тян такая умная."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Хе-хе, правда?\\nВот она какая, моя Райха!"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Хе-хе, правда? Вот она какая, моя Райха!"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Хе-хе, правда? Вот она какая, моя Райха!"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "На такой вопрос слишком много ответов.\\nХотя бы дай направление: мясо или рыба."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "На такой вопрос слишком много ответов. Хотя бы дай направление: мясо или рыба."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "На такой вопрос слишком много ответов. Хотя бы дай направление: мясо или рыба."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ты задал мне сложную задачу, Футаро."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "...Но на самом деле всё хорошо.\\nПотому что%p-2;――"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "...Но на самом деле всё хорошо. Потому что%p-2;――"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "...Но на самом деле всё хорошо. Потому что%p-2;――"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Самое приятное - думать,\\nчто я делаю это для тебя, Футаро."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Самое приятное - думать, что я делаю это для тебя, Футаро."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Самое приятное - думать, что я делаю это для тебя, Футаро."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "В-вот как..."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "Теперь меня больше ничего\\nне затруднит. Ничего."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][3]",
+    "translation": "Теперь меня больше ничего не затруднит. Ничего."
+  },
+  {
+    "file": "cl03_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][4]",
+    "translation": "Теперь меня больше ничего не затруднит. Ничего."
+  }
+]

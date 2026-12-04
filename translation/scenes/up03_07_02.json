@@ -1,0 +1,342 @@
+[
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "О, смотри, стрекоза."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Давно не видел.\\nВ городе они редко встречаются."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Давно не видел. В городе они редко встречаются."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Давно не видел. В городе они редко встречаются."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Интересно, она сядет на палец, если протянуть?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Наверное, улетит.\\nХочешь поймать?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Наверное, улетит. Хочешь поймать?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Наверное, улетит. Хочешь поймать?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Говорят, это насекомое приносит удачу."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "...Правда?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Стрекозы напоминают мне шлемы военачальников Сэнгоку.\\nМногие украшали ими свои шлемы."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Стрекозы напоминают мне шлемы военачальников Сэнгоку. Многие украшали ими свои шлемы."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Стрекозы напоминают мне шлемы военачальников Сэнгоку. Многие украшали ими свои шлемы."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Да, например Маэда Тосииэ."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "И Итагаки Нобуката."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Но почему именно стрекозы?\\nТы сказала, что они приносят удачу...\\nОбъяснишь почему?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Но почему именно стрекозы? Ты сказала, что они приносят удачу... Объяснишь почему?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Но почему именно стрекозы? Ты сказала, что они приносят удачу... Объяснишь почему?"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Считалось, что стрекозы летают только вперёд,\\nпоэтому их называли насекомыми победы -\\nсимволом решимости."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Считалось, что стрекозы летают только вперёд, поэтому их называли насекомыми победы - символом решимости."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Считалось, что стрекозы летают только вперёд, поэтому их называли насекомыми победы - символом решимости."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Многие военачальники украшали стрекозами\\nне только шлемы, но и доспехи и гарды мечей."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Многие военачальники украшали стрекозами не только шлемы, но и доспехи и гарды мечей."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Многие военачальники украшали стрекозами не только шлемы, но и доспехи и гарды мечей."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "А копьё Хонды Тадакацу, одного из четырёх\\nнебесных царей Токугавы, называлось «Стрекозорез»."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "А копьё Хонды Тадакацу, одного из четырёх небесных царей Токугавы, называлось «Стрекозорез»."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "А копьё Хонды Тадакацу, одного из четырёх небесных царей Токугавы, называлось «Стрекозорез»."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Стрекоза села на острие и разрезалась надвое,\\nотсюда название."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Стрекоза села на острие и разрезалась надвое, отсюда название."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Стрекоза села на острие и разрезалась надвое, отсюда название."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "О-ого.\\nЯ не знал, что стрекозы так связаны\\nс военачальниками."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "О-ого. Я не знал, что стрекозы так связаны с военачальниками."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "О-ого. Я не знал, что стрекозы так связаны с военачальниками."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Помимо стрекоз, некоторые военачальники\\nукрашали шлемы богомолами и бабочками%p-2;――"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Помимо стрекоз, некоторые военачальники украшали шлемы богомолами и бабочками%p-2;――"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Помимо стрекоз, некоторые военачальники украшали шлемы богомолами и бабочками%p-2;――"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Х-хватит, Мику!\\nЕсли задержимся, остальные начнут волноваться."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Х-хватит, Мику! Если задержимся, остальные начнут волноваться."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Х-хватит, Мику! Если задержимся, остальные начнут волноваться."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Да, прости.\\nБыло так интересно."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Да, прости. Было так интересно."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Да, прости. Было так интересно."
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "(Вообще-то я знал ответ.\\n Просто спросил, чтобы проверить её,\\n но удивлён, как много она знает...)"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "(Вообще-то я знал ответ.  Просто спросил, чтобы проверить её,  но удивлён, как много она знает...)"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "(Вообще-то я знал ответ.  Просто спросил, чтобы проверить её,  но удивлён, как много она знает...)"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "(Она такая довольная.\\n Лучше не говорить, что я знал.)"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "(Она такая довольная.  Лучше не говорить, что я знал.)"
+  },
+  {
+    "file": "up03_07_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "(Она такая довольная.  Лучше не говорить, что я знал.)"
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Интересно, чем питались люди,\\nкоторые раньше здесь жили?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Интересно, чем питались люди, которые раньше здесь жили?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Интересно, чем питались люди, которые раньше здесь жили?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Чем питались?.."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "На этом острове ведь трудно выращивать рис?\\nВот я и задумалась, что было их основной пищей."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "На этом острове ведь трудно выращивать рис? Вот я и задумалась, что было их основной пищей."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "На этом острове ведь трудно выращивать рис? Вот я и задумалась, что было их основной пищей."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "А, ты об этом.\\nРис могли привозить на лодке,\\nно скорее всего, они ели корнеплоды."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "А, ты об этом. Рис могли привозить на лодке, но скорее всего, они ели корнеплоды."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "А, ты об этом. Рис могли привозить на лодке, но скорее всего, они ели корнеплоды."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Корнеплоды?\\nНапример, картошку и батат?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Корнеплоды? Например, картошку и батат?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Корнеплоды? Например, картошку и батат?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ага. Картофель растёт даже на бедной почве.\\nГоворят, он изменил мировую историю."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Ага. Картофель растёт даже на бедной почве. Говорят, он изменил мировую историю."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Ага. Картофель растёт даже на бедной почве. Говорят, он изменил мировую историю."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "А... Эм, кажется,\\nя узнавала что-то такое\\nна всемирной истории..."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "А... Эм, кажется, я узнавала что-то такое на всемирной истории..."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "А... Эм, кажется, я узнавала что-то такое на всемирной истории..."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Эй, что значит «кажется»?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Н-нет, теперь я вспомнила!\\nКартофель привезли в Европу из Южной Америки,\\nа потом он распространился... Верно?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Н-нет, теперь я вспомнила! Картофель привезли в Европу из Южной Америки, а потом он распространился... Верно?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Н-нет, теперь я вспомнила! Картофель привезли в Европу из Южной Америки, а потом он распространился... Верно?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Да, а в Японию его завезли в эпоху Эдо,\\nно широко он распространился только после эпохи Мэйдзи."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Да, а в Японию его завезли в эпоху Эдо, но широко он распространился только после эпохи Мэйдзи."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Да, а в Японию его завезли в эпоху Эдо, но широко он распространился только после эпохи Мэйдзи."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "О-о-о..."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Хм? Что такое?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Картошка с маслом... Картошка фри...\\nМне захотелось блюд из картофеля."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Картошка с маслом... Картошка фри... Мне захотелось блюд из картофеля."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Картошка с маслом... Картошка фри... Мне захотелось блюд из картофеля."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Да, картошка с маслом - это здорово.\\nПросто, а есть можно бесконечно."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Да, картошка с маслом - это здорово. Просто, а есть можно бесконечно."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Да, картошка с маслом - это здорово. Просто, а есть можно бесконечно."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Картофельный салат...\\nБатат в карамели...\\nКартофельные чипсы."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Картофельный салат... Батат в карамели... Картофельные чипсы."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Картофельный салат... Батат в карамели... Картофельные чипсы."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Чипсы!\\nТочно, когда выберусь с острова,\\nпервым делом поем чипсов!"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Чипсы! Точно, когда выберусь с острова, первым делом поем чипсов!"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Чипсы! Точно, когда выберусь с острова, первым делом поем чипсов!"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "...Насколько же тебе хочется картошки?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Я куплю всевозможные чипсы\\nв магазинах и супермаркетах\\nи буду сравнивать их сколько душе угодно!"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "Я куплю всевозможные чипсы в магазинах и супермаркетах и буду сравнивать их сколько душе угодно!"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "Я куплю всевозможные чипсы в магазинах и супермаркетах и буду сравнивать их сколько душе угодно!"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Типичные слова богачки!\\nДа и столько тебе никогда не съесть."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Типичные слова богачки! Да и столько тебе никогда не съесть."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Типичные слова богачки! Да и столько тебе никогда не съесть."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ничего страшного, на крайний случай есть Итика."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Не впутывай её так запросто.\\nОна ещё скажет, что растолстеет,\\nи не станет есть."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Не впутывай её так запросто. Она ещё скажет, что растолстеет, и не станет есть."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Не впутывай её так запросто. Она ещё скажет, что растолстеет, и не станет есть."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Ч-что ты этим хочешь сказать?\\nЧто я толстая?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Ч-что ты этим хочешь сказать? Что я толстая?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Ч-что ты этим хочешь сказать? Что я толстая?"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Нет.\\nТебе и так хорошо. То, что вы пятерняшки,\\nне значит, что тебе надо делать как все."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Нет. Тебе и так хорошо. То, что вы пятерняшки, не значит, что тебе надо делать как все."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Нет. Тебе и так хорошо. То, что вы пятерняшки, не значит, что тебе надо делать как все."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "А..."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Ты - это ты...\\nНо ты и без меня это понимаешь."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Ты - это ты... Но ты и без меня это понимаешь."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Ты - это ты... Но ты и без меня это понимаешь."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Именно.\\nТебя это не касается."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][3]",
+    "translation": "Именно. Тебя это не касается."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][4]",
+    "translation": "Именно. Тебя это не касается."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Да.\\nХотя всё же смотри не переедай, а то растолстеешь."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Да. Хотя всё же смотри не переедай, а то растолстеешь."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Да. Хотя всё же смотри не переедай, а то растолстеешь."
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "up05_10_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "Это тебя ТОЖЕ не касается!"
+  }
+]

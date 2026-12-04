@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Ого, стейк, какая роскошь!"
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Но... о-о-о...\\nПочему так получилось..."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Но... о-о-о... Почему так получилось..."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Но... о-о-о... Почему так получилось..."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Эх, его приготовили так,\\nбудто решили избавиться от всей нежности мяса.\\nСмотрите, оно совсем высохло."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Эх, его приготовили так, будто решили избавиться от всей нежности мяса. Смотрите, оно совсем высохло."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Эх, его приготовили так, будто решили избавиться от всей нежности мяса. Смотрите, оно совсем высохло."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Господи...\\nТут кто угодно заплачет, не только Ицуки..."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Господи... Тут кто угодно заплачет, не только Ицуки..."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Господи... Тут кто угодно заплачет, не только Ицуки..."
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea22_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Хочется извиниться перед мясом..."
+  }
+]

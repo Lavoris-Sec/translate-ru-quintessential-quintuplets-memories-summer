@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Приятного аппетита!"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "...М-м, вкусно."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Немного подгорело,\\nно это лучше, чем недожаренное."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Немного подгорело, но это лучше, чем недожаренное."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Немного подгорело, но это лучше, чем недожаренное."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "М-м, ну...\\nПоджаристая корочка придаёт нужный вкус."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "М-м, ну... Поджаристая корочка придаёт нужный вкус."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "М-м, ну... Поджаристая корочка придаёт нужный вкус."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "О-о-о.\\nМику-сан, ты прямо как профессиональный критик."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "О-о-о. Мику-сан, ты прямо как профессиональный критик."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "О-о-о. Мику-сан, ты прямо как профессиональный критик."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Правда?\\nЯ не хотела так звучать."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Правда? Я не хотела так звучать."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Правда? Я не хотела так звучать."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Кстати, поджаренный рис тоже вкусный.\\nДумаю, и такое может быть неплохо."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Кстати, поджаренный рис тоже вкусный. Думаю, и такое может быть неплохо."
+  },
+  {
+    "file": "ea02_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Кстати, поджаренный рис тоже вкусный. Думаю, и такое может быть неплохо."
+  }
+]

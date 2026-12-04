@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "М? Гратен не слишком водянистый?"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Возможно, в белый соус добавили слишком много воды."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Возможно, в белый соус добавили слишком много воды."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Возможно, в белый соус добавили слишком много воды."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "И комочки тоже есть."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Вот беда, он такого аппетитного цвета\\nи выглядит вкусно..."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Вот беда, он такого аппетитного цвета и выглядит вкусно..."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Вот беда, он такого аппетитного цвета и выглядит вкусно..."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "ЛАДНО!\\nПопробую кое-что исправить."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "ЛАДНО! Попробую кое-что исправить."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "ЛАДНО! Попробую кое-что исправить."
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea28_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Большое спасибо, Райха-тян."
+  }
+]

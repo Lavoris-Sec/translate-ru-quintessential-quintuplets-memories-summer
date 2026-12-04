@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Фух, было здорово."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Я всё проглотила в мгновение ока.\\nНичего не могла поделать, было очень вкусно."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Я всё проглотила в мгновение ока. Ничего не могла поделать, было очень вкусно."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Я всё проглотила в мгновение ока. Ничего не могла поделать, было очень вкусно."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Да, от этого гратена было не оторваться.\\nБелый соус превосходный."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Да, от этого гратена было не оторваться. Белый соус превосходный."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Да, от этого гратена было не оторваться. Белый соус превосходный."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Ага, прямо как в ресторане."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "В следующий раз я хотела бы попробовать\\nтакой же замечательный гратен с соусом бешамель."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "В следующий раз я хотела бы попробовать такой же замечательный гратен с соусом бешамель."
+  },
+  {
+    "file": "ea28_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "В следующий раз я хотела бы попробовать такой же замечательный гратен с соусом бешамель."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Сегодня жареная курица, значит."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Хм-м...\\nТакое чувство... будто я ем резину."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Хм-м... Такое чувство... будто я ем резину."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Хм-м... Такое чувство... будто я ем резину."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "А-а, её слишком сильно пережарили.\\nМясо очень жёсткое."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "А-а, её слишком сильно пережарили. Мясо очень жёсткое."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "А-а, её слишком сильно пережарили. Мясо очень жёсткое."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Значит... ничего не получилось."
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "То, что она жёсткая, не значит, что её нельзя есть.\\nЛадно, постараемся её осилить!"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "То, что она жёсткая, не значит, что её нельзя есть. Ладно, постараемся её осилить!"
+  },
+  {
+    "file": "ea12_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "То, что она жёсткая, не значит, что её нельзя есть. Ладно, постараемся её осилить!"
+  }
+]

@@ -1,0 +1,2152 @@
+[
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Ух ты!\nСмотрите, какая чудесная погода!\nБудто вчерашнего шторма и не было!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Ух ты!\nСмотрите, какая чудесная погода!\nБудто вчерашнего шторма и не было!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Ух ты!\nСмотрите, какая чудесная погода!\nБудто вчерашнего шторма и не было!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Правда! Небо такое красивое!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "*вздох*\nЯ волновалась, что будет дальше,\nно, к счастью, он так быстро прошёл."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "*вздох*\nЯ волновалась, что будет дальше,\nно, к счастью, он так быстро прошёл."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "*вздох*\nЯ волновалась, что будет дальше,\nно, к счастью, он так быстро прошёл."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Хотя вчера мы весь день учились."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "У нас ещё осталось немного времени."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Верно!\nОбратная лодка придёт днём,\nтак что мы ещё успеем немного поиграть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Верно!\nОбратная лодка придёт днём,\nтак что мы ещё успеем немного поиграть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Верно!\nОбратная лодка придёт днём,\nтак что мы ещё успеем немного поиграть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Тогда пойдём на пляж!\nРаз лето, надо хотя бы раз\nискупаться, верно?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Тогда пойдём на пляж!\nРаз лето, надо хотя бы раз\nискупаться, верно?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Тогда пойдём на пляж!\nРаз лето, надо хотя бы раз\nискупаться, верно?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Погоди, вчерашний шторм был очень сильным, помнишь?\nВолны наверняка всё ещё высокие. Это опасно."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Погоди, вчерашний шторм был очень сильным, помнишь?\nВолны наверняка всё ещё высокие. Это опасно."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Погоди, вчерашний шторм был очень сильным, помнишь?\nВолны наверняка всё ещё высокие. Это опасно."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "А...\nПонятно, ты прав.\nЗначит, океан отпадает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "А...\nПонятно, ты прав.\nЗначит, океан отпадает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "А...\nПонятно, ты прав.\nЗначит, океан отпадает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Т-тогда что-нибудь другое!\nТак, так... Эммм... эмм!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Т-тогда что-нибудь другое!\nТак, так... Эммм... эмм!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Т-тогда что-нибудь другое!\nТак, так... Эммм... эмм!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Не надо так напрягаться."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Но..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Спокойно, я не собираюсь заставлять вас\nсегодня снова учиться. Вчера вы хорошо постарались."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Спокойно, я не собираюсь заставлять вас\nсегодня снова учиться. Вчера вы хорошо постарались."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Спокойно, я не собираюсь заставлять вас\nсегодня снова учиться. Вчера вы хорошо постарались."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "...Тогда не было смысла приезжать сюда."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "А?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Мы хотели отблагодарить тебя этой поездкой,\nФутаро, но в итоге ты просто стал\nзаботиться о нас ещё больше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Мы хотели отблагодарить тебя этой поездкой,\nФутаро, но в итоге ты просто стал\nзаботиться о нас ещё больше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Мы хотели отблагодарить тебя этой поездкой,\nФутаро, но в итоге ты просто стал\nзаботиться о нас ещё больше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Даже Райха-тян приготовила для нас закуски."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "А?\nНо вы все так усердно работали.\nЯ хотела вас поддержать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][3]",
+    "translation": "А?\nНо вы все так усердно работали.\nЯ хотела вас поддержать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][4]",
+    "translation": "А?\nНо вы все так усердно работали.\nЯ хотела вас поддержать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Даже Райха говорит вам не волноваться.\nТак что, пожалуйста, не переживайте об этом."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Даже Райха говорит вам не волноваться.\nТак что, пожалуйста, не переживайте об этом."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Даже Райха говорит вам не волноваться.\nТак что, пожалуйста, не переживайте об этом."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "А я всё же переживаю.\nДаже если ты говоришь, что ничего не поделаешь.\nМы хотим выразить благодарность по-другому."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "А я всё же переживаю.\nДаже если ты говоришь, что ничего не поделаешь.\nМы хотим выразить благодарность по-другому."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "А я всё же переживаю.\nДаже если ты говоришь, что ничего не поделаешь.\nМы хотим выразить благодарность по-другому."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Уэсуги-сан?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Н-ничего, хорошо, я понял.\nТогда при следующей возможности."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][3]",
+    "translation": "Н-ничего, хорошо, я понял.\nТогда при следующей возможности."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][4]",
+    "translation": "Н-ничего, хорошо, я понял.\nТогда при следующей возможности."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[23][1][1][1]",
+    "translation": "(Хотя одного вашего чувства уже достаточно...)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][1]",
+    "translation": "Братик.\nА что, если ты скажешь то, о чём сейчас думаешь?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][3]",
+    "translation": "Братик.\nА что, если ты скажешь то, о чём сейчас думаешь?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[24][1][1][4]",
+    "translation": "Братик.\nА что, если ты скажешь то, о чём сейчас думаешь?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[25][1][1][1]",
+    "translation": "Райха?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][1]",
+    "translation": "Что, что, что?\nМне так интересно!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][3]",
+    "translation": "Что, что, что?\nМне так интересно!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[26][1][1][4]",
+    "translation": "Что, что, что?\nМне так интересно!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][1]",
+    "translation": "В-впрочем! Океан вокруг острова\nнаверняка всё ещё сильно волнуется, так что я беспокоюсь,\nсможет ли обратная лодка сюда приплыть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][3]",
+    "translation": "В-впрочем! Океан вокруг острова\nнаверняка всё ещё сильно волнуется, так что я беспокоюсь,\nсможет ли обратная лодка сюда приплыть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[27][1][1][4]",
+    "translation": "В-впрочем! Океан вокруг острова\nнаверняка всё ещё сильно волнуется, так что я беспокоюсь,\nсможет ли обратная лодка сюда приплыть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[28][1][1][1]",
+    "translation": "Теперь, когда ты сказал..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][1]",
+    "translation": "Интересно, всё ли будет в порядке?\nПроверю, не пришли ли нам сообщения."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][3]",
+    "translation": "Интересно, всё ли будет в порядке?\nПроверю, не пришли ли нам сообщения."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[29][1][1][4]",
+    "translation": "Интересно, всё ли будет в порядке?\nПроверю, не пришли ли нам сообщения."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][1]",
+    "translation": "Итика, с возвращением.\nНу как?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][3]",
+    "translation": "Итика, с возвращением.\nНу как?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[30][1][1][4]",
+    "translation": "Итика, с возвращением.\nНу как?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[31][1][1][1]",
+    "translation": "Эмм, насчёт этого..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[32][1][1][1]",
+    "translation": "Значит, лодка опоздает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][1]",
+    "translation": "Ага, точно.\nКак и ожидалось, из-за шторма\nтрудно отправить лодку."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][3]",
+    "translation": "Ага, точно.\nКак и ожидалось, из-за шторма\nтрудно отправить лодку."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[33][1][1][4]",
+    "translation": "Ага, точно.\nКак и ожидалось, из-за шторма\nтрудно отправить лодку."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][1]",
+    "translation": "Понятно.\nПолагаю, ещё два-три дня."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][3]",
+    "translation": "Понятно.\nПолагаю, ещё два-три дня."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[34][1][1][4]",
+    "translation": "Понятно.\nПолагаю, ещё два-три дня."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[35][1][1][1]",
+    "translation": "ДВА ИЛИ ТРИ ДНЯ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[36][1][1][1]",
+    "translation": "То есть..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[37][1][1][1]",
+    "translation": "Мы сможем ещё побыть здесь с тобой, Фу-кун?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][1]",
+    "translation": "Ну, это, вероятно, будет немного дольше двух-трёх дней.\nПогода хорошая, но океан вокруг острова\nтак штормит, что неизвестно, когда лодка сможет выйти."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][3]",
+    "translation": "Ну, это, вероятно, будет немного дольше двух-трёх дней.\nПогода хорошая, но океан вокруг острова\nтак штормит, что неизвестно, когда лодка сможет выйти."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[38][1][1][4]",
+    "translation": "Ну, это, вероятно, будет немного дольше двух-трёх дней.\nПогода хорошая, но океан вокруг острова\nтак штормит, что неизвестно, когда лодка сможет выйти."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[39][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[39][1][1][1]",
+    "translation": "Что?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[40][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[40][1][1][1]",
+    "translation": "Сказали, минимум две недели..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[41][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[41][1][1][1]",
+    "translation": "Что...?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[42][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[42][1][1][1]",
+    "translation": "ЧТОООООО?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[43][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[43][1][1][1]",
+    "translation": "Д-Д-ДВЕ НЕДЕЛИ?!\nЦелых две недели? Да вы ШУТИТЕ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[43][1][1][3]",
+    "translation": "Д-Д-ДВЕ НЕДЕЛИ?!\nЦелых две недели? Да вы ШУТИТЕ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[43][1][1][4]",
+    "translation": "Д-Д-ДВЕ НЕДЕЛИ?!\nЦелых две недели? Да вы ШУТИТЕ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[44][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[44][1][1][1]",
+    "translation": "То есть мы застряли на этом острове?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[45][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[45][1][1][1]",
+    "translation": "Не может быть... Две недели здесь..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[46][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[46][1][1][1]",
+    "translation": "Минимум две, то есть может быть и дольше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[47][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[47][1][1][1]",
+    "translation": "Невозможно! Это НЕВОЗМОЖНО!\nКак мы сможем жить здесь одни?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[47][1][1][3]",
+    "translation": "Невозможно! Это НЕВОЗМОЖНО!\nКак мы сможем жить здесь одни?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[47][1][1][4]",
+    "translation": "Невозможно! Это НЕВОЗМОЖНО!\nКак мы сможем жить здесь одни?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[48][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[48][1][1][1]",
+    "translation": "Вот именно!\nУ нас нет ни еды, ни воды!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[48][1][1][3]",
+    "translation": "Вот именно!\nУ нас нет ни еды, ни воды!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[48][1][1][4]",
+    "translation": "Вот именно!\nУ нас нет ни еды, ни воды!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].disp",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].searchtext",
+    "translation": "Вот именно! У нас нет ни еды, ни воды!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].speechtext",
+    "translation": "Вот именно! У нас нет ни еды, ни воды!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selectInfo.language[1].text",
+    "translation": "Вот именно!\\nУ нас нет ни еды, ни воды!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].searchtext",
+    "translation": "Успокойтесь, крики не помогут."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].speechtext",
+    "translation": "Успокойтесь, крики не помогут."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[0].language[1].text",
+    "translation": "Успокойтесь, крики не помогут."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].searchtext",
+    "translation": "О НЕТ!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].speechtext",
+    "translation": "О НЕТ!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[1].language[1].text",
+    "translation": "О НЕТ!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[2].language[1].searchtext",
+    "translation": "Не верится, что я втянул в это Райху..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[2].language[1].speechtext",
+    "translation": "Не верится, что я втянул в это Райху..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[1].selects[2].language[1].text",
+    "translation": "Не верится, что я втянул в это Райху..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[0][1][1][1]",
+    "translation": "Успокойтесь, крики не помогут."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][1]",
+    "translation": "Я не могу успокоиться!\nЭто угрожающая жизни ситуация!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][3]",
+    "translation": "Я не могу успокоиться!\nЭто угрожающая жизни ситуация!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[1][1][1][4]",
+    "translation": "Я не могу успокоиться!\nЭто угрожающая жизни ситуация!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][1]",
+    "translation": "Я и представить не могла, что наш отдых\nпревратится в ВЫЖИВАНИЕ НА ОСТРОВЕ!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][3]",
+    "translation": "Я и представить не могла, что наш отдых\nпревратится в ВЫЖИВАНИЕ НА ОСТРОВЕ!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[2][1][1][4]",
+    "translation": "Я и представить не могла, что наш отдых\nпревратится в ВЫЖИВАНИЕ НА ОСТРОВЕ!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][1]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][3]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[2].texts[3][1][1][4]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[0][1][1][1]",
+    "translation": "О НЕТ!\nЧ-ч-ч-что же ДЕЛАТЬ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[0][1][1][3]",
+    "translation": "О НЕТ!\nЧ-ч-ч-что же ДЕЛАТЬ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[0][1][1][4]",
+    "translation": "О НЕТ!\nЧ-ч-ч-что же ДЕЛАТЬ?!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][1]",
+    "translation": "Ого, даже Футаро-кун потерял самообладание.\nЯ понимаю его чувства, но хотелось бы,\nчтобы единственный мужчина здесь постарался лучше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][3]",
+    "translation": "Ого, даже Футаро-кун потерял самообладание.\nЯ понимаю его чувства, но хотелось бы,\nчтобы единственный мужчина здесь постарался лучше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[1][1][1][4]",
+    "translation": "Ого, даже Футаро-кун потерял самообладание.\nЯ понимаю его чувства, но хотелось бы,\nчтобы единственный мужчина здесь постарался лучше."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[2][1][1][1]",
+    "translation": "Да..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[3][1][1][1]",
+    "translation": "......\nТы права, прости.\nМне не стоило паниковать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[3][1][1][3]",
+    "translation": "......\nТы права, прости.\nМне не стоило паниковать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[3][1][1][4]",
+    "translation": "......\nТы права, прости.\nМне не стоило паниковать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[4][1][1][1]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[4][1][1][3]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[4].texts[4][1][1][4]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[0][1][1][1]",
+    "translation": "Не верится, что я втянул в это Райху..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[1][1][1][1]",
+    "translation": "Я думала, всё будет хорошо,\nно не представляла, что случится такое."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[1][1][1][3]",
+    "translation": "Я думала, всё будет хорошо,\nно не представляла, что случится такое."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[1][1][1][4]",
+    "translation": "Я думала, всё будет хорошо,\nно не представляла, что случится такое."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][1]",
+    "translation": "Простите!\nЭто ведь я вас пригласила!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][3]",
+    "translation": "Простите!\nЭто ведь я вас пригласила!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[2][1][1][4]",
+    "translation": "Простите!\nЭто ведь я вас пригласила!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[3][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[3][1][1][1]",
+    "translation": "Не волнуйтесь!\nЯ так рада, что вы меня пригласили."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[3][1][1][3]",
+    "translation": "Не волнуйтесь!\nЯ так рада, что вы меня пригласили."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[3][1][1][4]",
+    "translation": "Не волнуйтесь!\nЯ так рада, что вы меня пригласили."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][1]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][3]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[6].texts[4][1][1][4]",
+    "translation": "(Естественно, все растеряны из-за этого неожиданного\n поворота событий. Даже я.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][1]",
+    "translation": "(Но если будем и дальше метаться в этой растерянности,\n мы не выживем до прибытия лодки.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][3]",
+    "translation": "(Но если будем и дальше метаться в этой растерянности,\n мы не выживем до прибытия лодки.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[0][1][1][4]",
+    "translation": "(Но если будем и дальше метаться в этой растерянности,\n мы не выживем до прибытия лодки.)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][1]",
+    "translation": "(Успокойся. Не теряй голову.\n Я не могу потерять девушек или Райху\n в таком месте!)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][3]",
+    "translation": "(Успокойся. Не теряй голову.\n Я не могу потерять девушек или Райху\n в таком месте!)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[1][1][1][4]",
+    "translation": "(Успокойся. Не теряй голову.\n Я не могу потерять девушек или Райху\n в таком месте!)"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[2][1][1][1]",
+    "translation": "Все, слушайте."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[3][1][1][1]",
+    "translation": "Футаро-кун?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[4][1][1][1]",
+    "translation": "Давайте разберёмся. Во-первых, обратная лодка\nне придёт минимум две недели. Всё это время\nнам придётся выживать здесь самим."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[4][1][1][3]",
+    "translation": "Давайте разберёмся. Во-первых, обратная лодка\nне придёт минимум две недели. Всё это время\nнам придётся выживать здесь самим."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[4][1][1][4]",
+    "translation": "Давайте разберёмся. Во-первых, обратная лодка\nне придёт минимум две недели. Всё это время\nнам придётся выживать здесь самим."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][1]",
+    "translation": "Я понимаю.\nНо как мы...?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][3]",
+    "translation": "Я понимаю.\nНо как мы...?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[5][1][1][4]",
+    "translation": "Я понимаю.\nНо как мы...?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[6][1][1][1]",
+    "translation": "Будет нелегко.\nНо если все будут работать вместе,\nмы справимся."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[6][1][1][3]",
+    "translation": "Будет нелегко.\nНо если все будут работать вместе,\nмы справимся."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[6][1][1][4]",
+    "translation": "Будет нелегко.\nНо если все будут работать вместе,\nмы справимся."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[7][1][1][1]",
+    "translation": "Так что вы доверите всё мне?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[8][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[8][1][1][1]",
+    "translation": "А? Тебе, Уэсуги-кун?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[9][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[9][1][1][1]",
+    "translation": "Ты уже делал что-то подобное?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[10][1][1][1]",
+    "translation": "Конечно нет."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[11][1][1][1]",
+    "translation": "Не делал?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[12][1][1][1]",
+    "translation": "Нет, но при такой серьёзной проблеме\nнужен лидер, который объединит всех.\nЯ считаю, что подхожу лучше всего."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[12][1][1][3]",
+    "translation": "Нет, но при такой серьёзной проблеме\nнужен лидер, который объединит всех.\nЯ считаю, что подхожу лучше всего."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[12][1][1][4]",
+    "translation": "Нет, но при такой серьёзной проблеме\nнужен лидер, который объединит всех.\nЯ считаю, что подхожу лучше всего."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[13][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[13][1][1][1]",
+    "translation": "Ну..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[14][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[14][1][1][1]",
+    "translation": "Я точно не знаю, что делать.\nНо Уэсуги-сан, возможно, что-нибудь придумает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[14][1][1][3]",
+    "translation": "Я точно не знаю, что делать.\nНо Уэсуги-сан, возможно, что-нибудь придумает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[14][1][1][4]",
+    "translation": "Я точно не знаю, что делать.\nНо Уэсуги-сан, возможно, что-нибудь придумает."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[15][1][1][1]",
+    "translation": "Да, обязательно.\nЯ позабочусь о жизнях\nвсех вас и Райхи."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[15][1][1][3]",
+    "translation": "Да, обязательно.\nЯ позабочусь о жизнях\nвсех вас и Райхи."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[15][1][1][4]",
+    "translation": "Да, обязательно.\nЯ позабочусь о жизнях\nвсех вас и Райхи."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[16][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[16][1][1][1]",
+    "translation": "Фу-кун...!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[17][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[17][1][1][1]",
+    "translation": "Я доверю тебе всё, Футаро."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[18][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[18][1][1][1]",
+    "translation": "Я тоже доверяю тебе, Фу-кун!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[19][1][1][1]",
+    "translation": "Вот именно, скорее,\nтолько Футаро-кун и может это сделать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[19][1][1][3]",
+    "translation": "Вот именно, скорее,\nтолько Футаро-кун и может это сделать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[19][1][1][4]",
+    "translation": "Вот именно, скорее,\nтолько Футаро-кун и может это сделать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[20][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[20][1][1][1]",
+    "translation": "Всё в ваших руках, Уэсуги-сан!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[21][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[21][1][1][1]",
+    "translation": "Я тоже буду сотрудничать с тобой, Уэсуги-кун."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[22][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[22][1][1][1]",
+    "translation": "Братик, у тебя такое сильное чувство ответственности."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[23][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[23][1][1][1]",
+    "translation": "Да.\nНо в этот раз я доведу дело до конца."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[23][1][1][3]",
+    "translation": "Да.\nНо в этот раз я доведу дело до конца."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[23][1][1][4]",
+    "translation": "Да.\nНо в этот раз я доведу дело до конца."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[24][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[24][1][1][1]",
+    "translation": "Прежде всего, еда и вода.\nНадо проверить, сколько у нас запасов!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[24][1][1][3]",
+    "translation": "Прежде всего, еда и вода.\nНадо проверить, сколько у нас запасов!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[24][1][1][4]",
+    "translation": "Прежде всего, еда и вода.\nНадо проверить, сколько у нас запасов!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[25][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[25][1][1][1]",
+    "translation": "Фу-кун, я составила список еды в кладовой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[26][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[26][1][1][1]",
+    "translation": "Запасов немного, потому что\nизначально мы планировали пробыть здесь\nвсего три дня."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[26][1][1][3]",
+    "translation": "Запасов немного, потому что\nизначально мы планировали пробыть здесь\nвсего три дня."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[26][1][1][4]",
+    "translation": "Запасов немного, потому что\nизначально мы планировали пробыть здесь\nвсего три дня."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[27][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[27][1][1][1]",
+    "translation": "Наоборот,\nя удивлён, что здесь так много.\nБольшая помощь, что столько уже приготовлено."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[27][1][1][3]",
+    "translation": "Наоборот,\nя удивлён, что здесь так много.\nБольшая помощь, что столько уже приготовлено."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[27][1][1][4]",
+    "translation": "Наоборот,\nя удивлён, что здесь так много.\nБольшая помощь, что столько уже приготовлено."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[28][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[28][1][1][1]",
+    "translation": "А что делать с водой?\nВода из горячих источников?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[28][1][1][3]",
+    "translation": "А что делать с водой?\nВода из горячих источников?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[28][1][1][4]",
+    "translation": "А что делать с водой?\nВода из горячих источников?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[29][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[29][1][1][1]",
+    "translation": "Нет, источники здесь очень кислотные.\nДля питьевой воды не годятся."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[29][1][1][3]",
+    "translation": "Нет, источники здесь очень кислотные.\nДля питьевой воды не годятся."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[29][1][1][4]",
+    "translation": "Нет, источники здесь очень кислотные.\nДля питьевой воды не годятся."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[30][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[30][1][1][1]",
+    "translation": "Тогда можно брать воду из водопадов\nили рек за виллой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[30][1][1][3]",
+    "translation": "Тогда можно брать воду из водопадов\nили рек за виллой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[30][1][1][4]",
+    "translation": "Тогда можно брать воду из водопадов\nили рек за виллой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[31][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[31][1][1][1]",
+    "translation": "А ещё есть вопрос еды."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[32][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[32][1][1][1]",
+    "translation": "Да, соберём на острове то, что можно есть."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[33][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[33][1][1][1]",
+    "translation": "А! Точно.\nСейчас остров необитаем,\nно раньше здесь жили люди."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[33][1][1][3]",
+    "translation": "А! Точно.\nСейчас остров необитаем,\nно раньше здесь жили люди."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[33][1][1][4]",
+    "translation": "А! Точно.\nСейчас остров необитаем,\nно раньше здесь жили люди."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[34][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[34][1][1][1]",
+    "translation": "Я слышала, что фрукты и овощи,\nкоторые они выращивали, всё ещё остались."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[34][1][1][3]",
+    "translation": "Я слышала, что фрукты и овощи,\nкоторые они выращивали, всё ещё остались."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[34][1][1][4]",
+    "translation": "Я слышала, что фрукты и овощи,\nкоторые они выращивали, всё ещё остались."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[35][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[35][1][1][1]",
+    "translation": "А в гавани ведь должно быть много рыбы?\nДумаю, мы легко сможем её поймать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[35][1][1][3]",
+    "translation": "А в гавани ведь должно быть много рыбы?\nДумаю, мы легко сможем её поймать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[35][1][1][4]",
+    "translation": "А в гавани ведь должно быть много рыбы?\nДумаю, мы легко сможем её поймать."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[36][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[36][1][1][1]",
+    "translation": "Понятно.\nКажется, у нас получится."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[36][1][1][3]",
+    "translation": "Понятно.\nКажется, у нас получится."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[36][1][1][4]",
+    "translation": "Понятно.\nКажется, у нас получится."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[37][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[37][1][1][1]",
+    "translation": "Да, если спокойно всё обдумать,\nэто не кажется невозможным.\nХорошо, что мы доверились тебе, Фу-кун."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[37][1][1][3]",
+    "translation": "Да, если спокойно всё обдумать,\nэто не кажется невозможным.\nХорошо, что мы доверились тебе, Фу-кун."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[37][1][1][4]",
+    "translation": "Да, если спокойно всё обдумать,\nэто не кажется невозможным.\nХорошо, что мы доверились тебе, Фу-кун."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[38][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[38][1][1][1]",
+    "translation": "Оставьте похвалу до того, как покинем остров."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[39][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[39][1][1][1]",
+    "translation": "С едой разобрались, но...\nУ меня есть ещё одно предложение."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[39][1][1][3]",
+    "translation": "С едой разобрались, но...\nУ меня есть ещё одно предложение."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[39][1][1][4]",
+    "translation": "С едой разобрались, но...\nУ меня есть ещё одно предложение."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[40][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[40][1][1][1]",
+    "translation": "Какое?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[41][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[41][1][1][1]",
+    "translation": "Будем учиться, пока не придёт лодка."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[42][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[42][1][1][1]",
+    "translation": "Что?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[43][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[43][1][1][1]",
+    "translation": "Эм, Уэсуги-кун?\nНе думаю, что сейчас время для учёбы.\nРазве нам не нужно собирать еду?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[43][1][1][3]",
+    "translation": "Эм, Уэсуги-кун?\nНе думаю, что сейчас время для учёбы.\nРазве нам не нужно собирать еду?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[43][1][1][4]",
+    "translation": "Эм, Уэсуги-кун?\nНе думаю, что сейчас время для учёбы.\nРазве нам не нужно собирать еду?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[44][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[44][1][1][1]",
+    "translation": "Нам нужно собирать еду только на этот день, верно?\nНе всем обязательно выходить."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[44][1][1][3]",
+    "translation": "Нам нужно собирать еду только на этот день, верно?\nНе всем обязательно выходить."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[44][1][1][4]",
+    "translation": "Нам нужно собирать еду только на этот день, верно?\nНе всем обязательно выходить."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[45][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[45][1][1][1]",
+    "translation": "Возможно.\nЕсли собрать столько, что не сможем всё съесть,\nэто будет зря."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[45][1][1][3]",
+    "translation": "Возможно.\nЕсли собрать столько, что не сможем всё съесть,\nэто будет зря."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[45][1][1][4]",
+    "translation": "Возможно.\nЕсли собрать столько, что не сможем всё съесть,\nэто будет зря."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[46][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[46][1][1][1]",
+    "translation": "Поэтому разделим обязанности по сбору еды,\nа остальная группа сможет учиться."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[46][1][1][3]",
+    "translation": "Поэтому разделим обязанности по сбору еды,\nа остальная группа сможет учиться."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[46][1][1][4]",
+    "translation": "Поэтому разделим обязанности по сбору еды,\nа остальная группа сможет учиться."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[47][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[47][1][1][1]",
+    "translation": "О нет, почему мы должны учиться?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[48][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[48][1][1][1]",
+    "translation": "Послушайте.\nВ такое время, чтобы сохранить ощущение нормальности,\nнадо стараться жить как каждый день."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[48][1][1][3]",
+    "translation": "Послушайте.\nВ такое время, чтобы сохранить ощущение нормальности,\nнадо стараться жить как каждый день."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[48][1][1][4]",
+    "translation": "Послушайте.\nВ такое время, чтобы сохранить ощущение нормальности,\nнадо стараться жить как каждый день."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[49][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[49][1][1][1]",
+    "translation": "Учиться как обычно вполне логично. А главное, если\nне продолжать учёбу, знания ухудшатся.\nБудет не до шуток, если оценки рухнут после каникул!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[49][1][1][3]",
+    "translation": "Учиться как обычно вполне логично. А главное, если\nне продолжать учёбу, знания ухудшатся.\nБудет не до шуток, если оценки рухнут после каникул!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[49][1][1][4]",
+    "translation": "Учиться как обычно вполне логично. А главное, если\nне продолжать учёбу, знания ухудшатся.\nБудет не до шуток, если оценки рухнут после каникул!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[50][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[50][1][1][1]",
+    "translation": "Верно, будет плохо, если мой мозг сбросится,\nкак когда я стала третьекурсницей."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[50][1][1][3]",
+    "translation": "Верно, будет плохо, если мой мозг сбросится,\nкак когда я стала третьекурсницей."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[50][1][1][4]",
+    "translation": "Верно, будет плохо, если мой мозг сбросится,\nкак когда я стала третьекурсницей."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[51][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[51][1][1][1]",
+    "translation": "...Я понимаю.\nФу-кун по-своему думает о нас."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[51][1][1][3]",
+    "translation": "...Я понимаю.\nФу-кун по-своему думает о нас."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[51][1][1][4]",
+    "translation": "...Я понимаю.\nФу-кун по-своему думает о нас."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[52][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[52][1][1][1]",
+    "translation": "Понятно.\nТогда я не буду пренебрегать учёбой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[52][1][1][3]",
+    "translation": "Понятно.\nТогда я не буду пренебрегать учёбой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[52][1][1][4]",
+    "translation": "Понятно.\nТогда я не буду пренебрегать учёбой."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[53][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[53][1][1][1]",
+    "translation": "Есть идея! Если учиться без цели,\nэто покажется пустой тратой времени.\nЛадно, перед приходом лодки я устрою вам тест."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[53][1][1][3]",
+    "translation": "Есть идея! Если учиться без цели,\nэто покажется пустой тратой времени.\nЛадно, перед приходом лодки я устрою вам тест."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[53][1][1][4]",
+    "translation": "Есть идея! Если учиться без цели,\nэто покажется пустой тратой времени.\nЛадно, перед приходом лодки я устрою вам тест."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[54][1][1][0]",
+    "translation": "Обе"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[54][1][1][1]",
+    "translation": "А?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[55][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[55][1][1][1]",
+    "translation": "Вопросы оставьте мне.\nЯ составлю каждому из вас отдельный тест."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[55][1][1][3]",
+    "translation": "Вопросы оставьте мне.\nЯ составлю каждому из вас отдельный тест."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[55][1][1][4]",
+    "translation": "Вопросы оставьте мне.\nЯ составлю каждому из вас отдельный тест."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[56][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[56][1][1][1]",
+    "translation": "П-погоди? ТЕСТ?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[57][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[57][1][1][1]",
+    "translation": "Разве это не здорово? Если сохраним спокойствие\nИ знания, получится убить двух зайцев."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[57][1][1][3]",
+    "translation": "Разве это не здорово? Если сохраним спокойствие\nИ знания, получится убить двух зайцев."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[57][1][1][4]",
+    "translation": "Разве это не здорово? Если сохраним спокойствие\nИ знания, получится убить двух зайцев."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[58][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[58][1][1][1]",
+    "translation": "Я поддержу ваш настрой, Уэсуги-сан!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[59][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[59][1][1][1]",
+    "translation": "Но нам правда НУЖЕН тест?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[60][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[60][1][1][1]",
+    "translation": "Конечно!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[61][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[61][1][1][1]",
+    "translation": "Ты и правда это сказал, Футаро."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[62][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[62][1][1][1]",
+    "translation": "Вы жалуетесь, но только что САМИ сказали,\nчто доверяете всё мне.\nИли я не своими ушами это слышал?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[62][1][1][3]",
+    "translation": "Вы жалуетесь, но только что САМИ сказали,\nчто доверяете всё мне.\nИли я не своими ушами это слышал?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[62][1][1][4]",
+    "translation": "Вы жалуетесь, но только что САМИ сказали,\nчто доверяете всё мне.\nИли я не своими ушами это слышал?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[63][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[63][1][1][1]",
+    "translation": "О-о, поймал нас."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[64][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[64][1][1][1]",
+    "translation": "Понимаю.\nБуду готовиться к тесту."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[64][1][1][3]",
+    "translation": "Понимаю.\nБуду готовиться к тесту."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[64][1][1][4]",
+    "translation": "Понимаю.\nБуду готовиться к тесту."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[65][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[65][1][1][1]",
+    "translation": "Я тоже буду учиться изо всех сил."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[66][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[66][1][1][1]",
+    "translation": "Я постараюсь изо всех сил."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[67][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[67][1][1][1]",
+    "translation": "Отлиично, тогда за дело!\nМы ВЫЖИВЕМ на этом острове!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[67][1][1][3]",
+    "translation": "Отлиично, тогда за дело!\nМы ВЫЖИВЕМ на этом острове!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[67][1][1][4]",
+    "translation": "Отлиично, тогда за дело!\nМы ВЫЖИВЕМ на этом острове!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[68][1][1][0]",
+    "translation": "Обе"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[68][1][1][1]",
+    "translation": "ДААА!!"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[69][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[69][1][1][1]",
+    "translation": "Футаро-кун, ты не слишком воодушевился?"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[70][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[70][1][1][1]",
+    "translation": "Если подумать, Фу-кун просто такой человек."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[71][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[71][1][1][1]",
+    "translation": "Но зато он, как всегда, надёжный."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[72][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[72][1][1][1]",
+    "translation": "У меня такое чувство,\nчто Футаро найдёт способ со всем разобраться..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[72][1][1][3]",
+    "translation": "У меня такое чувство,\nчто Футаро найдёт способ со всем разобраться..."
+  },
+  {
+    "file": "op_05.txt.scn.m.json",
+    "jsonPath": "$.scenes[7].texts[72][1][1][4]",
+    "translation": "У меня такое чувство,\nчто Футаро найдёт способ со всем разобраться..."
+  }
+]

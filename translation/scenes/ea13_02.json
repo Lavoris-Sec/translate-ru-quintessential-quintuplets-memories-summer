@@ -1,0 +1,62 @@
+[
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Сегодня овощи не слишком блестят?"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Слишком много масла?"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Слишком много? Они прямо скользкие от масла."
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Хм, во рту чувствуется масло...\\nНе то чтобы это нельзя есть,\\nно много точно не съешь."
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Хм, во рту чувствуется масло... Не то чтобы это нельзя есть, но много точно не съешь."
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Хм, во рту чувствуется масло... Не то чтобы это нельзя есть, но много точно не съешь."
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea13_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Придётся потерпеть..."
+  }
+]

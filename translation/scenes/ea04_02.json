@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А...\\nКажется, тосты немного не дожарились."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "А... Кажется, тосты немного не дожарились."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "А... Кажется, тосты немного не дожарились."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Тогда я возьму этот."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Правда? Не хочешь поджарить ещё немного?"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Мне и так хорошо!"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Интересно. У каждого свои предпочтения\\nнасчёт степени прожарки."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Интересно. У каждого свои предпочтения насчёт степени прожарки."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Интересно. У каждого свои предпочтения насчёт степени прожарки."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Да, у каждой степени прожарки\\nесть свои достоинства."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Да, у каждой степени прожарки есть свои достоинства."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Да, у каждой степени прожарки есть свои достоинства."
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "(Ты ведь ВСЁ ешь так, будто это очень вкусно,\\n Ицуки?)"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "(Ты ведь ВСЁ ешь так, будто это очень вкусно,  Ицуки?)"
+  },
+  {
+    "file": "ea04_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "(Ты ведь ВСЁ ешь так, будто это очень вкусно,  Ицуки?)"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Так, что это за страны: вот эта и вот эта?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Так, что это за страны: вот эта и вот эта?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Так, что это за страны: вот эта и вот эта?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Эм, Италия и Германия!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "А эти две?!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Испания и Евросоюз!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Близко. Но Евросоюз - не страна!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Погоди, совсем не близко!\\nКак ты умудрилась всё перепутать?!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Погоди, совсем не близко! Как ты умудрилась всё перепутать?!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Погоди, совсем не близко! Как ты умудрилась всё перепутать?!"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Европа такая тесная, ничего не запомнишь.\\nБыло бы проще, если бы страны были попроще и побольше,\\nкак Россия, Китай или Канада."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Европа такая тесная, ничего не запомнишь. Было бы проще, если бы страны были попроще и побольше, как Россия, Китай или Канада."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Европа такая тесная, ничего не запомнишь. Было бы проще, если бы страны были попроще и побольше, как Россия, Китай или Канада."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Они просто большие, а не простые.\\nИзвинись перед жителями этих стран."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Они просто большие, а не простые. Извинись перед жителями этих стран."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Они просто большие, а не простые. Извинись перед жителями этих стран."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "А-а,\\nинтересно, есть ли более действенный способ запомнить?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "А-а, интересно, есть ли более действенный способ запомнить?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "А-а, интересно, есть ли более действенный способ запомнить?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Лучший способ изучить страны - побывать в них."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "О, отличная идея!\\nДавай вместе поедем в Европу, Фу-кун, только вдвоём.\\nОй, это было бы здорово."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "О, отличная идея! Давай вместе поедем в Европу, Фу-кун, только вдвоём. Ой, это было бы здорово."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "О, отличная идея! Давай вместе поедем в Европу, Фу-кун, только вдвоём. Ой, это было бы здорово."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "(...Кажется, теперь её увлекло кое-что другое.)"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Я очень хочу во Францию.\\nТам один из центров европейской моды,\\nи можно изучить сладости."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Я очень хочу во Францию. Там один из центров европейской моды, и можно изучить сладости."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Я очень хочу во Францию. Там один из центров европейской моды, и можно изучить сладости."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Куда бы ты меня повёл, Фу-кун?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Сейчас я не могу об этом думать."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Значит, когда-нибудь подумаешь?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Значит, когда-нибудь подумаешь?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Значит, когда-нибудь подумаешь?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Конечно, если будут время и средства\\nи мы решим текущую проблему."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Конечно, если будут время и средства и мы решим текущую проблему."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Конечно, если будут время и средства и мы решим текущую проблему."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "А текущая проблема - это..."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Ты знаешь какая.\\nДавай продолжим заниматься."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Ты знаешь какая. Давай продолжим заниматься."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Ты знаешь какая. Давай продолжим заниматься."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ты прав..."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Так, что это?"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Россия."
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up02_04_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "Это Китай..."
+  }
+]

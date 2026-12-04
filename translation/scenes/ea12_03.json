@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Можно добавки жареной курицы!"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "И мне, пожалуйста!"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Хорошо, держите!"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Сегодняшняя курица ТАКАЯ вкусная.\\nЧто в ней особенного?"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Сегодняшняя курица ТАКАЯ вкусная. Что в ней особенного?"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Сегодняшняя курица ТАКАЯ вкусная. Что в ней особенного?"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Её жарили дважды.\\nПоэтому она такая хрустящая."
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Её жарили дважды. Поэтому она такая хрустящая."
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Её жарили дважды. Поэтому она такая хрустящая."
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "И правда очень вкусно.\\nТы не хочешь, Футаро?"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "И правда очень вкусно. Ты не хочешь, Футаро?"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "И правда очень вкусно. Ты не хочешь, Футаро?"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Конечно хочу!\\nНе съедайте мою порцию!"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Конечно хочу! Не съедайте мою порцию!"
+  },
+  {
+    "file": "ea12_03.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Конечно хочу! Не съедайте мою порцию!"
+  }
+]

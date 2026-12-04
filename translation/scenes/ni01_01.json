@@ -1,0 +1,202 @@
+[
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "А-а-ах..."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "(Сегодня тоже устал. Думаю, буду хорошо спать.)"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Как широко зеваешь.\\nЯ уж подумала, что ты меня съешь. Шучу!"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Как широко зеваешь. Я уж подумала, что ты меня съешь. Шучу!"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Как широко зеваешь. Я уж подумала, что ты меня съешь. Шучу!"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "А, Итика.\\nТы тоже собираешься спать?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "А, Итика. Ты тоже собираешься спать?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "А, Итика. Ты тоже собираешься спать?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Да, сегодня я вымоталась.\\nДумаю, буду крепко спать."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Да, сегодня я вымоталась. Думаю, буду крепко спать."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Да, сегодня я вымоталась. Думаю, буду крепко спать."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Ага, я о том же подумал."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Если подумать, это очень полезно.\\nРазве не здорово вставать с рассветом, трудиться\\nи ложиться спать на закате?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Если подумать, это очень полезно. Разве не здорово вставать с рассветом, трудиться и ложиться спать на закате?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Если подумать, это очень полезно. Разве не здорово вставать с рассветом, трудиться и ложиться спать на закате?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ты правда сможешь так рано вставать?"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "А, лучше бы я промолчала.\\nЛетом солнце встаёт ОЧЕНЬ рано."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "А, лучше бы я промолчала. Летом солнце встаёт ОЧЕНЬ рано."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "А, лучше бы я промолчала. Летом солнце встаёт ОЧЕНЬ рано."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Ага, если не ошибаюсь, около пяти утра."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Ого, это точно невозможно!\\nДавай продолжим, как раньше!"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Ого, это точно невозможно! Давай продолжим, как раньше!"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Ого, это точно невозможно! Давай продолжим, как раньше!"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Ха-ха, точно.\\nЛадно, спокойной ночи."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Ха-ха, точно. Ладно, спокойной ночи."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Ха-ха, точно. Ладно, спокойной ночи."
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ni01_01.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Да, спокойной ночи."
+  }
+]

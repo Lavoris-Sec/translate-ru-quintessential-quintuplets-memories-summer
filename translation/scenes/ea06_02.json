@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Я подумала, что интересно было бы пожарить рыбу\\nна шампурах, как в походе..."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Я подумала, что интересно было бы пожарить рыбу на шампурах, как в походе..."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Я подумала, что интересно было бы пожарить рыбу на шампурах, как в походе..."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Да, такое часто показывают\\nв разных историях, верно?"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Да, такое часто показывают в разных историях, верно?"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Да, такое часто показывают в разных историях, верно?"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Похоже, так жарить рыбу трудно.\\nОна может прожариться неравномерно\\nи подгореть на открытом огне."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Похоже, так жарить рыбу трудно. Она может прожариться неравномерно и подгореть на открытом огне."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Похоже, так жарить рыбу трудно. Она может прожариться неравномерно и подгореть на открытом огне."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Жареная рыба часто немного подгорает,\\nтак что не переживай."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Жареная рыба часто немного подгорает, так что не переживай."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Жареная рыба часто немного подгорает, так что не переживай."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Точно, у меня рыба тоже иногда подгорает."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Понятно, в этом и есть прелесть жареной рыбы!\\nКак же глубок путь жарки рыбы."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Понятно, в этом и есть прелесть жареной рыбы! Как же глубок путь жарки рыбы."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Понятно, в этом и есть прелесть жареной рыбы! Как же глубок путь жарки рыбы."
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ea06_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Путь жарки рыбы?"
+  }
+]

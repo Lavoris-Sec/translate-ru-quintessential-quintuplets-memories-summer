@@ -1,0 +1,382 @@
+[
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Значит, мы прощаемся с этим островом?\nКогда нас настиг шторм,\nя правда не знала, что будет..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Значит, мы прощаемся с этим островом?\nКогда нас настиг шторм,\nя правда не знала, что будет..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Значит, мы прощаемся с этим островом?\nКогда нас настиг шторм,\nя правда не знала, что будет..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Изначально это должен был быть просто план на три дня и две ночи.\nВ итоге вышли ОЧЕНЬ странные каникулы."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Изначально это должен был быть просто план на три дня и две ночи.\nВ итоге вышли ОЧЕНЬ странные каникулы."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Изначально это должен был быть просто план на три дня и две ночи.\nВ итоге вышли ОЧЕНЬ странные каникулы."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Но каждый день был весёлым,\nи мы были вместе с Фу-куном и всеми."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Но каждый день был весёлым,\nи мы были вместе с Фу-куном и всеми."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Но каждый день был весёлым,\nи мы были вместе с Фу-куном и всеми."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Если бы не Футаро-кун,\nмы могли бы не вернуться целыми."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Если бы не Футаро-кун,\nмы могли бы не вернуться целыми."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Если бы не Футаро-кун,\nмы могли бы не вернуться целыми."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Надо поблагодарить нашего надёжного лидера,\nкоторый всегда заботился обо всех нас."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Надо поблагодарить нашего надёжного лидера,\nкоторый всегда заботился обо всех нас."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Надо поблагодарить нашего надёжного лидера,\nкоторый всегда заботился обо всех нас."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Да, хорошо, что мы положились на Футаро.\nХотя я не думала, что в итоге мы будем учиться\nи даже писать тест%p-2;――"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Да, хорошо, что мы положились на Футаро.\nХотя я не думала, что в итоге мы будем учиться\nи даже писать тест%p-2;――"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Да, хорошо, что мы положились на Футаро.\nХотя я не думала, что в итоге мы будем учиться\nи даже писать тест%p-2;――"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Но он такой, какой есть."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Мы смогли справиться с жизнью на острове\nи с учёбой,\nпотому что работали вместе."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "Мы смогли справиться с жизнью на острове\nи с учёбой,\nпотому что работали вместе."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "Мы смогли справиться с жизнью на острове\nи с учёбой,\nпотому что работали вместе."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "С нами пятерыми, Уэсуги-саном и Райхой-тян\nмы справимся с чем угодно!\nНам ничто не страшно!"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "С нами пятерыми, Уэсуги-саном и Райхой-тян\nмы справимся с чем угодно!\nНам ничто не страшно!"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "С нами пятерыми, Уэсуги-саном и Райхой-тян\nмы справимся с чем угодно!\nНам ничто не страшно!"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Это может быть преувеличением.\nОднако..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Это может быть преувеличением.\nОднако..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Это может быть преувеличением.\nОднако..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Согласна, это были весёлые каникулы.\nБыли взлёты и падения,\nно они стали хорошим воспоминанием."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Согласна, это были весёлые каникулы.\nБыли взлёты и падения,\nно они стали хорошим воспоминанием."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Согласна, это были весёлые каникулы.\nБыли взлёты и падения,\nно они стали хорошим воспоминанием."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Интересно, Уэсуги-сану тоже понравилось.\nСтало ли это для него прекрасным воспоминанием?"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Интересно, Уэсуги-сану тоже понравилось.\nСтало ли это для него прекрасным воспоминанием?"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Интересно, Уэсуги-сану тоже понравилось.\nСтало ли это для него прекрасным воспоминанием?"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "...Не уверена.\nНаверное, ему было труднее всех,\nи ещё была история с Райхой-тян."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "...Не уверена.\nНаверное, ему было труднее всех,\nи ещё была история с Райхой-тян."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "...Не уверена.\nНаверное, ему было труднее всех,\nи ещё была история с Райхой-тян."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "В самом конце мы доставили ему много хлопот..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Но хорошо, что в итоге мы смогли\nвместе радостно вернуться домой."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Но хорошо, что в итоге мы смогли\nвместе радостно вернуться домой."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Но хорошо, что в итоге мы смогли\nвместе радостно вернуться домой."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Этот кристалл...\nмы должны беречь чувства,\nкоторые вложила в него Райха-тян."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "Этот кристалл...\nмы должны беречь чувства,\nкоторые вложила в него Райха-тян."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "Этот кристалл...\nмы должны беречь чувства,\nкоторые вложила в него Райха-тян."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Райха-тян попросила нас заботиться об Уэсуги-сане,\nно я не знаю, что именно делать."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Райха-тян попросила нас заботиться об Уэсуги-сане,\nно я не знаю, что именно делать."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Райха-тян попросила нас заботиться об Уэсуги-сане,\nно я не знаю, что именно делать."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "О, оставь это мне, ладно?"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Нет. Не оставлю."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Без нас Футаро-кун будет одинок,\nтак что надо заботиться о нём вместе."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][3]",
+    "translation": "Без нас Футаро-кун будет одинок,\nтак что надо заботиться о нём вместе."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][4]",
+    "translation": "Без нас Футаро-кун будет одинок,\nтак что надо заботиться о нём вместе."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Ицуки"
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Наши отношения с ним\nпродолжатся до выпуска.\nВсе мы хотим ладить друг с другом без сожалений..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][3]",
+    "translation": "Наши отношения с ним\nпродолжатся до выпуска.\nВсе мы хотим ладить друг с другом без сожалений..."
+  },
+  {
+    "file": "ca06_28.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][4]",
+    "translation": "Наши отношения с ним\nпродолжатся до выпуска.\nВсе мы хотим ладить друг с другом без сожалений..."
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Зачем вообще нужен классический японский?\\nМне и современных слов хватает."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][3]",
+    "translation": "Зачем вообще нужен классический японский? Мне и современных слов хватает."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][4]",
+    "translation": "Зачем вообще нужен классический японский? Мне и современных слов хватает."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Так обычно говорят те, кому он плохо даётся.\\nНужно всего лишь перевести старинную речь\\nна современный язык."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Так обычно говорят те, кому он плохо даётся. Нужно всего лишь перевести старинную речь на современный язык."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Так обычно говорят те, кому он плохо даётся. Нужно всего лишь перевести старинную речь на современный язык."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Но не только. Классический японский рассказывает\\nо событиях прошлого и мыслях людей той эпохи."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Но не только. Классический японский рассказывает о событиях прошлого и мыслях людей той эпохи."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Но не только. Классический японский рассказывает о событиях прошлого и мыслях людей той эпохи."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Иными словами,\\nэто ещё один способ изучать историю."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Иными словами, это ещё один способ изучать историю."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Иными словами, это ещё один способ изучать историю."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Ого, если так сказать,\\nя немного иначе на это смотрю."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Ого, если так сказать, я немного иначе на это смотрю."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Ого, если так сказать, я немного иначе на это смотрю."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Хм...\\nНо всё равно, учить слова,\\nкоторыми мы теперь не пользуемся..."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "Хм... Но всё равно, учить слова, которыми мы теперь не пользуемся..."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "Хм... Но всё равно, учить слова, которыми мы теперь не пользуемся..."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "А что будешь делать, если получишь роль\\nпринцессы эпохи Хэйан? Тогда, может, пожалеешь,\\nчто недостаточно усердно училась."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "А что будешь делать, если получишь роль принцессы эпохи Хэйан? Тогда, может, пожалеешь, что недостаточно усердно училась."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "А что будешь делать, если получишь роль принцессы эпохи Хэйан? Тогда, может, пожалеешь, что недостаточно усердно училась."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "Ну, немного пожалею, наверное."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "На всякий случай учёба не повредит.\\nВот, посмотри следующую часть текста."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "На всякий случай учёба не повредит. Вот, посмотри следующую часть текста."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "На всякий случай учёба не повредит. Вот, посмотри следующую часть текста."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Угу?\\n«Окаси» - слово для выражения чувств.\\nЗначит, вроде нашего «обалдеть»?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][3]",
+    "translation": "Угу? «Окаси» - слово для выражения чувств. Значит, вроде нашего «обалдеть»?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][4]",
+    "translation": "Угу? «Окаси» - слово для выражения чувств. Значит, вроде нашего «обалдеть»?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "Грубо говоря, да...\\nОно значит «прекрасный», «милый», «интересный»\\nи так далее."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "Грубо говоря, да... Оно значит «прекрасный», «милый», «интересный» и так далее."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "Грубо говоря, да... Оно значит «прекрасный», «милый», «интересный» и так далее."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Хм, значит, и тогда пользовались такими словами.\\nПолучается, люди в прошлом тоже говорили\\n«обалдеть» и «совсем обалдеть», как мы?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Хм, значит, и тогда пользовались такими словами. Получается, люди в прошлом тоже говорили «обалдеть» и «совсем обалдеть», как мы?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Хм, значит, и тогда пользовались такими словами. Получается, люди в прошлом тоже говорили «обалдеть» и «совсем обалдеть», как мы?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Д-да, наверное?\\nХочется думать, что они говорили так\\nпод впечатлением от чего-нибудь."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Д-да, наверное? Хочется думать, что они говорили так под впечатлением от чего-нибудь."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Д-да, наверное? Хочется думать, что они говорили так под впечатлением от чего-нибудь."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "Кстати, удивительно, как универсально слово\\n«обалдеть», правда?\\nНапример%p-2;――"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "Кстати, удивительно, как универсально слово «обалдеть», правда? Например%p-2;――"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "Кстати, удивительно, как универсально слово «обалдеть», правда? Например%p-2;――"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Этот костюм - просто обалдеть! Или вот:\\nэто украшение - обалдеть! Примерно так."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Этот костюм - просто обалдеть! Или вот: это украшение - обалдеть! Примерно так."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Этот костюм - просто обалдеть! Или вот: это украшение - обалдеть! Примерно так."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "А...\\nНекоторые и правда так говорят. По-моему,\\nэто просто говорит о скудном словарном запасе."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][3]",
+    "translation": "А... Некоторые и правда так говорят. По-моему, это просто говорит о скудном словарном запасе."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][4]",
+    "translation": "А... Некоторые и правда так говорят. По-моему, это просто говорит о скудном словарном запасе."
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Продавец в том магазине - просто обалдеть!\\nВдруг заговорил со мной, представляешь?\\nСердце колотится - обалдеть!"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][3]",
+    "translation": "Продавец в том магазине - просто обалдеть! Вдруг заговорил со мной, представляешь? Сердце колотится - обалдеть!"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][4]",
+    "translation": "Продавец в том магазине - просто обалдеть! Вдруг заговорил со мной, представляешь? Сердце колотится - обалдеть!"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "Разве это всё не отрицательные значения?"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Итика"
+  },
+  {
+    "file": "up01_01_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Ахаха, это так на тебя похоже, Фу-кун."
+  }
+]

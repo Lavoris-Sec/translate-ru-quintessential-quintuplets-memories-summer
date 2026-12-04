@@ -1,0 +1,122 @@
+[
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хм-м..."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Что такое, братик?"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Ну, этот мисо-суп со свининой.\\nОн неплохой, но мясо немного жёсткое."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Ну, этот мисо-суп со свининой. Он неплохой, но мясо немного жёсткое."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Ну, этот мисо-суп со свининой. Он неплохой, но мясо немного жёсткое."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Ты прав.\\nНаверное, его слишком долго варили."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Ты прав. Наверное, его слишком долго варили."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Ты прав. Наверное, его слишком долго варили."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Но кроме мяса всё отлично.\\nВ целом неплохо получилось."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Но кроме мяса всё отлично. В целом неплохо получилось."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Но кроме мяса всё отлично. В целом неплохо получилось."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "В следующий раз, когда будем готовить этот суп,\\nя постараюсь изо всех сил."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][3]",
+    "translation": "В следующий раз, когда будем готовить этот суп, я постараюсь изо всех сил."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][4]",
+    "translation": "В следующий раз, когда будем готовить этот суп, я постараюсь изо всех сил."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Райха"
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Хорошо, Нино-сан!\\nБуду ждать."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Хорошо, Нино-сан! Буду ждать."
+  },
+  {
+    "file": "ea10_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Хорошо, Нино-сан! Буду ждать."
+  }
+]

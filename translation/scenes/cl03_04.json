@@ -1,0 +1,357 @@
+[
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Что такое, Мику? Опять такая серьёзная.\\nСнова не знаешь, что приготовить?"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][3]",
+    "translation": "Что такое, Мику? Опять такая серьёзная. Снова не знаешь, что приготовить?"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][4]",
+    "translation": "Что такое, Мику? Опять такая серьёзная. Снова не знаешь, что приготовить?"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Нет.\\nСоскучилась по татами."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Нет. Соскучилась по татами."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Нет. Соскучилась по татами."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "По татами?"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Жить с татами удобнее, чем с деревянным полом,\\nа на этой вилле нет комнат в японском стиле."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Жить с татами удобнее, чем с деревянным полом, а на этой вилле нет комнат в японском стиле."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Жить с татами удобнее, чем с деревянным полом, а на этой вилле нет комнат в японском стиле."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[5][1][1][1]",
+    "translation": "Если бы хотя бы в саду был чайный домик..."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][1]",
+    "translation": "Что значит «хотя бы чайный домик»?\\nВ обычных садах их нет.\\nНо я тебя понимаю, японский стиль хорош."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][3]",
+    "translation": "Что значит «хотя бы чайный домик»? В обычных садах их нет. Но я тебя понимаю, японский стиль хорош."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[6][1][1][4]",
+    "translation": "Что значит «хотя бы чайный домик»? В обычных садах их нет. Но я тебя понимаю, японский стиль хорош."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][1]",
+    "translation": "!..\\nТы тоже так думаешь, Футаро."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][3]",
+    "translation": "!.. Ты тоже так думаешь, Футаро."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[7][1][1][4]",
+    "translation": "!.. Ты тоже так думаешь, Футаро."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][1]",
+    "translation": "Как же приятно в такую пору лечь на татами.\\nРад, что родился японцем."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][3]",
+    "translation": "Как же приятно в такую пору лечь на татами. Рад, что родился японцем."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[8][1][1][4]",
+    "translation": "Как же приятно в такую пору лечь на татами. Рад, что родился японцем."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[9][1][1][1]",
+    "translation": "Да, прохлада татами идеально подходит для лета."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][1]",
+    "translation": "А ещё звон колокольчиков фурин!\\nОн проникает в душу и хоть на миг\\nпомогает забыть о жаре."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][3]",
+    "translation": "А ещё звон колокольчиков фурин! Он проникает в душу и хоть на миг помогает забыть о жаре."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[10][1][1][4]",
+    "translation": "А ещё звон колокольчиков фурин! Он проникает в душу и хоть на миг помогает забыть о жаре."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][1]",
+    "translation": "Да, да!\\nЯ тебя понимаю, Футаро!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][3]",
+    "translation": "Да, да! Я тебя понимаю, Футаро!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[11][1][1][4]",
+    "translation": "Да, да! Я тебя понимаю, Футаро!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][1]",
+    "translation": "Понимаешь! Потрясающе, Мику!\\nЯпонский стиль гораздо лучше западного!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][3]",
+    "translation": "Понимаешь! Потрясающе, Мику! Японский стиль гораздо лучше западного!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[12][1][1][4]",
+    "translation": "Понимаешь! Потрясающе, Мику! Японский стиль гораздо лучше западного!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][1]",
+    "translation": "О, эм, но... а как насчёт свадьбы?\\nМожно выбрать западный или японский стиль.\\nЯ люблю белое кимоно, но и свадебные платья прекрасны..."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][3]",
+    "translation": "О, эм, но... а как насчёт свадьбы? Можно выбрать западный или японский стиль. Я люблю белое кимоно, но и свадебные платья прекрасны..."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[13][1][1][4]",
+    "translation": "О, эм, но... а как насчёт свадьбы? Можно выбрать западный или японский стиль. Я люблю белое кимоно, но и свадебные платья прекрасны..."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][1]",
+    "translation": "Да, думаю, тебе пойдёт.\\nНадень его при мне, чтобы я увидел своими глазами!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][3]",
+    "translation": "Да, думаю, тебе пойдёт. Надень его при мне, чтобы я увидел своими глазами!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[14][1][1][4]",
+    "translation": "Да, думаю, тебе пойдёт. Надень его при мне, чтобы я увидел своими глазами!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[15][1][1][1]",
+    "translation": "Футаро, ты что, делаешь мне предложение?!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[16][1][1][1]",
+    "translation": "Эй! Мику?"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[17][1][1][1]",
+    "translation": "А-А!!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][1]",
+    "translation": "Что такое? Вдруг уставилась в пустоту.\\nЯ понимаю, что ты соскучилась по татами,\\nно здесь их нет, придётся смириться."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][3]",
+    "translation": "Что такое? Вдруг уставилась в пустоту. Я понимаю, что ты соскучилась по татами, но здесь их нет, придётся смириться."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[18][1][1][4]",
+    "translation": "Что такое? Вдруг уставилась в пустоту. Я понимаю, что ты соскучилась по татами, но здесь их нет, придётся смириться."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[19][1][1][1]",
+    "translation": "Ч-ч-что..."
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[20][1][1][1]",
+    "translation": "Мику?"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][0]",
+    "translation": "Мику"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][1]",
+    "translation": "Ничего!\\nТ-тогда до встречи!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][3]",
+    "translation": "Ничего! Т-тогда до встречи!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[21][1][1][4]",
+    "translation": "Ничего! Т-тогда до встречи!"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "cl03_04.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[22][1][1][1]",
+    "translation": "(С ней всё в порядке?)"
+  }
+]

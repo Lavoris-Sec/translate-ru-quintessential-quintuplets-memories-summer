@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[0][1][1][1]",
+    "translation": "Хм-м-м..."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[1][1][1][1]",
+    "translation": "Чего ты хмуришься?"
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][0]",
+    "translation": "Ёцуба"
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][1]",
+    "translation": "Когда я думаю о рубленом стейке,\\nсразу представляю картошку!\\nНапример, фри или пюре."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][3]",
+    "translation": "Когда я думаю о рубленом стейке, сразу представляю картошку! Например, фри или пюре."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[2][1][1][4]",
+    "translation": "Когда я думаю о рубленом стейке, сразу представляю картошку! Например, фри или пюре."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][0]",
+    "translation": "Футаро"
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][1]",
+    "translation": "Да, на гарнир.\\nБез сомнения, одной котлеты\\nкак будто маловато."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][3]",
+    "translation": "Да, на гарнир. Без сомнения, одной котлеты как будто маловато."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[3][1][1][4]",
+    "translation": "Да, на гарнир. Без сомнения, одной котлеты как будто маловато."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][0]",
+    "translation": "Нино"
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][1]",
+    "translation": "Я бы ещё хотела овощную смесь,\\nно выбирать не приходится."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][3]",
+    "translation": "Я бы ещё хотела овощную смесь, но выбирать не приходится."
+  },
+  {
+    "file": "ea27_02.txt.scn.m.json",
+    "jsonPath": "$.scenes[0].texts[4][1][1][4]",
+    "translation": "Я бы ещё хотела овощную смесь, но выбирать не приходится."
+  }
+]
