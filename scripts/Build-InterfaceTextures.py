@@ -26,9 +26,20 @@ def render(text,size,original,font_path,style=None):
         gap=max(1,int(sz*.18))*scale
         if max(widths)<=max(1,w-2)*scale and sum(heights)+gap*(len(lines)-1)<=max(1,h-2)*scale:break
     canvas=Image.new('RGBA',(w*scale,h*scale),style.get('background',(0,0,0,0)));draw=ImageDraw.Draw(canvas)
+    if 'bandTop' in style:
+        band_top=style['bandTop']*scale
+        draw.rectangle((0,band_top,w*scale-1,h*scale-1),fill=style['bandColor'])
+        if 'bandStripe' in style:
+            stripe_top=band_top+2*scale
+            stripe_height=h*scale-1-stripe_top
+            for start in range(0,w*scale+stripe_height,7*scale):
+                draw.line((start,stripe_top,start-stripe_height,h*scale-1),fill=style['bandStripe'],width=3*scale)
+        if 'bandEdge' in style:
+            draw.rectangle((0,band_top,w*scale-1,band_top+2*scale-1),fill=style['bandEdge'])
     y=(h*scale-sum(heights)-gap*(len(lines)-1))//2
     for line,box,ww,hh in zip(lines,boxes,widths,heights):
-        x=(w*scale-ww)//2-box[0]
+        align=style.get('align','center')
+        x={'left':scale,'center':(w*scale-ww)//2,'right':w*scale-ww-scale}[align]-box[0]
         draw.text((x,y-box[1]),line,font=font,fill=color+(255,),stroke_width=stroke*scale,stroke_fill=(255,255,255,255))
         y+=hh+gap
     return canvas.resize((w,h),Image.Resampling.LANCZOS),sz

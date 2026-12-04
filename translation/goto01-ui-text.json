@@ -69,49 +69,65 @@
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_00save",
-    "text": "Сохранить"
+    "text": "Сохранить",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_01load",
-    "text": "Загрузить"
+    "text": "Загрузить",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_02qsave",
-    "text": "Быстрое сохранение"
+    "text": "Быстрое сохранение",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_03qload",
-    "text": "Быстрая загрузка"
+    "text": "Быстрая загрузка",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_04para",
-    "text": "Параметры"
+    "text": "Параметры",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_05op",
-    "text": "Настройки"
+    "text": "Настройки",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_06man",
-    "text": "Руководство"
+    "text": "Руководство",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_07title",
-    "text": "Главное меню"
+    "text": "В меню",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "command.psb.m.json",
@@ -2151,7 +2167,9 @@
     "file": "main.psb.m.json",
     "source": "text_en#000",
     "icon": "win_help",
-    "text": "Меню"
+    "text": "Меню",
+    "align": "right",
+    "fontSize": 42
   },
   {
     "file": "main.psb.m.json",
@@ -4203,49 +4221,65 @@
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_00save",
-    "text": "Сохранить"
+    "text": "Сохранить",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_01load",
-    "text": "Загрузить"
+    "text": "Загрузить",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_02qsave",
-    "text": "Быстрое сохранение"
+    "text": "Быстрое сохранение",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_03qload",
-    "text": "Быстрая загрузка"
+    "text": "Быстрая загрузка",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_04para",
-    "text": "Параметры"
+    "text": "Параметры",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_05op",
-    "text": "Настройки"
+    "text": "Настройки",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_06man",
-    "text": "Руководство"
+    "text": "Руководство",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
     "source": "text_en#000",
     "icon": "bt_07title",
-    "text": "Главное меню"
+    "text": "В меню",
+    "align": "left",
+    "fontSize": 26
   },
   {
     "file": "test.psb.m.json",
@@ -5228,5 +5262,77 @@
     "color": "#ffffff",
     "fontSize": 30,
     "stroke": 0
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_jp",
+    "icon": "auto2",
+    "text": "Авто",
+    "region": [
+      58,
+      0,
+      121,
+      42
+    ],
+    "fontSize": 27,
+    "color": "#ed7741",
+    "stroke": 2,
+    "bandTop": 22,
+    "bandColor": "#fff9f9",
+    "bandEdge": "#ffbba4",
+    "bandStripe": "#ffeaea"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_jp",
+    "icon": "auto2_w",
+    "text": "Авто",
+    "region": [
+      58,
+      0,
+      121,
+      42
+    ],
+    "fontSize": 27,
+    "color": "#ffffff",
+    "stroke": 2,
+    "bandTop": 22,
+    "bandColor": "#ffffff"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_jp",
+    "icon": "skip2",
+    "text": "Пропуск",
+    "region": [
+      58,
+      0,
+      121,
+      43
+    ],
+    "fontSize": 27,
+    "color": "#ae40c8",
+    "stroke": 2,
+    "bandTop": 23,
+    "bandColor": "#fff9f9",
+    "bandEdge": "#ffbba4",
+    "bandStripe": "#ffeaea"
+  },
+  {
+    "file": "main.psb.m.json",
+    "source": "text_jp",
+    "icon": "skip2_w",
+    "text": "Пропуск",
+    "region": [
+      58,
+      0,
+      121,
+      42
+    ],
+    "fontSize": 27,
+    "color": "#ffffff",
+    "stroke": 2,
+    "bandTop": 22,
+    "bandColor": "#ffffff"
   }
 ]

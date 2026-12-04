@@ -583,5 +583,10 @@
     "file": "config/config/text.psb.m.json",
     "jsonPath": "$.MOVIE_TEXT14[1]",
     "translation": "Видео о деревне стеклодувов Рюкю"
+  },
+  {
+    "file": "config/config/text.psb.m.json",
+    "jsonPath": "$.YESNO_GAME_QUIT[1]",
+    "translation": "%CВыход из игры.\\nВы уверены?"
   }
 ]
