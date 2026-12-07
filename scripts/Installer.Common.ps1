@@ -13,13 +13,74 @@ function Assert-Hash([string]$Path,[string]$Hash) {
 function Assert-GameClosed {
     if (Get-Process -Name '5toubun_steam','goto01' -ErrorAction SilentlyContinue) { throw 'Закройте игру перед установкой или откатом.' }
 }
-function Get-GameDirectory {
-    param([string]$Given,[switch]$OfferChange)
-    if ($Given) {
-        $p = (Resolve-Path -LiteralPath $Given).Path
-        if (Test-Path -LiteralPath (Join-Path $p 'windata')) { $p = Join-Path $p 'windata' }
-        return $p
+function Select-PatchDirectory([string]$Title,[string]$Prompt,[string]$InitialPath,[scriptblock]$Validate) {
+    Add-Type -AssemblyName System.Windows.Forms
+    $form = [Windows.Forms.Form]::new()
+    $folder = [Windows.Forms.FolderBrowserDialog]::new()
+    try {
+        $form.Text = $Title
+        $form.StartPosition = 'CenterScreen'
+        $form.FormBorderStyle = 'FixedDialog'
+        $form.AutoScaleMode = 'Dpi'
+        $form.ClientSize = [Drawing.Size]::new(610,126)
+        $form.MaximizeBox = $false
+        $form.MinimizeBox = $false
+        $label = [Windows.Forms.Label]::new()
+        $label.Text = $Prompt
+        $label.SetBounds(12,12,580,35)
+        $path = [Windows.Forms.TextBox]::new()
+        $path.Text = $InitialPath
+        $path.SetBounds(12,52,481,26)
+        $browse = [Windows.Forms.Button]::new()
+        $browse.Text = 'Обзор…'
+        $browse.SetBounds(502,50,96,26)
+        $folder.Description = $Title
+        $folder.ShowNewFolderButton = $false
+        $browse.Add_Click({
+            $current = $path.Text.Trim().Trim('"')
+            if ([IO.Directory]::Exists($current)) { $folder.SelectedPath = $current }
+            if ($folder.ShowDialog($form) -eq 'OK') { $path.Text = $folder.SelectedPath }
+        })
+        $ok = [Windows.Forms.Button]::new()
+        $ok.Text = 'Продолжить'
+        $ok.DialogResult = 'OK'
+        $ok.SetBounds(394,88,99,27)
+        $cancel = [Windows.Forms.Button]::new()
+        $cancel.Text = 'Отмена'
+        $cancel.DialogResult = 'Cancel'
+        $cancel.SetBounds(502,88,96,27)
+        $form.Controls.AddRange(@($label,$path,$browse,$ok,$cancel))
+        $form.AcceptButton = $ok
+        $form.CancelButton = $cancel
+        while ($true) {
+            $form.ActiveControl = $path
+            $path.SelectAll()
+            if ($form.ShowDialog() -ne 'OK') { throw [OperationCanceledException]::new('Выбор папки отменён.') }
+            try { return & $Validate ($path.Text.Trim().Trim('"')) }
+            catch { [void][Windows.Forms.MessageBox]::Show($_.Exception.Message,$Title,'OK','Warning') }
+            $form.DialogResult = 'None'
+        }
+    } finally { $folder.Dispose(); $form.Dispose() }
+}
+function Resolve-PatchGameDirectory([string]$Given) {
+    if (-not $Given -or -not (Test-Path -LiteralPath $Given -PathType Container)) {
+        throw 'Укажите существующую папку игры или её подпапку windata.'
     }
+    $path = (Resolve-Path -LiteralPath $Given).Path
+    $data = Join-Path $path 'windata'
+    if (Test-Path -LiteralPath $data -PathType Container) { return $data }
+    return $path
+}
+function Assert-GameFiles([string]$Directory,$Version) {
+    foreach ($file in $Version.files) {
+        if (-not (Test-Path -LiteralPath (Join-Path $Directory $file.name) -PathType Leaf)) {
+            throw "В папке $Directory отсутствует файл $($file.name). Откройте Steam → Свойства игры → Установленные файлы → Обзор и выберите открытую папку игры или её подпапку windata."
+        }
+    }
+}
+function Get-GameDirectory {
+    param([string]$Given,[switch]$OfferChange,$Version)
+    if ($Given) { return Resolve-PatchGameDirectory $Given }
     $libraries = [System.Collections.Generic.List[string]]::new()
     $steam = (Get-ItemProperty 'HKCU:\Software\Valve\Steam' -ErrorAction SilentlyContinue).SteamPath
     if ($steam) {
@@ -40,23 +101,17 @@ function Get-GameDirectory {
             }
         }
     }
+    $detected = ''
     if ($found.Count -eq 1) {
         $detected = (Resolve-Path -LiteralPath $found[0]).Path
         if (-not $OfferChange) { return $detected }
-        Add-Type -AssemblyName System.Windows.Forms
-        $selection = [Windows.Forms.MessageBox]::Show("Steam нашёл игру:`r`n$detected`r`n`r`nИспользовать эту папку? Нажмите «Нет», чтобы выбрать другую.",'Папка игры','YesNoCancel','Question')
-        if ($selection -eq 'Yes') { return $detected }
-        if ($selection -eq 'Cancel') { throw 'Выбор папки отменён.' }
     }
-    Add-Type -AssemblyName System.Windows.Forms
-    $dialog = [Windows.Forms.FolderBrowserDialog]::new()
-    $dialog.Description = 'Выберите папку игры или её папку windata'
-    $dialog.ShowNewFolderButton = $false
-    if ($detected) { $dialog.SelectedPath = $detected }
-    try {
-        if ($dialog.ShowDialog() -ne [Windows.Forms.DialogResult]::OK) { throw 'Папка игры не выбрана.' }
-        return Get-GameDirectory $dialog.SelectedPath
-    } finally { $dialog.Dispose() }
+    return Select-PatchDirectory 'Папка игры' 'Вставьте путь к папке Steam-игры или её подпапке windata. Если Steam нашёл игру, её путь уже указан.' $detected {
+        param($entry)
+        $directory = Resolve-PatchGameDirectory $entry
+        if ($Version) { Assert-GameFiles $directory $Version }
+        return $directory
+    }
 }
 function Get-GameStateDirectory([string]$Workspace,[string]$GameDirectory) {
     $sha = [Security.Cryptography.SHA256]::Create()
@@ -67,7 +122,7 @@ function Get-GameStateDirectory([string]$Workspace,[string]$GameDirectory) {
 function Assert-FreeSpace([string]$Path,[long]$Required) {
     $root = [IO.Path]::GetPathRoot([IO.Path]::GetFullPath($Path))
     $drive = [IO.DriveInfo]::new($root)
-    if ($drive.AvailableFreeSpace -lt $Required) { throw ('Недостаточно места на {0}: нужно {1:N1} ГБ, свободно {2:N1} ГБ.' -f $root,($Required/1GB),($drive.AvailableFreeSpace/1GB)) }
+    if ($drive.AvailableFreeSpace -lt $Required) { throw ('Недостаточно места на {0}: нужно {1:N1} ГБ, свободно {2:N1} ГБ.' -f $root,($Required/1e9),($drive.AvailableFreeSpace/1e9)) }
 }
 function Assert-InstallSpace([string]$Workspace,[string]$GameDirectory,[long]$LargestFile) {
     # One expanded image archive at a time, plus packed files, backup and tools.

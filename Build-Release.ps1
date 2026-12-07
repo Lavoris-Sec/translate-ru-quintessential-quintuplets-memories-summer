@@ -1,6 +1,28 @@
-﻿param([string]$OutputDirectory=(Join-Path $PSScriptRoot 'dist'), [string]$InnoCompiler)
+﻿param(
+    [string]$OutputDirectory = (Join-Path $PSScriptRoot 'dist'),
+    [string]$InnoCompiler,
+    [string]$SigningCertificateThumbprint,
+    [string]$SignTool,
+    [string]$TimestampUrl = 'http://timestamp.digicert.com'
+)
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'scripts/Installer.Common.ps1')
+if ($PSBoundParameters.ContainsKey('SigningCertificateThumbprint')) {
+    $SigningCertificateThumbprint = $SigningCertificateThumbprint -replace '\s',''
+    if ($SigningCertificateThumbprint -notmatch '^[a-fA-F0-9]{40}$') { throw 'Укажите 40 шестнадцатеричных символов отпечатка сертификата подписи кода.' }
+    $certificatePath = "Cert:\CurrentUser\My\$SigningCertificateThumbprint"
+    if (-not (Test-Path -LiteralPath $certificatePath)) { throw 'Сертификат не найден в личном хранилище текущего пользователя.' }
+    $certificate = Get-Item -LiteralPath $certificatePath
+    if (-not $certificate.HasPrivateKey) { throw 'У сертификата нет доступного закрытого ключа.' }
+    if ($SignTool) { $SignTool = (Resolve-Path -LiteralPath $SignTool).Path }
+    else {
+        $command = Get-Command signtool.exe -CommandType Application -ErrorAction SilentlyContinue
+        if (-not $command) { throw 'Не найден signtool.exe. Установите Windows SDK и передайте путь через -SignTool.' }
+        $SignTool = $command.Source
+    }
+} elseif ($PSBoundParameters.ContainsKey('SignTool') -or $PSBoundParameters.ContainsKey('TimestampUrl')) {
+    throw 'Для параметров подписи укажите -SigningCertificateThumbprint.'
+}
 $InnoCompiler = & (Join-Path $PSScriptRoot 'scripts/Find-InnoCompiler.ps1') -InnoCompiler $InnoCompiler
 $OutputDirectory = [IO.Path]::GetFullPath($OutputDirectory)
 $version=(Read-JsonFile (Join-Path $PSScriptRoot 'version.json')).version
@@ -64,6 +86,19 @@ if ($LASTEXITCODE -ne 0) { throw "ISCC завершился с кодом $LASTE
 $name='QQ-Memories-RU-Setup.exe'
 $compiled=Join-Path $buildOutput $name
 if (-not (Test-Path -LiteralPath $compiled -PathType Leaf)) { throw 'ISCC не создал установщик.' }
+if ($SigningCertificateThumbprint) {
+    & $SignTool sign /sha1 $SigningCertificateThumbprint /fd SHA256 /tr $TimestampUrl /td SHA256 $compiled
+    if ($LASTEXITCODE -ne 0) { throw "SignTool не подписал установщик (код $LASTEXITCODE)." }
+    & $SignTool verify /pa /v $compiled
+    if ($LASTEXITCODE -ne 0) { throw "SignTool не подтвердил подпись (код $LASTEXITCODE)." }
+    $signature = Get-AuthenticodeSignature -LiteralPath $compiled
+    if ($signature.Status -ne 'Valid' -or
+        $signature.SignerCertificate.Thumbprint -ne $SigningCertificateThumbprint -or
+        -not $signature.TimeStamperCertificate) {
+        throw 'Подпись, сертификат издателя или метка времени не прошли проверку.'
+    }
+    Write-Host "Проверенная подпись: $($signature.SignerCertificate.Subject)"
+}
 $exe=Join-Path $OutputDirectory $name
 Move-Item -LiteralPath $compiled -Destination $exe -Force
 Remove-Item -LiteralPath $buildOutput
