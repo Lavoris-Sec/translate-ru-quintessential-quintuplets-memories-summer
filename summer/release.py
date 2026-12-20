@@ -66,7 +66,12 @@ def build(cache):
     data=package()
     check(sha(data)==doc['sha256'],'Stale candidate')
     payload=out/'summer.zip'
+    compiler=Path(os.environ['WINDIR'])/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
+    ui=out/'InstallerWindow.dll'
+    subprocess.run([compiler,'/nologo','/target:library','/codepage:65001','/r:System.Drawing.dll',
+                    '/r:System.Windows.Forms.dll','/out:'+str(ui),here/'InstallerWindow.cs'],check=True)
     with zipfile.ZipFile(payload,'w',zipfile.ZIP_DEFLATED) as z:
+        z.write(ui,ui.name)
         z.writestr('data.zip',data)
         for n in ('Menu.ps1','Verify.ps1','candidate.json','public.xml','NotoSans-OFL.txt','dependencies.json'):
             z.write(here/n,n)
@@ -83,8 +88,7 @@ def build(cache):
     dest=Path('dist/summer-'+doc['version'])
     dest.mkdir(exist_ok=True,parents=True)
     exe=dest/'QQ-Memories-Summer-RU-Setup.exe'
-    compiler=Path(os.environ['WINDIR'])/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
-    subprocess.run([compiler,'/nologo','/target:winexe','/platform:x64','/codepage:65001','/r:System.Windows.Forms.dll','/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll','/resource:'+str(payload)+',summer','/out:'+str(exe),here/'Setup.cs'],check=True)
+    subprocess.run([compiler,'/nologo','/target:winexe','/win32icon:'+str(here/'fish.ico'),'/platform:x64','/codepage:65001','/r:System.Windows.Forms.dll','/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll','/resource:'+str(payload)+',summer','/out:'+str(exe),here/'Setup.cs'],check=True)
     Path(str(exe)+'.sha256').write_text(sha(exe.read_bytes())+'  '+exe.name+'\n','ascii')
     print(exe)
 if __name__=='__main__':

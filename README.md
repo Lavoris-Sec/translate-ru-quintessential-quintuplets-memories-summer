@@ -1,6 +1,8 @@
 # Русификация The Quintessential Quintuplets: Memories of a Quintessential Summer
 
-**[Скачать установщик v1.1.0 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.0/QQ-Memories-Summer-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.0/QQ-Memories-Summer-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/tag/v1.1.0)
+**[Скачать установщик v1.1.1 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.1/QQ-Memories-Summer-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.1/QQ-Memories-Summer-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/tag/v1.1.1)
+
+Версия установщика **v1.1.1**, встроенного перевода **1.1.0**. Кнопка **Журналы** открывает папку с отчётами.
 
 Скачайте **оба файла** и оставьте их в одной папке. При каждом запуске `QQ-Memories-Summer-RU-Setup.exe` сверяет свою контрольную сумму с соседним файлом `.exe.sha256`. Если браузер добавил к нему `.txt`, уберите это расширение. Архив Source code для установки не нужен.
 
@@ -27,7 +29,7 @@
 
 По умолчанию выбран **Stable**. Флажок **Канал Beta** открывает тестовые обновления. Если обновится сам установщик и старая версия перестанет поддерживать формат пакетов, скачайте новую пару EXE и SHA-256 из [Releases](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases).
 
-**Переход с [v1.0.1](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/tag/v1.0.1).** Один раз скачайте оба файла v1.1.0 по ссылкам вверху. Установщик ищет прежний резерв автоматически. Если он не нашёл его, через **Изменить** выберите ту же рабочую папку, что и при первой установке. Если программа распознала перевод и резерв, предварительный откат не требуется.
+**Переход с [v1.0.1](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/tag/v1.0.1).** Один раз скачайте оба файла v1.1.1 по ссылкам вверху. Установщик ищет прежний резерв автоматически. Если он не нашёл его, через **Изменить** выберите ту же рабочую папку, что и при первой установке. Если программа распознала перевод и резерв, предварительный откат не требуется.
 
 ## Если игра зависает или показывает чёрный экран
 

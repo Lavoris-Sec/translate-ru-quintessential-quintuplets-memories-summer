@@ -1,7 +1,8 @@
-﻿param([ValidateSet('ui','check','check-beta','check-stable')][string]$Mode='ui')
+param([ValidateSet('ui','check','check-beta','check-stable')][string]$Mode='ui')
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Windows.Forms
-[Windows.Forms.Application]::EnableVisualStyles()
+Add-Type -Path "$PSScriptRoot/InstallerWindow.dll"
+[InstallerWindow]::InitializeDisplay($true)
 . "$PSScriptRoot/scripts/Installer.Common.ps1"
 $feed='https://raw.githubusercontent.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/distribution'
 $homeDir=Join-Path $env:LOCALAPPDATA 'QQ-RusPatch'
@@ -75,13 +76,12 @@ function Get-Installed{
 }
 function Update-Labels{
     $v=Get-Installed
-    $status.Text="$channelName $($selected.version)    |    "+$(if(!$game.Text){'Укажите папку игры'}elseif(!$v){'Установка не найдена'}elseif($v -eq 'original'){'Оригинал Steam'}else{"Установлено $v"})
+    $status.Text="$channelName $($selected.version)  •  "+$(if(!$game.Text){'Укажите папку игры'}elseif(!$v){'Установка не найдена'}elseif($v -eq 'original'){'Оригинал Steam'}else{"Установлено $v"})
     $install.Text=if(!$v -or $v -eq 'original'){'Установить перевод'}elseif($v -eq $selected.version){'Проверить файлы'}else{'Обновить перевод'}
 }
 function Set-Busy($on){
     $script:busy=$on
-    foreach($c in $buttons){$c.Enabled=!$on}
-    $progress.Visible=$on
+    $form.Working($on)
 }
 function Search-Release{
     Set-Busy $true
@@ -97,8 +97,8 @@ function Search-Release{
         if($bytes.Length -gt 65536){throw 'Неверный размер ответа'}
         [IO.File]::WriteAllBytes("$PSScriptRoot/channel.json",$bytes)
         $script:selected=Read-Release "$PSScriptRoot/channel.json"
-        $script:channelName=$channel.ToUpperInvariant()
-        $message.Text='Подпись проверена. Игра должна быть закрыта.'
+        $script:channelName=if($beta.Checked){'Beta'}else{'Stable'}
+        $message.Text='Подпись проверена. Перед установкой закройте игру.'
     }catch{
         $message.Text="Канал недоступен. Доступна встроенная версия. $($_.Exception.Message)"
         if($Mode -like 'check-*'){$script:feedFailure=$_.Exception.Message}
@@ -187,22 +187,6 @@ function Invoke-Action($action){
     finally{if($lock){$lock.Dispose()};Set-Busy $false;Update-Labels}
 }
 
-function Add-ItemControl($kind,$title,$x,$y,$width,$height){
-    $c=New-Object "System.Windows.Forms.$kind"
-    if($kind -eq 'Button'){
-        $c.FlatStyle='Flat'
-        $c.FlatAppearance.BorderColor=[Drawing.Color]::FromArgb(190,205,225)
-        $c.FlatAppearance.MouseOverBackColor=[Drawing.Color]::FromArgb(228,240,255)
-        $c.BackColor=[Drawing.Color]::FromArgb(245,248,253)
-        $c.ForeColor=[Drawing.Color]::FromArgb(27,59,101)
-        $c.Cursor='Hand'
-    }
-    if($kind -eq 'TextBox'){$c.BackColor=[Drawing.Color]::White;$c.TabStop=$false}
-    $c.Text=$title
-    $c.SetBounds($x,$y,$width,$height)
-    $form.Controls.Add($c)
-    return $c
-}
 function Select-Folder($box){
     $picker=[Windows.Forms.FolderBrowserDialog]::new()
     $picker.SelectedPath=$box.Text
@@ -221,44 +205,24 @@ function Select-Folder($box){
 $embedded=Read-Release "$PSScriptRoot/candidate.json"
 $selected=$embedded
 $channelName='Встроенная версия'
-$form=[Windows.Forms.Form]::new()
-$form.Text='QQ Memories • Русский перевод'
-$form.StartPosition='CenterScreen'
-$form.ClientSize=[Drawing.Size]::new(700,488)
-$form.FormBorderStyle='FixedDialog'
-$form.MaximizeBox=$false
-$form.BackColor='White'
-$form.Font=[Drawing.Font]::new('Segoe UI',10)
-$title=Add-ItemControl Label 'Memories of a Quintessential Summer' 24 16 660 44
-$title.ForeColor=[Drawing.Color]::FromArgb(23,49,86)
-$title.Font=[Drawing.Font]::new('Segoe UI',18,[Drawing.FontStyle]::Bold)
-$null=Add-ItemControl Label 'Русский перевод   •   Steam   •   Сборка 13840879   •   Lavoris-Sec' 27 64 650 25
-$null=Add-ItemControl Label 'Папка игры' 27 103 560 24
-$game=Add-ItemControl TextBox '' 27 130 510 30
-$choose=Add-ItemControl Button 'Обзор...' 548 127 125 32
-$null=Add-ItemControl Label 'Рабочая папка для сборки и резерва оригиналов' 27 172 630 25
-$work=Add-ItemControl TextBox '' 27 199 510 30
-$change=Add-ItemControl Button 'Изменить' 548 196 125 32
-$game.ReadOnly=$work.ReadOnly=$true
-$status=Add-ItemControl Label '' 27 247 650 27
-$message=Add-ItemControl Label '' 27 278 645 46
-$message.ForeColor=[Drawing.Color]::FromArgb(55,75,105)
-$beta=Add-ItemControl CheckBox 'Канал Beta' 27 330 155 32
-$refresh=Add-ItemControl Button 'Проверить обновления' 227 330 230 34
-$notes=Add-ItemControl Button 'Что изменилось?' 468 330 205 34
-$progress=Add-ItemControl ProgressBar '' 27 383 646 7
-$progress.Style='Marquee'
-$progress.Visible=$false
-$install=Add-ItemControl Button 'Установить перевод' 27 412 242 48
-$install.BackColor=[Drawing.Color]::FromArgb(188,37,52)
-$install.ForeColor=[Drawing.Color]::White
-$install.FlatStyle='Flat'
-$install.FlatAppearance.MouseOverBackColor=[Drawing.Color]::FromArgb(164,26,41)
-$install.FlatAppearance.BorderColor=$install.BackColor
-$install.FlatAppearance.MouseDownBackColor=[Drawing.Color]::FromArgb(134,20,34)
-$test=Add-ItemControl Button 'Test • Диагностика' 280 412 185 48
-$restore=Add-ItemControl Button 'Вернуть оригиналы' 476 412 197 48
-$buttons=@($choose,$change,$notes,$refresh,$beta,$install,$test,$restore)
+$form=[InstallerWindow]::new($true,$env:QQ_SETUP_EXE)
+$game=$form.game
+$work=$form.workspace
+$choose=$form.find
+$change=$form.browse
+$status=$form.state
+$message=$form.hint
+$beta=$form.beta
+$install=$form.install
+$test=$form.diagnose
+$restore=$form.restore
+$notes=$form.details
+$refresh=$form.refreshButton
+$form.logs.Add_Click({
+    if($work.Text -and (Test-Path -LiteralPath "$($work.Text)/logs" -PathType Container)){
+        Invoke-Item -LiteralPath "$($work.Text)/logs"
+    }else{[void][Windows.Forms.MessageBox]::Show($form,'В этой рабочей папке пока нет журналов.')}
+})
 $choose.Add_Click({Select-Folder $game})
 $change.Add_Click({Select-Folder $work})
 $refresh.Add_Click({Search-Release})

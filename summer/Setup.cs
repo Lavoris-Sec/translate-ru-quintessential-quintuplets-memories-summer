@@ -29,6 +29,7 @@ class Summer {
             var psi=new ProcessStartInfo(Path.Combine(folder,@"powershell\pwsh.exe"),
                 "-NoProfile -NoLogo -STA -NonInteractive -File Menu.ps1"+(check?" -Mode "+args[0].Substring(2):""));
             psi.WorkingDirectory=folder;
+            psi.EnvironmentVariables["QQ_SETUP_EXE"]=exe;
             psi.CreateNoWindow=true;
             psi.UseShellExecute=false;
             psi.RedirectStandardError=true;
