@@ -1,7 +1,8 @@
 ﻿param(
     [string]$RepositoryRoot = (Split-Path -Parent $PSScriptRoot),
     [string]$ScenarioRoot,
-    [string]$GameRoot
+    [string]$GameRoot,
+    [switch]$ScenarioOnly
 )
 
 $ErrorActionPreference = 'Stop'
@@ -34,6 +35,7 @@ foreach ($catalog in @($manifest.catalogs)) {
 }
 Write-Progress -Activity 'Применение перевода' -Completed
 
+if ($ScenarioOnly) { return }
 # Interface and system messages use the same English language slot as dialogue,
 # but live outside the scenario folder.
 foreach ($catalog in @($manifest.interfaceCatalogs)) {

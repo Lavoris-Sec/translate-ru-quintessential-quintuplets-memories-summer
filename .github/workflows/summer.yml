@@ -1,0 +1,51 @@
+name: Обновления Memories of a Quintessential Summer
+on:
+  push:
+    branches: [main]
+    paths: ['summer/candidate.json', '.github/workflows/summer.yml']
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Канал или откат Stable
+        type: choice
+        options: [beta, stable, rollback]
+        required: true
+      version:
+        description: Проверенный номер для Stable или отката
+        type: string
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: summer-distribution
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проверить диагностику
+        run: pwsh -NoProfile -File summer/Test-Branches.ps1
+      - name: Проверить подпись и разместить каталоги
+        env:
+          MODE: ${{ inputs.operation || 'beta' }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          folder="$RUNNER_TEMP/distribution"
+          if git ls-remote --exit-code origin refs/heads/distribution; then
+            git fetch origin refs/heads/distribution
+            git worktree add --detach "$folder" FETCH_HEAD
+          else
+            git worktree add --detach "$folder" HEAD
+            git -C "$folder" switch --orphan distribution
+          fi
+          python3 summer/release.py "$MODE" --version "$VERSION" --folder "$folder"
+          git -C "$folder" config user.name "github-actions[bot]"
+          git -C "$folder" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$folder" add -- '*.json' '*.zip'
+          if ! git -C "$folder" diff --cached --quiet; then
+            git -C "$folder" commit -m "Summer $MODE $GITHUB_SHA"
+            git -C "$folder" push origin HEAD:refs/heads/distribution
+          fi

@@ -1,0 +1,35 @@
+name: Сборка EXE Summer
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pwsh -NoProfile -File summer/Test-Transactions.ps1
+      - name: Подготовить зависимости и проверить EXE
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory build-input | Out-Null
+          $deps=Get-Content summer/dependencies.json -Raw | ConvertFrom-Json
+          foreach($key in 'powershell','freemote','font'){
+            $d=$deps.$key
+            $name=if($key -eq 'font'){"NotoSans-Regular-$($d.version).ttf"}else{"$key-$($d.version).zip"}
+            Invoke-WebRequest $d.url -OutFile "build-input/$name"
+            if((Get-FileHash "build-input/$name").Hash -ne $d.sha256){throw $name}
+          }
+          python -X utf8 summer/release.py build --cache build-input
+          if($LASTEXITCODE){throw 'Build failed'}
+          $exe=(Get-ChildItem dist/summer-*/*.exe).FullName
+          $proc=Start-Process $exe -ArgumentList '--check' -Wait -PassThru -WindowStyle Hidden
+          if($proc.ExitCode){Get-Content "$exe.check.log";throw 'Smoke test failed'}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: QQ-Memories-Summer-RU
+          retention-days: 7
+          path: |
+            dist/summer-*/*.exe
+            dist/summer-*/*.exe.sha256
