@@ -2,6 +2,8 @@
 
 **[Скачать установщик v1.1.1 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.1/QQ-Memories-Summer-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.1/QQ-Memories-Summer-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/tag/v1.1.1)
 
+🐟 [Новости проекта и обратная связь в Telegram](https://t.me/tqq_translate) 🐟
+
 Версия установщика **v1.1.1**, встроенного перевода **1.1.0**. Кнопка **Журналы** открывает папку с отчётами.
 
 Скачайте **оба файла** и оставьте их в одной папке. При каждом запуске `QQ-Memories-Summer-RU-Setup.exe` сверяет свою контрольную сумму с соседним файлом `.exe.sha256`. Если браузер добавил к нему `.txt`, уберите это расширение. Архив Source code для установки не нужен.
