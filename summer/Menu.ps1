@@ -1,6 +1,7 @@
 ﻿param([ValidateSet('ui','check','check-beta','check-stable')][string]$Mode='ui')
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Windows.Forms
+[Windows.Forms.Application]::EnableVisualStyles()
 . "$PSScriptRoot/scripts/Installer.Common.ps1"
 $feed='https://raw.githubusercontent.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/distribution'
 $homeDir=Join-Path $env:LOCALAPPDATA 'QQ-RusPatch'
@@ -120,6 +121,9 @@ function Invoke-Action($action){
             Restore {'Вернуть десять исходных файлов Steam?'}
             Install {if($check){'Проверить десять файлов установленного перевода?'}else{"Установить версию $($selected.version)? Резерв останется в рабочей папке."}}
         }
+        if($old -like 'TEST*' -and $action -eq 'Install'){
+            $text+=' Сейчас установлен диагностический вариант. Полная установка заменит его, и проблема запуска может вернуться.'
+        }
         if($channelName -eq 'Встроенная версия' -and $old -match '^\d+\.\d+\.\d+$' -and [version]$old -gt [version]$selected.version -and $action -ne 'Restore'){throw 'Установленная версия новее встроенной. Проверьте подключение.'}
         if([Windows.Forms.MessageBox]::Show($form,($text.Replace('\n',[Environment]::NewLine)+"\n\n$g\n$w".Replace('\n',[Environment]::NewLine)),'QQ Memories','YesNo','Question','Button2') -ne 'Yes'){return}
         Set-Busy $true
@@ -130,8 +134,16 @@ function Invoke-Action($action){
         if($check){
             $records=(Read-JsonFile "$state/installed.json").files
             if($records.Count -ne 10){throw 'Повреждена запись установки'}
-            Assert-FileState $g $records
-            Assert-FileState "$state/original" $spec.files
+            foreach($folder in $g,"$state/original"){
+                $list=if($folder -eq $g){$records}else{$spec.files}
+                $index=0
+                foreach($r in $list){
+                    $index++
+                    $status.Text=$(if($folder -eq $g){'Игра'}else{'Оригиналы'})+"  •  $index из 10  •  $($r.name)"
+                    [Windows.Forms.Application]::DoEvents()
+                    Assert-Hash (Join-Path $folder $r.name) $r.sha256
+                }
+            }
             $message.Text='Все десять файлов и резерв оригиналов проверены.'
             return
         }
@@ -144,21 +156,28 @@ function Invoke-Action($action){
         }
         Assert-Writable $g
         [void][IO.Directory]::CreateDirectory("$w/logs")
-        if($action -ne 'Restore'){Save-JsonFile @{path=$w} (Get-SavedPath $g)}
+        if($action -ne 'Restore' -and (Test-Path -LiteralPath "$state/original")){
+            Save-JsonFile @{path=$w} (Get-SavedPath $g)
+        }
         $id=Get-Date -Format 'yyyyMMdd-HHmmss'
         $log="$w/logs/$action-$id.log"
         $worker=@{Install='Install-Russian';Test='Run-Test';Restore='Restore-Original'}[$action]
         $params=@('-NoProfile','-STA','-File',"$PSScriptRoot/scripts/$worker.ps1",'-GameDirectory',$g,'-Workspace',$w,'-Confirmed')
         if($action -ne 'Restore'){$params+=@('-FreeMoteDirectory',"$PSScriptRoot/freemote")}
         $status.Text='Подготовка архивов. Не запускайте игру вручную.'
+        $message.Text='Проверяем исходные файлы и резерв. Это может занять несколько минут.'
         $proc=Start-Process -FilePath "$PSHOME/pwsh.exe" -ArgumentList (($params|ForEach-Object {'"'+$_+'"'}) -join ' ') -PassThru -WindowStyle Hidden -RedirectStandardOutput $log -RedirectStandardError "$log.errors"
         while(!$proc.HasExited){
             [Windows.Forms.Application]::DoEvents()
             Start-Sleep -Milliseconds 200
             $line=Get-Content -LiteralPath $log -Tail 1 -ErrorAction SilentlyContinue
+            if($line -like '*Запуск игры через Steam*'){$status.Text='Дождитесь вопроса о запуске. Для переключения окон нажмите Alt+Tab.'}
             if($line){$message.Text=[string]$line}
         }
         $proc.WaitForExit()
+        if(Test-Path -LiteralPath "$state/original"){
+            Save-JsonFile @{path=$w} (Get-SavedPath $g)
+        }
         if($proc.ExitCode -ne 0){
             $reason=Get-Content -LiteralPath $log -Tail 10|Where-Object {$_ -like 'Ошибка:*'}|Select-Object -First 1
             throw "Операция прервана. $reason См. $log и $log.errors"
@@ -170,6 +189,15 @@ function Invoke-Action($action){
 
 function Add-ItemControl($kind,$title,$x,$y,$width,$height){
     $c=New-Object "System.Windows.Forms.$kind"
+    if($kind -eq 'Button'){
+        $c.FlatStyle='Flat'
+        $c.FlatAppearance.BorderColor=[Drawing.Color]::FromArgb(190,205,225)
+        $c.FlatAppearance.MouseOverBackColor=[Drawing.Color]::FromArgb(228,240,255)
+        $c.BackColor=[Drawing.Color]::FromArgb(245,248,253)
+        $c.ForeColor=[Drawing.Color]::FromArgb(27,59,101)
+        $c.Cursor='Hand'
+    }
+    if($kind -eq 'TextBox'){$c.BackColor=[Drawing.Color]::White;$c.TabStop=$false}
     $c.Text=$title
     $c.SetBounds($x,$y,$width,$height)
     $form.Controls.Add($c)
@@ -202,6 +230,7 @@ $form.MaximizeBox=$false
 $form.BackColor='White'
 $form.Font=[Drawing.Font]::new('Segoe UI',10)
 $title=Add-ItemControl Label 'Memories of a Quintessential Summer' 24 16 660 44
+$title.ForeColor=[Drawing.Color]::FromArgb(23,49,86)
 $title.Font=[Drawing.Font]::new('Segoe UI',18,[Drawing.FontStyle]::Bold)
 $null=Add-ItemControl Label 'Русский перевод   •   Steam   •   Сборка 13840879   •   Lavoris-Sec' 27 64 650 25
 $null=Add-ItemControl Label 'Папка игры' 27 103 560 24
@@ -221,9 +250,12 @@ $progress=Add-ItemControl ProgressBar '' 27 383 646 7
 $progress.Style='Marquee'
 $progress.Visible=$false
 $install=Add-ItemControl Button 'Установить перевод' 27 412 242 48
-$install.BackColor=[Drawing.Color]::FromArgb(36,87,159)
+$install.BackColor=[Drawing.Color]::FromArgb(188,37,52)
 $install.ForeColor=[Drawing.Color]::White
 $install.FlatStyle='Flat'
+$install.FlatAppearance.MouseOverBackColor=[Drawing.Color]::FromArgb(164,26,41)
+$install.FlatAppearance.BorderColor=$install.BackColor
+$install.FlatAppearance.MouseDownBackColor=[Drawing.Color]::FromArgb(134,20,34)
 $test=Add-ItemControl Button 'Test • Диагностика' 280 412 185 48
 $restore=Add-ItemControl Button 'Вернуть оригиналы' 476 412 197 48
 $buttons=@($choose,$change,$notes,$refresh,$beta,$install,$test,$restore)
@@ -255,5 +287,5 @@ if($Mode -ne 'ui'){
     [IO.File]::WriteAllLines("$env:TEMP/QQ-Summer-check.txt",@($status.Text,$game.Text,$work.Text))
     exit 0
 }
-$form.Add_Shown({Search-Release})
+$form.Add_Shown({Search-Release;[void]$install.Focus()})
 [void]$form.ShowDialog()
