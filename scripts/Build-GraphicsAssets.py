@@ -20,6 +20,21 @@ def pixel_digest(im):
     normalized.paste(im,mask=im.getchannel('A').point(lambda a:255 if a else 0))
     return hashlib.sha256(normalized.tobytes()).hexdigest()
 
+def startup_credit(screen):
+    """Place the same byline inside both 1920x1080 warning frames."""
+    if screen.size != (1920,1080):
+        raise ValueError('Unexpected warning frame dimensions')
+    draw=ImageDraw.Draw(screen)
+    label='Русский перевод - Lavoris-Sec'
+    font=ImageFont.truetype(FONT,40)
+    pos=(960,925)
+    bounds=draw.textbbox(pos,label,font=font,anchor='mm')
+    if bounds[0]<100 or bounds[2]>1820 or bounds[1]<860 or bounds[3]>980:
+        raise ValueError('Startup credit outside safe area')
+    if screen.crop(bounds).convert('RGB').getbbox():
+        raise ValueError('Startup credit overlaps warning')
+    draw.text(pos,label,font=font,anchor='mm',fill='#a8a8a8')
+
 def wrapped(draw, text, font, width):
     lines = []
     for paragraph in text.split('\n'):
@@ -83,6 +98,8 @@ def main():
         if 'region' in r:
             dx,dy,w,h=r['region'];x+=dx;y+=dy
         new,sz=labels.render(r['text'],(w,h),original.crop((x,y,x+w,y+h)),BOLD,r)
+        if file=='logo.psb.m.json' and r['icon']=='warning_en':
+            startup_credit(new)
         fonts.append({'file':file,'icon':r['icon'],'fontSize':sz})
         if 'region' not in r:
             xx=max(0,x-1);yy=max(0,y-1);ww=min(original.width,x+w+1)-xx;hh=min(original.height,y+h+1)-yy
@@ -146,6 +163,7 @@ def main():
     font=ImageFont.truetype(FONT,36);y=450
     for line in wrapped(d,warning,font,1300):
         d.text(((1920-d.textlength(line,font=font))/2,y),line,font=font,fill='white');y+=52
+    startup_credit(im)
     emit('image','warning_en.psb.m/warning_en.png',[0,0,*im.size],im)
     for key,r in textures.items():
         im=canvases[key];r['resultPixelSha256']=pixel_digest(im)
