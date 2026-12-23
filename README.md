@@ -1,5 +1,7 @@
 # Русификация The Quintessential Quintuplets: Memories of a Quintessential Summer
 
+[![Скачивания установщика за все выпуски](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLavoris-Sec%2Ftranslate-ru-quintessential-quintuplets-memories-summer%2Fbadges%2Fdownloads.json&logo=github&style=flat-square)](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases)
+
 **[Скачать установщик v1.1.1 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.1/QQ-Memories-Summer-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/download/v1.1.1/QQ-Memories-Summer-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-memories-summer/releases/tag/v1.1.1)
 
 🐟 [Новости проекта и обратная связь в Telegram](https://t.me/tqq_translate) 🐟
