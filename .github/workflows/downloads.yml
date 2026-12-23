@@ -1,0 +1,46 @@
+name: Скачивания установщика
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  release:
+    types: [published, edited, unpublished, deleted]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/downloads.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: installer-downloads
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Подсчитать загрузки EXE и обновить данные Shields.io
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Учитываем прежние имена установщика. Файлы .exe.sha256 пропускаем.
+          total=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq '.[] | select(.draft == false) | .assets[] | select(.state == "uploaded" and (.name | ascii_downcase | endswith("-ru-setup.exe"))) | .download_count' \
+            | awk '{n += $1} END {print n+0}')
+          git init -q -b badges
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          gh auth setup-git
+          if git ls-remote --exit-code origin refs/heads/badges; then
+            git fetch --depth=1 origin refs/heads/badges
+            git checkout -q -B badges FETCH_HEAD
+          fi
+          jq -n --arg count "$total" '{schemaVersion:1,label:"Скачиваний EXE",message:$count,color:"B82437"}' > downloads.json
+          git add downloads.json
+          echo "Скачано установщиков: $total" >> "$GITHUB_STEP_SUMMARY"
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Скачиваний установщика: $total"
+            git push origin HEAD:refs/heads/badges
+          fi
